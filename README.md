@@ -78,7 +78,7 @@ optional [AI help](docs/USER_GUIDE.md#ai-help-optional-off-at-first), which is o
 You need Windows 10 or 11, [Python 3.11 or 3.12](https://www.python.org/downloads/) (64-bit), Chrome or Edge, and a webcam.
 
 ```bash
-git clone https://github.com/ABDUL-HANNAN-code/pakistani-sign-language-translator.git
+git clone https://github.com/ABDUL-HANNAN-code/Bayaan-AI.git
 ```
 
 Or press **Code**, **Download ZIP** on this page and extract it (about 190 MB).
@@ -187,4 +187,4 @@ Bayaan AI uses the sign recordings of the **Hamza Foundation Academy for the Dea
 **Microsoft Rocketbox** characters (MIT). All sources, changes and licences are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
 
 Bayaan AI replaces our first prototype in this repository, which used Random Forest and LSTM models for 12 signs. It is still
-available [in the history](https://github.com/ABDUL-HANNAN-code/pakistani-sign-language-translator/tree/e93e613).
+available [in the history](https://github.com/ABDUL-HANNAN-code/Bayaan-AI/tree/e93e613).
