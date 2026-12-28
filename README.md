@@ -34,11 +34,44 @@ optional [AI help](docs/USER_GUIDE.md#ai-help-optional-off-at-first), which is o
 
 ## Features
 
-| | |
-|---|---|
-| **Signs to text**<br>Sign in front of the camera or choose a video. You get full sentences in English and Urdu, and they can be spoken. When the app is not sure, it says so and asks.<br><br><img src="docs/images/signs-to-text.jpg" alt="A video is read as: Where is the hospital?" width="410"> | **Text to signs**<br>Type or speak English, Urdu or Roman Urdu. A 3D character signs the sentence in the word order of PSL. There are six characters.<br><br><img src="docs/images/text-to-signs.jpg" alt="The character signs: I want to go to the hospital" width="410"> |
-| **Teach**<br>Record a new sign or a whole sentence three times, or use videos. Both networks are then trained with it on your computer, in one to two minutes.<br><br><img src="docs/images/teach.jpg" alt="The page Teach after a training" width="410"> | **Meetings**<br>A browser extension writes your signs as captions into your own video in Google Meet and Zoom. The other people install nothing.<br><br><img src="docs/images/meetings.jpg" alt="Captions in a video call" width="410"> |
-| **Dictionary**<br>All 788 signs with pictures, in English and Urdu. The character shows each one.<br><br><img src="docs/images/dictionary.jpg" alt="The dictionary" width="410"> | **Practise and Results**<br>The app checks your signing. The page Results shows the measured accuracy of every sign and every test sentence.<br><br><img src="docs/images/results.jpg" alt="The page Results" width="410"> |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Signs to text</h3>
+<p>Sign in front of the camera or choose a video. You get full sentences in English and Urdu, and they can be spoken. When the app is not sure, it says so and asks.</p>
+<img src="docs/images/signs-to-text.jpg" alt="A video is read as: Where is the hospital?" width="100%">
+</td>
+<td width="50%" valign="top">
+<h3>Text to signs</h3>
+<p>Type or speak English, Urdu or Roman Urdu. A 3D character signs the sentence in the word order of PSL. There are six characters.</p>
+<img src="docs/images/text-to-signs.jpg" alt="The character signs: I want to go to the hospital" width="100%">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Teach</h3>
+<p>Record a new sign or a whole sentence three times, or use videos. Both networks are then trained with it on your computer, in one to two minutes.</p>
+<img src="docs/images/teach.jpg" alt="The page Teach after a training" width="100%">
+</td>
+<td width="50%" valign="top">
+<h3>Meetings</h3>
+<p>A browser extension writes your signs as captions into your own video in Google Meet and Zoom. The other people install nothing.</p>
+<img src="docs/images/meetings.jpg" alt="Captions in a video call" width="100%">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Dictionary</h3>
+<p>All 788 signs with pictures, in English and Urdu. The character shows each one.</p>
+<img src="docs/images/dictionary.jpg" alt="The dictionary" width="100%">
+</td>
+<td width="50%" valign="top">
+<h3>Practise and Results</h3>
+<p>The app checks your signing. The page Results shows the measured accuracy of every sign and every test sentence.</p>
+<img src="docs/images/results.jpg" alt="The page Results" width="100%">
+</td>
+</tr>
+</table>
 
 ## Quick start
 
@@ -91,24 +124,11 @@ All details, tables and the scripts to repeat the tests are in [`training`](trai
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["Webcam<br>or video"] --> B["MediaPipe<br>21 points on each hand,<br>points of the body"]
-    B --> C["Features<br>32 moments x 288 numbers"]
-    C --> D["Two SignNet networks<br>convolution + attention<br>2.5 M weights each"]
-    D --> E["Viterbi search<br>with a bigram<br>language model"]
-    E --> F["Grammar rules"]
-    F --> G["English and Urdu<br>sentence, voice, caption"]
-```
+<img src="docs/images/how-it-works.png" alt="Signs to text: camera, tracking, two networks, search, grammar, English and Urdu. Text to signs: text or speech, understand, sign order, movements, joining, 3D character" width="100%">
 
-```mermaid
-flowchart LR
-    H["Text or speech<br>English, Urdu, Roman Urdu"] --> I["Find the words"]
-    I --> J["PSL word order"]
-    J --> K["Movements from<br>PSL recordings"]
-    K --> L["3D character<br>with inverse kinematics"]
-```
-
+- **Tracking:** MediaPipe finds the points of the hands and the body. Each sign becomes 32 moments with 288 numbers.
+- **Networks:** two networks of our own design (SignNet, convolution and attention, about 2.5 million weights each).
+- **Search:** a Viterbi search with a bigram language model finds the most likely order of signs. Grammar rules make the sentence.
 - **Training data:** 10,983 recordings of 788 signs, from seven people and from the clips of a public dictionary (HFAD, CC BY 4.0).
 - **Training:** 18 to 94 minutes for each network on an Intel i5-7300U with two cores and no graphics card.
 - **Speed:** on the same laptop, a word appears less than half a second after the hands go down.
