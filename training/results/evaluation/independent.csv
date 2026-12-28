@@ -1,0 +1,33 @@
+kind,their name,our signs,recordings,first guess,among five,most frequent answer,times
+words,APPLE,apple,50,0.0,0.0,biscuit,49
+words,Allah,allah,50,0.0,0.0,k(single-handed-letter),21
+words,Allama Iqbal,allama-iqbal,50,0.0,0.0,ink,31
+words,Aj,today,50,0.08,0.16,7,21
+words,Ap,tm aap,50,0.0,0.06,chicken,41
+words,Bemar,ill unwell patient(sick),50,0.0,0.0,v(double-handed-letter),50
+words,Duck,duck,50,0.0,0.0,8,18
+words,Guava,guava,50,0.0,0.0,age,20
+words,Hain,are,50,0.0,0.0,wait,50
+words,Jao,jao,50,0.0,0.0,chey,36
+words,Kab,when,50,0.0,0.0,woman,42
+words,Dur hai,far,50,0.0,0.0,house,23
+words,Kesay,kesy,50,0.0,0.0,start,45
+words,Muhammad Ali Jinnah,quaid-e-azam,50,0.98,1.0,quaid-e-azam,49
+words,Pigeon,pigeon,59,0.0,0.0,unhappy,34
+words,Pineapple,pineapple,50,0.0,0.0,tree,21
+words,Watermelon,watermelon,50,0.0,0.0,w(double-handed-letter),29
+words,owl,owl,50,0.0,0.0,zaal,39
+words,parrot,parrot,50,0.2,0.64,chicken,24
+urdu_letters,Chay,chey,50,0.0,0.22,rain,38
+urdu_letters,He,gol-heh do-chashmi-heh,50,0.0,0.0,zaal,44
+urdu_letters,Jeem,jeem,50,0.0,0.52,i(single-handed-letter),48
+urdu_letters,Khay,khhey,50,1.0,1.0,khhey,50
+urdu_letters,Noon,noon noon-guna,50,0.0,0.0,n(single-handed-letter),11
+urdu_letters,Sheen,sheen,50,0.44,0.92,sheen,22
+urdu_letters,Tay,tey,50,0.02,0.3,chicken,31
+urdu_letters,Toain,toey,50,0.06,0.88,zaal,39
+urdu_letters,Zal,zaal,50,0.88,0.98,zaal,44
+urdu_letters,Zoain,zoein,50,0.12,0.86,e(single-handed-letter),16
+urdu_letters,Zuaad,zuaad,50,0.96,0.98,zuaad,48
+urdu_letters,rray,rrey,50,0.0,0.0,k(single-handed-letter),25
+urdu_letters,suaad,suaad,50,1.0,1.0,suaad,50

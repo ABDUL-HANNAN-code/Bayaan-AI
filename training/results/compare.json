@@ -1,0 +1,32 @@
+{
+ "recordings": 1157,
+ "people": [
+  "206_front",
+  "253_front"
+ ],
+ "old": {
+  "broad": {
+   "title": "sign finder, 775 signs",
+   "tested": 1157,
+   "first": 0.11927398444252377,
+   "wrong_words_shown": 0
+  },
+  "unified_gru": {
+   "title": "standard model, 36 words",
+   "tested": 36,
+   "first": 0.6666666666666666,
+   "wrong_words_shown": 996
+  },
+  "wide": {
+   "title": "wide model, 159 words",
+   "tested": 99,
+   "first": 0.5252525252525253,
+   "wrong_words_shown": 57
+  }
+ },
+ "new": {
+  "title": "Bayaan AI, 788 signs",
+  "tested": 1157,
+  "first": 0.8876404494382022
+ }
+}

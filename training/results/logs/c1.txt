@@ -1,0 +1,6 @@
+train clips 4310 classes 790 {'151_front': 788, '255_front': 788}
+params 2.47 M
+ep 10 loss 2.613 acc 0.585 207s {'151_front': [66.6, 88.5], '255_front': [77.0, 95.4], '151_front*': {'sign': 56.6, 'none': 58.3}, '255_front*': {'sign': 78.1, 'none': 97.1}}
+ep 20 loss 1.696 acc 0.867 567s {'151_front': [78.7, 93.8], '255_front': [87.8, 98.4], '151_front*': {'sign': 68.8, 'none': 73.1}, '255_front*': {'sign': 89.0, 'none': 98.3}}
+ep 30 loss 1.430 acc 0.953 902s {'151_front': [82.5, 94.5], '255_front': [90.7, 98.4], '151_front*': {'sign': 72.0, 'none': 82.9}, '255_front*': {'sign': 91.4, 'none': 99.4}}
+ep 40 loss 1.367 acc 0.967 1195s {'151_front': [82.1, 94.9], '255_front': [90.7, 98.4], '151_front*': {'sign': 71.6, 'none': 84.6}, '255_front*': {'sign': 91.4, 'none': 99.4}}

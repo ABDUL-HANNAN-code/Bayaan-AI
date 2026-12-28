@@ -1,0 +1,72 @@
+{
+ "recordings": 260,
+ "before": 0.3462,
+ "after": 0.8346,
+ "each": {
+  "Chay": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Jeem": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Noon": {
+   "before": 0.0,
+   "after": 0.75,
+   "n": 20
+  },
+  "Tay": {
+   "before": 0.0,
+   "after": 0.9,
+   "n": 20
+  },
+  "Zal": {
+   "before": 0.8,
+   "after": 0.8,
+   "n": 20
+  },
+  "Zuaad": {
+   "before": 1.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "suaad": {
+   "before": 1.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "He": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Khay": {
+   "before": 1.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Sheen": {
+   "before": 0.5,
+   "after": 0.65,
+   "n": 20
+  },
+  "Toain": {
+   "before": 0.1,
+   "after": 0.6,
+   "n": 20
+  },
+  "Zoain": {
+   "before": 0.1,
+   "after": 0.15,
+   "n": 20
+  },
+  "rray": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  }
+ }
+}

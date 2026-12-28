@@ -1,0 +1,6 @@
+train clips 5098 classes 790 {'203_front': 788}
+params 2.47 M
+ep 10 loss 2.517 acc 0.619 277s {'203_front': [77.3, 95.4], '203_front*': {'sign': 72.0, 'none': 60.0}}
+ep 20 loss 1.701 acc 0.869 552s {'203_front': [88.2, 98.5], '203_front*': {'sign': 86.1, 'none': 80.6}}
+ep 30 loss 1.431 acc 0.947 901s {'203_front': [91.0, 98.7], '203_front*': {'sign': 85.7, 'none': 86.3}}
+ep 40 loss 1.366 acc 0.965 1222s {'203_front': [91.8, 98.9], '203_front*': {'sign': 85.1, 'none': 88.6}}

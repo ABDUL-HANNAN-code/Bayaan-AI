@@ -1,0 +1,6 @@
+train clips 9407 classes 790 {'203_front': 788} quiet signs 118 moving signs 606
+params 2.47 M
+ep 8 loss 2.455 acc 0.633 303s {'203_front': [83.1, 97.5], '203_front*': {'sign': 79.6, 'none': 58.3}}
+ep 16 loss 1.769 acc 0.837 604s {'203_front': [90.5, 98.7], '203_front*': {'sign': 87.0, 'none': 74.9}}
+ep 24 loss 1.499 acc 0.917 1040s {'203_front': [91.8, 99.1], '203_front*': {'sign': 89.1, 'none': 78.9}}
+ep 32 loss 1.419 acc 0.938 1452s {'203_front': [91.9, 99.1], '203_front*': {'sign': 89.0, 'none': 85.7}}

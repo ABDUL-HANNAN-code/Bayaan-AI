@@ -1,0 +1,6 @@
+train clips 10983 classes 790 {} quiet signs 124 moving signs 608
+params 2.47 M
+ep 8 loss 2.383 acc 0.653 457s {}
+ep 16 loss 1.751 acc 0.843 981s {}
+ep 24 loss 1.486 acc 0.920 1730s {}
+ep 32 loss 1.400 acc 0.946 2629s {}

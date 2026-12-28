@@ -1,0 +1,789 @@
+sign,recordings,precision,recall,f1,mistaken for
+1,8,1.0,0.75,0.8571,k(single-handed-letter); work
+10,8,0.875,0.875,0.875,100
+100,7,0.6667,0.5714,0.6154,10; few; to
+1000,8,0.8333,0.625,0.7143,10000000; orange(color); 100000
+10000,8,0.875,0.875,0.875,male
+100000,8,0.8889,1.0,0.9412,
+10000000,8,0.7778,0.875,0.8235,chicken
+4,7,0.75,0.8571,0.8,b(single-handed-letter)
+5,7,0.7778,1.0,0.875,
+500,7,1.0,1.0,1.0,
+6,7,0.75,0.8571,0.8,y(double-handed-letter)
+7,8,1.0,0.875,0.9333,n(single-handed-letter)
+8,8,1.0,0.875,0.9333,zaal
+9,7,0.0,0.0,0.0,q(single-handed-letter); q(single-handed-letter); m(single-handed-letter); n(single-handed-letter); q(single-handed-letter); p(single-handed-letter); q(single-handed-letter)
+a(double-handed-letter),8,0.7,0.875,0.7778,cucumber
+a(single-handed-letter),8,0.7778,0.875,0.8235,suaad
+aaei(came),8,1.0,1.0,1.0,
+aaein,8,1.0,0.75,0.8571,place; airplane
+aaey,8,1.0,0.875,0.9333,near
+aaia(came),8,1.0,1.0,1.0,
+aao,8,1.0,0.875,0.9333,evening
+aap,8,0.6667,0.75,0.7059,thursday; nonsense
+aap-ka-nam-kya(what)-hy,7,1.0,1.0,1.0,
+aaun,8,1.0,1.0,1.0,
+ab,8,0.875,0.875,0.875,right-now
+accounting,8,1.0,0.875,0.9333,male
+ache,8,1.0,1.0,1.0,
+achievement,7,0.7143,0.7143,0.7143,v(single-handed-letter); u(single-handed-letter)
+act-upon,7,1.0,0.7143,0.8333,chicken-meat; chicken-meat
+address(noun),8,1.0,0.875,0.9333,forgive
+admire,7,0.7778,1.0,0.875,
+advertisement,8,1.0,1.0,1.0,
+aein,7,1.0,0.7143,0.8333,gaein; 6
+afghanistan,8,1.0,1.0,1.0,
+again,8,1.0,0.875,0.9333,day-after-tomorrow
+age,7,0.875,1.0,0.9333,
+air,7,1.0,1.0,1.0,
+airplane,7,0.875,1.0,0.9333,
+airport,8,1.0,0.625,0.7692,islamabad; lawyer; islamabad
+alarm(clock),8,1.0,1.0,1.0,
+alayhe-assallam,8,0.5,0.75,0.6,g(single-handed-letter); g(single-handed-letter)
+alhamra,8,1.0,1.0,1.0,
+alif-mad,8,0.8,1.0,0.8889,
+all,8,1.0,1.0,1.0,
+allah,8,1.0,0.875,0.9333,word
+allah-hm(us)-pr-rehm-amen,7,1.0,1.0,1.0,
+allama-iqbal,7,1.0,1.0,1.0,
+always,7,1.0,1.0,1.0,
+am,7,0.875,1.0,0.9333,
+ambulance,8,0.8889,1.0,0.9412,
+america(country),8,1.0,0.875,0.9333,wedding
+anarkali,8,1.0,1.0,1.0,
+and,8,1.0,0.625,0.7692,week; week; cheif
+angel,7,1.0,1.0,1.0,
+anger,7,1.0,1.0,1.0,
+angry(displeased),7,1.0,1.0,1.0,
+antonym,7,1.0,1.0,1.0,
+anxious,8,0.8571,0.75,0.8,march(month); eraser
+apna(zati),8,0.8571,0.75,0.8,mera; mera
+apna(zati)-kam-kro,7,1.0,1.0,1.0,
+apni,8,0.6,0.75,0.6667,gei; meri
+apny,8,1.0,0.75,0.8571,mery; mery
+apostle,8,1.0,1.0,1.0,
+apple,7,1.0,0.8571,0.9231,ambulance
+application(request),8,0.8571,0.75,0.8,kebab; kebab
+approval,8,1.0,1.0,1.0,
+apricot,8,1.0,0.75,0.8571,tomato; dekhein
+april(month),8,1.0,1.0,1.0,
+are,7,1.0,1.0,1.0,
+arrogance,7,1.0,1.0,1.0,
+art,8,1.0,1.0,1.0,
+asr,7,1.0,0.4286,0.6,maghrib; maghrib; maghrib; maghrib
+assembly(congregation),8,1.0,1.0,1.0,
+at,7,1.0,1.0,1.0,
+august(month),8,0.875,0.875,0.875,g(double-handed-letter)
+australia,8,1.0,1.0,1.0,
+autumn,8,1.0,1.0,1.0,
+b(double-handed-letter),8,1.0,1.0,1.0,
+b(single-handed-letter),8,0.7778,0.875,0.8235,4
+backbiting,7,0.7,1.0,0.8235,
+badshahi-mosque,8,1.0,1.0,1.0,
+bag(noun),8,0.8571,0.75,0.8,chair; unwell
+ballpoint,8,0.8889,1.0,0.9412,
+balochistan,8,0.875,0.875,0.875,fasting
+banana,7,1.0,1.0,1.0,
+bangladesh,8,1.0,0.875,0.9333,ginger
+bank(institution),8,1.0,0.875,0.9333,g(double-handed-letter)
+beautiful,8,1.0,1.0,1.0,
+before,7,1.0,1.0,1.0,
+beg,7,0.5714,0.5714,0.5714,kesy; ship(boat); beggar
+beggar,7,0.5714,0.5714,0.5714,village; backbiting; beg
+bell,7,1.0,1.0,1.0,
+benefit,7,0.8571,0.8571,0.8571,election
+beverage,7,0.8571,0.8571,0.8571,shame
+birthday,8,1.0,1.0,1.0,
+biscuit,8,0.7778,0.875,0.8235,papa
+black,7,1.0,0.8571,0.9231,x(single-handed-letter)
+blessing,7,1.0,1.0,1.0,
+blue,7,1.0,0.8571,0.9231,i(single-handed-letter)
+book,7,1.0,1.0,1.0,
+bookshop,8,1.0,1.0,1.0,
+bottle(noun),8,1.0,1.0,1.0,
+boy,7,1.0,0.8571,0.9231,male
+bread,7,1.0,1.0,1.0,
+break(pause),8,0.8889,1.0,0.9412,
+bribery,8,1.0,1.0,1.0,
+brother,8,0.8889,1.0,0.9412,
+brothers-daughter,8,1.0,1.0,1.0,
+brothers-son,8,1.0,1.0,1.0,
+brothers-wife,8,1.0,0.875,0.9333,x(single-handed-letter)
+brown,8,1.0,0.75,0.8571,program; ill
+bunny,8,1.0,1.0,1.0,
+burger,8,1.0,0.875,0.9333,w(double-handed-letter)
+bus,8,0.7778,0.875,0.8235,car
+bus-stop,8,1.0,1.0,1.0,
+busy,7,0.8333,0.7143,0.7692,purple; house
+butter,7,0.8571,0.8571,0.8571,july
+c(double-handed-letter),8,0.8571,0.75,0.8,liy(for); c(single-handed-letter)
+c(single-handed-letter),8,0.875,0.875,0.875,liy(for)
+cake,7,1.0,1.0,1.0,
+calculator,7,1.0,1.0,1.0,
+calendar,7,1.0,1.0,1.0,
+calm,7,1.0,1.0,1.0,
+came-and-went,8,1.0,0.875,0.9333,drama
+camel,8,1.0,0.625,0.7692,duck; duck; duck
+camera,7,1.0,1.0,1.0,
+canal,7,1.0,1.0,1.0,
+car,7,0.8571,0.8571,0.8571,bus
+carrot,7,0.875,1.0,0.9333,
+cartoon,7,0.875,1.0,0.9333,
+castle,7,1.0,1.0,1.0,
+cat,8,1.0,1.0,1.0,
+cauliflower,7,1.0,1.0,1.0,
+celebration,8,1.0,1.0,1.0,
+cey,7,0.8333,0.7143,0.7692,r(single-handed-letter); v(single-handed-letter)
+chair,7,0.75,0.8571,0.8,jeans-pants
+chairman,7,1.0,0.8571,0.9231,urdu
+chakwal,7,1.0,1.0,1.0,
+chana-chaat,7,0.8571,0.8571,0.8571,penalty
+chauburji,7,1.0,1.0,1.0,
+chaudhary,7,1.0,1.0,1.0,
+chcha,7,1.0,1.0,1.0,
+chchi,7,1.0,1.0,1.0,
+cheif,8,0.6364,0.875,0.7368,monitor(prefect)
+chey,7,1.0,0.7143,0.8333,h(single-handed-letter); h(single-handed-letter)
+chicken,7,0.75,0.8571,0.8,work
+chicken-meat,7,0.7778,1.0,0.875,
+china,7,1.0,1.0,1.0,
+china-clay,7,1.0,1.0,1.0,
+chips(fries),7,1.0,1.0,1.0,
+christian,7,1.0,1.0,1.0,
+chuky(have),7,1.0,0.8571,0.9231,thy
+city,7,1.0,1.0,1.0,
+classroom,7,1.0,1.0,1.0,
+clay,7,1.0,1.0,1.0,
+closet,8,1.0,1.0,1.0,
+coal,7,1.0,0.8571,0.9231,story
+coconut,7,1.0,0.7143,0.8333,july; application(request)
+coffee,7,1.0,0.8571,0.9231,tea
+cold,8,1.0,0.875,0.9333,jeans-pants
+collection,7,1.0,0.8571,0.9231,lion
+college,7,0.875,1.0,0.9333,
+color,8,1.0,1.0,1.0,
+company(corporation),7,1.0,1.0,1.0,
+competition,7,1.0,1.0,1.0,
+complaint,7,0.8571,0.8571,0.8571,u(double-handed-letter)
+complete,7,1.0,1.0,1.0,
+continent,8,1.0,1.0,1.0,
+conversation,8,0.8,1.0,0.8889,
+coriander,8,1.0,1.0,1.0,
+country(homeland),7,1.0,1.0,1.0,
+cow,7,1.0,1.0,1.0,
+cow-meat,7,1.0,1.0,1.0,
+crocodile,7,1.0,1.0,1.0,
+crow,7,1.0,1.0,1.0,
+crowd,8,1.0,1.0,1.0,
+cruelty,7,0.625,0.7143,0.6667,it; it
+cucumber,7,0.6667,0.8571,0.75,prime-minister
+cunning,7,1.0,1.0,1.0,
+d(double-handed-letter),8,0.8,1.0,0.8889,
+d(single-handed-letter),8,0.6667,0.75,0.7059,conversation; toey
+dacoit,7,1.0,1.0,1.0,
+dahi-bhally,8,1.0,1.0,1.0,
+damage,7,1.0,1.0,1.0,
+date(calendar),8,1.0,1.0,1.0,
+daughter,8,1.0,1.0,1.0,
+day,8,1.0,1.0,1.0,
+day-after-tomorrow,7,0.875,1.0,0.9333,
+december,8,1.0,0.875,0.9333,forgive
+decent,7,0.8333,0.7143,0.7692,respect; identity-card
+decorated,8,0.875,0.875,0.875,lawyer
+defamation,8,1.0,0.875,0.9333,trouble
+dekhein,8,0.8889,1.0,0.9412,
+dekhi,8,1.0,1.0,1.0,
+dekho,8,1.0,1.0,1.0,
+dekhun,8,0.875,0.875,0.875,untruth
+dekhy,8,1.0,0.875,0.9333,gey
+deserted,7,1.0,1.0,1.0,
+desire,8,1.0,0.875,0.9333,admire
+desk,7,1.0,1.0,1.0,
+diary,7,1.0,1.0,1.0,
+difficult,7,1.0,0.8571,0.9231,balochistan
+dikha,8,1.0,1.0,1.0,
+discipline,7,1.0,0.8571,0.9231,hostel
+do-chashmi-heh,7,0.7778,1.0,0.875,
+doctor(physician),7,0.625,0.7143,0.6667,r(double-handed-letter); iran
+does(krta),7,1.0,1.0,1.0,
+does(krti),7,1.0,1.0,1.0,
+dog,7,1.0,0.8571,0.9231,decorated
+donkey,7,1.0,1.0,1.0,
+donkey-cart,7,1.0,1.0,1.0,
+drama,7,0.5455,0.8571,0.6667,with
+dream,8,1.0,0.875,0.9333,pink
+dubai,8,1.0,1.0,1.0,
+duck,8,0.7273,1.0,0.8421,
+duplicate,7,1.0,1.0,1.0,
+duty,7,1.0,1.0,1.0,
+e(double-handed-letter),8,0.625,0.625,0.625,i(double-handed-letter); sharpener; i(double-handed-letter)
+e(single-handed-letter),8,1.0,0.875,0.9333,i(single-handed-letter)
+easy,8,1.0,1.0,1.0,
+egg,8,1.0,1.0,1.0,
+eggplant,8,0.875,0.875,0.875,hurry
+election,8,0.7,0.875,0.7778,in
+elephant,7,1.0,1.0,1.0,
+embarrassed,7,0.8571,0.8571,0.8571,start
+emergency,8,1.0,1.0,1.0,
+enemy,8,0.8889,1.0,0.9412,
+england,8,0.875,0.875,0.875,kebab
+english(language),8,1.0,1.0,1.0,
+eraser,8,0.25,0.25,0.25,tortoise; kebab; teacher; a(double-handed-letter); cucumber; t(double-handed-letter)
+ethnicity,7,1.0,1.0,1.0,
+eve(first-woman),8,1.0,1.0,1.0,
+evening,7,0.8571,0.8571,0.8571,include
+examination,8,0.8889,1.0,0.9412,
+excuse(justification),8,1.0,1.0,1.0,
+exhibition,7,0.8571,0.8571,0.8571,cartoon
+extravagant,7,1.0,1.0,1.0,
+f(double-handed-letter),8,0.4615,0.75,0.5714,second(unit-of-time); february
+f(single-handed-letter),8,0.8889,1.0,0.9412,
+factory,7,1.0,0.8571,0.9231,enemy
+fail,7,1.0,0.8571,0.9231,it
+faisal-mosque,7,1.0,1.0,1.0,
+faisalabad,7,1.0,1.0,1.0,
+faith,8,1.0,1.0,1.0,
+fajr,7,1.0,1.0,1.0,
+family,8,1.0,0.75,0.8571,f(double-handed-letter); e(double-handed-letter)
+famous,7,1.0,1.0,1.0,
+far,8,1.0,0.875,0.9333,a(double-handed-letter)
+farmer,7,0.875,1.0,0.9333,
+fashion,7,1.0,1.0,1.0,
+fashionable,7,1.0,0.8571,0.9231,hard-work
+fasting,8,0.4,0.25,0.3077,hot; hot; hot; hot; hot; hot
+fate,7,1.0,1.0,1.0,
+fearsome,8,1.0,1.0,1.0,
+feast,8,0.8889,1.0,0.9412,
+february,7,0.5,0.2857,0.3636,f(double-handed-letter); f(double-handed-letter); f(double-handed-letter); f(double-handed-letter); f(double-handed-letter)
+feminine,7,1.0,1.0,1.0,
+few,7,0.8,0.5714,0.6667,fool; 100; that
+fighter-jet,8,0.875,0.875,0.875,alif-mad
+final,8,1.0,1.0,1.0,
+find,7,1.0,1.0,1.0,
+first,7,1.0,0.8571,0.9231,carrot
+fish,7,1.0,0.7143,0.8333,various; rat
+fit,7,1.0,1.0,1.0,
+flour,8,0.6667,1.0,0.8,
+flower,7,1.0,0.8571,0.9231,aap
+focus,7,1.0,0.7143,0.8333,pomegranate; thursday
+fool,8,0.8889,1.0,0.9412,
+forgive,7,0.5455,0.8571,0.6667,purple
+foundation,8,1.0,1.0,1.0,
+founder,8,1.0,1.0,1.0,
+fraud,7,1.0,1.0,1.0,
+free(at-liberty),8,1.0,1.0,1.0,
+freedom,8,1.0,1.0,1.0,
+friday,8,1.0,1.0,1.0,
+friend,8,0.8571,0.75,0.8,i(double-handed-letter); e(double-handed-letter)
+frock,7,1.0,1.0,1.0,
+frog,7,1.0,0.8571,0.9231,tortoise
+from,7,1.0,1.0,1.0,
+fruit,7,1.0,1.0,1.0,
+fun,7,1.0,0.8571,0.9231,f(single-handed-letter)
+g(double-handed-letter),8,0.6667,1.0,0.8,
+g(single-handed-letter),8,0.8,1.0,0.8889,
+ga(will),7,0.8571,0.8571,0.8571,gangster
+gaein,7,0.875,1.0,0.9333,
+gangster,8,0.7778,0.875,0.8235,9
+garden,8,1.0,1.0,1.0,
+garlic,7,0.875,1.0,0.9333,
+gate(noun),7,1.0,1.0,1.0,
+gei,7,0.6,0.4286,0.5,rhi(-ing-auxiliary-verb); gi; rhi(-ing-auxiliary-verb); apni
+gey,7,0.7143,0.7143,0.7143,mery; gy
+gi,7,0.8571,0.8571,0.8571,rhi(-ing-auxiliary-verb)
+gia,7,1.0,0.7143,0.8333,mera; ga(will)
+ginger,8,0.8,1.0,0.8889,
+giraffe,8,1.0,1.0,1.0,
+girl,7,1.0,1.0,1.0,
+give,8,1.0,1.0,1.0,
+goat,8,1.0,1.0,1.0,
+goat-meat,8,1.0,1.0,1.0,
+gol-heh,7,1.0,0.8571,0.9231,r(single-handed-letter)
+gold,7,1.0,1.0,1.0,
+good,8,0.8571,0.75,0.8,alayhe-assallam; alayhe-assallam
+government,7,1.0,0.8571,0.9231,g(double-handed-letter)
+grape,8,1.0,1.0,1.0,
+grave(burial),7,1.0,1.0,1.0,
+graveyard,7,1.0,1.0,1.0,
+greed,7,1.0,1.0,1.0,
+green-chilli,7,1.0,1.0,1.0,
+grey,7,0.75,0.8571,0.8,shame
+ground(land),8,1.0,1.0,1.0,
+guardianship,8,0.7778,0.875,0.8235,chana-chaat
+guava,8,0.8333,0.625,0.7143,obedience; program; sweets
+gujarat,7,1.0,1.0,1.0,
+gujranwala,7,1.0,1.0,1.0,
+gy,7,0.8571,0.8571,0.8571,week
+h(double-handed-letter),8,1.0,0.875,0.9333,v(double-handed-letter)
+h(single-handed-letter),8,0.7778,0.875,0.8235,alayhe-assallam
+habit,7,1.0,1.0,1.0,
+hadith,8,1.0,1.0,1.0,
+hailstorm,7,1.0,1.0,1.0,
+hajj,8,1.0,1.0,1.0,
+half-an-hour,8,1.0,1.0,1.0,
+happiness,8,0.7778,0.875,0.8235,aap
+happy-talk,8,0.8889,1.0,0.9412,
+hard-work,7,0.875,1.0,0.9333,
+has(chuka),7,1.0,0.8571,0.9231,ka
+has(chuki),7,1.0,1.0,1.0,
+hate,7,1.0,1.0,1.0,
+hazrat-abu-bakr,8,1.0,1.0,1.0,
+hazrat-adam,8,1.0,1.0,1.0,
+hazrat-ali,8,1.0,1.0,1.0,
+hazrat-muhammad,8,1.0,1.0,1.0,
+hazrat-omar,8,1.0,1.0,1.0,
+hazrat-osman,8,1.0,1.0,1.0,
+heart-broken,7,1.0,1.0,1.0,
+heat(noun),7,1.0,1.0,1.0,
+heaven,8,1.0,1.0,1.0,
+hell,8,1.0,1.0,1.0,
+help,7,1.0,0.8571,0.9231,break(pause)
+here,7,1.0,1.0,1.0,
+hindu,7,1.0,1.0,1.0,
+hm(we)-aaein,7,1.0,1.0,1.0,
+hm(we)-jaein-gy,7,1.0,1.0,1.0,
+hmara,7,0.875,1.0,0.9333,
+hmari,7,0.875,1.0,0.9333,
+hmari-zban-ki-grh-khol,7,1.0,1.0,1.0,
+hmary,7,1.0,1.0,1.0,
+hmary-ilm-mein(in)-azafh-amen,7,1.0,1.0,1.0,
+holiday,7,1.0,1.0,1.0,
+horse,7,1.0,0.7143,0.8333,sugarcane; backbiting
+hospital,7,1.0,1.0,1.0,
+hostel,7,0.875,1.0,0.9333,
+hot,7,0.4167,0.7143,0.5263,fasting; fasting
+hotel,7,1.0,1.0,1.0,
+house,7,0.7143,0.7143,0.7143,w(double-handed-letter); forgive
+hurry,8,0.7778,0.875,0.8235,alayhe-assallam
+husband,7,0.8571,0.8571,0.8571,complaint
+i(double-handed-letter),8,0.7,0.875,0.7778,e(double-handed-letter)
+i(me),7,1.0,0.8571,0.9231,today
+i(single-handed-letter),8,0.6667,1.0,0.8,
+icecream,8,1.0,1.0,1.0,
+identity-card,7,0.8571,0.8571,0.8571,noise
+ignore,7,1.0,1.0,1.0,
+ill,8,0.8,1.0,0.8889,
+illiterate,8,1.0,1.0,1.0,
+imam,8,1.0,1.0,1.0,
+in,7,0.8,0.5714,0.6667,election; benefit; election
+include,7,0.8571,0.8571,0.8571,perhaps
+indeed,7,0.875,1.0,0.9333,
+india,8,1.0,1.0,1.0,
+infidel,7,1.0,0.8571,0.9231,timetable
+inflation(economic),7,0.8571,0.8571,0.8571,beg
+information,7,1.0,1.0,1.0,
+ink,7,1.0,1.0,1.0,
+interesting,8,1.0,1.0,1.0,
+iran,8,0.8,1.0,0.8889,
+iraq,7,1.0,0.8571,0.9231,zoein
+iron(metal),7,1.0,1.0,1.0,
+irrigation,8,1.0,1.0,1.0,
+is,7,1.0,1.0,1.0,
+isha,7,1.0,1.0,1.0,
+islamabad,8,0.8,1.0,0.8889,
+islamiat,8,1.0,1.0,1.0,
+it,7,0.5556,0.7143,0.625,today; cruelty
+j(double-handed-letter),8,1.0,0.875,0.9333,busy
+j(single-handed-letter),8,0.8889,1.0,0.9412,
+jaein,8,1.0,1.0,1.0,
+jaey,8,1.0,0.875,0.9333,j(single-handed-letter)
+jamun,8,1.0,0.875,0.9333,sargodha
+january,8,1.0,1.0,1.0,
+jao,8,0.875,0.875,0.875,o(single-handed-letter)
+japan,8,1.0,1.0,1.0,
+jaun,8,1.0,1.0,1.0,
+jeans-pants,8,0.7778,0.875,0.8235,chair
+jeem,8,1.0,1.0,1.0,
+jhelum,8,1.0,0.875,0.9333,poverty
+jihad,8,1.0,1.0,1.0,
+joke,7,1.0,1.0,1.0,
+judge(noun),8,1.0,1.0,1.0,
+juice,8,1.0,1.0,1.0,
+july,8,0.8,1.0,0.8889,
+june,8,1.0,0.875,0.9333,punish
+jungle,8,1.0,1.0,1.0,
+k(double-handed-letter),8,0.875,0.875,0.875,preach
+k(single-handed-letter),8,0.4286,0.375,0.4,achievement; u(single-handed-letter); cey; u(single-handed-letter); u(single-handed-letter)
+ka,7,0.875,1.0,0.9333,
+kalma-chowk,7,1.0,1.0,1.0,
+kalmah,7,1.0,1.0,1.0,
+kameez,7,0.875,1.0,0.9333,
+kebab,7,0.4545,0.7143,0.5556,eraser; prime-minister
+kesa,7,1.0,1.0,1.0,
+kesi,7,1.0,0.8571,0.9231,rhi(-ing-auxiliary-verb)
+kesy,7,0.875,1.0,0.9333,
+khalh,8,0.875,0.875,0.875,when
+khalu,8,0.875,0.875,0.875,mamon
+khhey,8,1.0,1.0,1.0,
+khyber-pakhtunkhwa,8,1.0,1.0,1.0,
+krein,7,1.0,1.0,1.0,
+kro,7,1.0,1.0,1.0,
+krty(do),7,0.875,1.0,0.9333,
+krun,7,1.0,1.0,1.0,
+kry,7,1.0,0.8571,0.9231,krty(do)
+kuwait,7,1.0,1.0,1.0,
+l(single-handed-letter),8,1.0,1.0,1.0,
+laborer,7,1.0,1.0,1.0,
+lahore,7,1.0,1.0,1.0,
+law,7,1.0,1.0,1.0,
+lawyer,7,0.7778,1.0,0.875,
+lazy,8,1.0,1.0,1.0,
+lemon,7,0.8571,0.8571,0.8571,gey
+lentil,8,1.0,0.625,0.7692,guardianship; sister; guardianship
+liberty(place),7,1.0,1.0,1.0,
+library,7,1.0,1.0,1.0,
+limestone,7,1.0,1.0,1.0,
+lion,7,0.8571,0.8571,0.8571,g(double-handed-letter)
+liy(for),7,0.5,0.8571,0.6316,me
+loan,8,1.0,1.0,1.0,
+m(double-handed-letter),8,0.3333,0.25,0.2857,tortoise; v(double-handed-letter); v(double-handed-letter); n(double-handed-letter); f(double-handed-letter); reconcile
+m(single-handed-letter),8,0.6,0.75,0.6667,p(single-handed-letter); lemon
+maghrib,7,0.6,0.8571,0.7059,muslim
+main(i)-aaun,7,1.0,1.0,1.0,
+make,8,1.0,1.0,1.0,
+male,8,0.7273,1.0,0.8421,
+mamon,7,0.7143,0.7143,0.7143,10000; phupha
+mango,8,1.0,1.0,1.0,
+march(month),7,0.7,1.0,0.8235,
+market,8,1.0,0.875,0.9333,examination
+masculine,7,1.0,1.0,1.0,
+maternal-grandfather,7,1.0,1.0,1.0,
+maternal-grandmother,7,0.5556,0.7143,0.625,phuphi; mmani
+may(month),7,1.0,0.8571,0.9231,march(month)
+me,7,0.7143,0.7143,0.7143,doctor(physician); liy(for)
+medication,8,1.0,0.875,0.9333,admire
+meeting(noun),7,1.0,1.0,1.0,
+melon,8,1.0,1.0,1.0,
+mera,7,0.625,0.7143,0.6667,apna(zati); hmara
+mercy,8,1.0,1.0,1.0,
+meri,7,0.8,0.5714,0.6667,apni; apni; hmari
+mery,7,0.7,1.0,0.8235,
+meter-rod,7,1.0,1.0,1.0,
+middle,8,1.0,1.0,1.0,
+milk,8,1.0,1.0,1.0,
+minar-e-pakistan,7,1.0,1.0,1.0,
+minute(unit-of-time),7,0.75,0.4286,0.5455,second(unit-of-time); flour; second(unit-of-time); second(unit-of-time)
+miser,7,1.0,0.7143,0.8333,village; quick
+mmani,7,0.75,0.4286,0.5455,maternal-grandmother; maternal-grandmother; phuphi; maternal-grandmother
+monitor(prefect),7,0.75,0.8571,0.8,me
+monkey,8,1.0,0.875,0.9333,place
+monotheism,8,1.0,1.0,1.0,
+month,7,1.0,1.0,1.0,
+moon,7,1.0,1.0,1.0,
+morning,7,1.0,0.7143,0.8333,happiness; nonsense
+mosque,7,1.0,1.0,1.0,
+mother,7,1.0,1.0,1.0,
+motorcycle,7,1.0,1.0,1.0,
+mountain,7,1.0,1.0,1.0,
+movie,7,1.0,0.8571,0.9231,feast
+multan,7,1.0,1.0,1.0,
+murree,7,1.0,1.0,1.0,
+museum,8,1.0,0.875,0.9333,farmer
+muslim,7,0.875,1.0,0.9333,
+n(double-handed-letter),8,0.0,0.0,0.0,march(month); train(vehicle); v(double-handed-letter); m(double-handed-letter); m(double-handed-letter); february; right-now; v(double-handed-letter)
+n(single-handed-letter),8,0.4444,0.5,0.4706,9; weak; m(single-handed-letter); m(single-handed-letter)
+naan,7,1.0,1.0,1.0,
+name,7,1.0,1.0,1.0,
+nawab,7,1.0,1.0,1.0,
+near,7,0.8571,0.8571,0.8571,cheif
+necessary,7,1.0,1.0,1.0,
+neighbors,7,1.0,1.0,1.0,
+new,7,1.0,0.8571,0.9231,yogurt
+newspaper,8,1.0,1.0,1.0,
+next,8,1.0,1.0,1.0,
+night,8,1.0,1.0,1.0,
+noise,7,0.8571,0.8571,0.8571,husband
+nonsense,8,0.6667,1.0,0.8,
+noodles,7,1.0,1.0,1.0,
+noon,8,0.8,1.0,0.8889,
+noon-guna,7,1.0,1.0,1.0,
+not,7,1.0,1.0,1.0,
+notebook,7,1.0,0.8571,0.9231,ship(boat)
+ny,7,1.0,0.7143,0.8333,of(ky); tmhary
+o(single-handed-letter),8,0.6667,0.75,0.7059,liy(for); do-chashmi-heh
+obedience,8,0.8571,0.75,0.8,biscuit; biscuit
+of(ki),7,1.0,1.0,1.0,
+of(ky),7,0.8571,0.8571,0.8571,10000000
+office,8,1.0,0.875,0.9333,fighter-jet
+okra,8,1.0,0.875,0.9333,alayhe-assallam
+old-man,8,1.0,1.0,1.0,
+old-woman,8,1.0,0.75,0.8571,nonsense; guava
+onion,7,1.0,1.0,1.0,
+orange(color),7,0.8333,0.7143,0.7692,wait; rrey
+orange(fruit),7,1.0,1.0,1.0,
+owl,8,1.0,1.0,1.0,
+owner,7,1.0,1.0,1.0,
+p(double-handed-letter),8,1.0,0.625,0.7692,cucumber; d(double-handed-letter); d(double-handed-letter)
+p(single-handed-letter),8,0.6667,0.5,0.5714,trousers; today; m(single-handed-letter); n(single-handed-letter)
+pakistan-studies,7,1.0,1.0,1.0,
+papa,8,0.75,0.75,0.75,alayhe-assallam; n(single-handed-letter)
+parrot,7,1.0,0.8571,0.9231,hot
+pass(succeed),7,1.0,0.8571,0.9231,papa
+paternal-grandfather,8,1.0,1.0,1.0,
+paternal-grandmother,8,1.0,1.0,1.0,
+patient(sick),7,1.0,1.0,1.0,
+peacock,7,1.0,1.0,1.0,
+pen,7,1.0,1.0,1.0,
+penalty,8,0.875,0.875,0.875,cruelty
+pencil,7,1.0,0.5714,0.7273,wait; t(single-handed-letter); urdu
+people,7,1.0,1.0,1.0,
+perhaps,7,0.75,0.8571,0.8,beverage
+peshawar,7,1.0,1.0,1.0,
+photo,8,1.0,1.0,1.0,
+phupha,7,0.8,0.5714,0.6667,khalu; eggplant; mamon
+phuphi,7,0.7143,0.7143,0.7143,maternal-grandmother; khalh
+pigeon,7,1.0,1.0,1.0,
+pineapple,8,1.0,1.0,1.0,
+pink,7,0.875,1.0,0.9333,
+place,8,0.7778,0.875,0.8235,q(single-handed-letter)
+plants,7,1.0,1.0,1.0,
+play(sports),7,1.0,1.0,1.0,
+pleasant,8,1.0,1.0,1.0,
+plural,8,1.0,1.0,1.0,
+poet,7,1.0,1.0,1.0,
+police-officer,7,1.0,1.0,1.0,
+pomegranate,8,0.8,1.0,0.8889,
+population,8,1.0,1.0,1.0,
+post-office,7,1.0,1.0,1.0,
+potato,8,1.0,0.875,0.9333,preach
+poverty,7,0.875,1.0,0.9333,
+preach,8,0.75,0.75,0.75,ill; k(double-handed-letter)
+prime-minister,7,0.7,1.0,0.8235,
+principal,7,1.0,1.0,1.0,
+principle,8,1.0,0.875,0.9333,singular
+procession,8,0.8889,1.0,0.9412,
+program,7,0.6364,1.0,0.7778,
+promise,7,1.0,1.0,1.0,
+prophet,7,1.0,1.0,1.0,
+proud,7,1.0,0.7143,0.8333,good; grey
+province,7,1.0,1.0,1.0,
+punctuality,7,1.0,1.0,1.0,
+punish,8,0.875,0.875,0.875,eraser
+punjab,7,1.0,0.8571,0.9231,toffee
+purple,8,0.75,0.75,0.75,forgive; flour
+purpose,7,1.0,0.7143,0.8333,x(single-handed-letter); indeed
+q(double-handed-letter),8,1.0,0.75,0.8571,a(double-handed-letter); cheif
+q(single-handed-letter),8,0.2222,0.25,0.2353,9; 9; 9; 9; n(single-handed-letter); right-now
+quaid-e-azam,7,1.0,1.0,1.0,
+quick,8,0.8571,0.75,0.8,t(single-handed-letter); monitor(prefect)
+quran,7,1.0,1.0,1.0,
+r(double-handed-letter),8,0.375,0.375,0.375,kebab; train(vehicle); tortoise; rawalpindi; stapler
+r(single-handed-letter),8,0.4444,0.5,0.4706,k(single-handed-letter); v(single-handed-letter); rrey; v(single-handed-letter)
+radish,7,1.0,1.0,1.0,
+railway-station,8,1.0,0.75,0.8571,train(vehicle); butter
+rain,8,1.0,0.625,0.7692,do-chashmi-heh; sun; noon
+rainbow,7,1.0,1.0,1.0,
+rat,7,0.8333,0.7143,0.7692,village; village
+rawalpindi,8,0.6667,0.5,0.5714,stapler; tractor; reconcile; right-now
+rebellion,8,1.0,1.0,1.0,
+reconcile,7,0.7778,1.0,0.875,
+red,7,0.4286,0.4286,0.4286,untruth; white; untruth; white
+red-chilli,7,1.0,1.0,1.0,
+relative(family),8,1.0,1.0,1.0,
+relax,8,1.0,1.0,1.0,
+respect,8,0.8889,1.0,0.9412,
+responsible,8,1.0,1.0,1.0,
+restaurant,8,1.0,1.0,1.0,
+result,8,1.0,1.0,1.0,
+reward(spiritual),8,1.0,1.0,1.0,
+rha(-ing-auxiliary-verb),8,1.0,1.0,1.0,
+rhi(-ing-auxiliary-verb),8,0.5833,0.875,0.7,gei
+rhin(-ing-auxiliary-verb),8,1.0,1.0,1.0,
+rho(-ing-auxiliary-verb),8,1.0,0.625,0.7692,happy-talk; jao; o(single-handed-letter)
+rhy(-ing-auxiliary-verb),8,1.0,1.0,1.0,
+rice,7,1.0,1.0,1.0,
+rickshaw,8,1.0,1.0,1.0,
+right(entitlement),8,0.875,0.875,0.875,we
+right-now,8,0.6,0.75,0.6667,ab; inflation(economic)
+river,8,1.0,0.875,0.9333,use
+road,7,1.0,1.0,1.0,
+roti,8,1.0,0.875,0.9333,forgive
+rrey,7,0.5,0.4286,0.4615,u(single-handed-letter); r(single-handed-letter); zaal; conversation
+rumor,8,0.8571,0.75,0.8,o(single-handed-letter); brother
+s(double-handed-letter),8,1.0,0.875,0.9333,friend
+s(single-handed-letter),8,0.75,0.75,0.75,a(single-handed-letter); sheen
+safe,8,1.0,1.0,1.0,
+sahiwal,8,1.0,0.875,0.9333,m(double-handed-letter)
+salat,7,1.0,1.0,1.0,
+salt,7,1.0,1.0,1.0,
+samosa,8,1.0,1.0,1.0,
+sargodha,8,0.8889,1.0,0.9412,
+satan,7,1.0,0.7143,0.8333,c(double-handed-letter); unnecessary
+saturday,7,1.0,1.0,1.0,
+saudi-arabia,8,1.0,1.0,1.0,
+scarf,8,1.0,1.0,1.0,
+school,7,1.0,1.0,1.0,
+school-canteen,7,1.0,1.0,1.0,
+science,8,1.0,1.0,1.0,
+sea,8,1.0,1.0,1.0,
+search,8,1.0,0.75,0.8571,thursday; exhibition
+second(unit-of-time),7,0.5,0.7143,0.5882,minute(unit-of-time); drama
+security-guard,7,1.0,1.0,1.0,
+selfishness,8,1.0,1.0,1.0,
+servant,7,1.0,1.0,1.0,
+shadow,8,1.0,1.0,1.0,
+shame,7,0.7143,0.7143,0.7143,embarrassed; grey
+sharpener,7,0.875,1.0,0.9333,
+sheen,7,0.875,1.0,0.9333,
+sheikhupura,7,0.875,1.0,0.9333,
+ship(boat),8,0.6667,0.75,0.7059,program; flour
+shirt,7,0.8333,0.7143,0.7692,kameez; decent
+shop,8,1.0,1.0,1.0,
+shut,8,1.0,1.0,1.0,
+sialkot,7,1.0,0.8571,0.9231,procession
+silver,7,1.0,1.0,1.0,
+sin,7,1.0,1.0,1.0,
+sindh,8,1.0,1.0,1.0,
+singular,7,0.875,1.0,0.9333,
+sister,8,0.8889,1.0,0.9412,
+sisters-daughter,8,0.8,1.0,0.8889,
+sisters-son,8,1.0,0.75,0.8571,sisters-daughter; sisters-daughter
+sky,8,1.0,1.0,1.0,
+slippers,8,1.0,1.0,1.0,
+snatch,7,1.0,0.8571,0.9231,drama
+society,7,1.0,1.0,1.0,
+solider,7,0.75,0.8571,0.8,x(single-handed-letter)
+son,8,1.0,0.875,0.9333,ginger
+soup,7,1.0,0.8571,0.9231,garlic
+sparrow,7,1.0,1.0,1.0,
+spectacle,8,1.0,1.0,1.0,
+spinach,7,1.0,1.0,1.0,
+spoiled,8,1.0,0.875,0.9333,gangster
+sports,7,1.0,1.0,1.0,
+spring(season),8,1.0,0.875,0.9333,rumor
+spring(water-basin),7,1.0,1.0,1.0,
+spy,8,1.0,0.75,0.8571,ballpoint; perhaps
+stadium,7,1.0,1.0,1.0,
+staffroom,7,1.0,1.0,1.0,
+stapler,7,0.6,0.4286,0.5,kebab; flour; prime-minister; rawalpindi
+stars,8,1.0,0.875,0.9333,urdu
+start,7,0.8333,0.7143,0.7692,beggar; shirt
+storm,8,1.0,1.0,1.0,
+story,7,0.8571,0.8571,0.8571,suggestion
+strawberry,8,1.0,0.875,0.9333,dekhun
+streets,7,1.0,1.0,1.0,
+stroll,7,1.0,1.0,1.0,
+stubbornness,7,1.0,0.8571,0.9231,college
+student,7,1.0,1.0,1.0,
+suaad,7,0.875,1.0,0.9333,
+sudden,8,1.0,1.0,1.0,
+sugar,7,1.0,1.0,1.0,
+sugarcane,7,0.8571,0.8571,0.8571,england
+suggestion,7,0.875,1.0,0.9333,
+sun,7,0.8571,0.8571,0.8571,noon
+sunday,8,1.0,1.0,1.0,
+sweets,7,0.8571,0.8571,0.8571,red
+system,7,1.0,1.0,1.0,
+t(double-handed-letter),8,0.6667,0.25,0.3636,tortoise; train(vehicle); eraser; r(double-handed-letter); r(double-handed-letter); walk
+t(single-handed-letter),8,0.5714,0.5,0.5333,s(single-handed-letter); a(single-handed-letter); work; s(single-handed-letter)
+tax,7,1.0,1.0,1.0,
+tea,7,0.875,1.0,0.9333,
+teacher,8,0.7778,0.875,0.8235,eraser
+tey,8,1.0,0.875,0.9333,tomorrow
+tha,8,1.0,1.0,1.0,
+that,7,0.875,1.0,0.9333,
+there,7,1.0,1.0,1.0,
+thi,8,1.0,0.875,0.9333,rhi(-ing-auxiliary-verb)
+thief,7,1.0,0.7143,0.8333,we; workshy
+thirst,7,1.0,0.8571,0.9231,am
+thursday,8,0.7273,1.0,0.8421,
+thy,8,0.8889,1.0,0.9412,
+time,7,1.0,1.0,1.0,
+timetable,7,0.875,1.0,0.9333,
+tm,8,1.0,1.0,1.0,
+tm-aao,8,1.0,1.0,1.0,
+tmhara,8,1.0,1.0,1.0,
+tmhari,8,1.0,1.0,1.0,
+tmhary,8,0.8889,1.0,0.9412,
+tmhein,8,1.0,1.0,1.0,
+to,7,0.875,1.0,0.9333,
+today,8,0.6667,0.75,0.7059,it; cruelty
+toey,7,0.8,0.5714,0.6667,d(single-handed-letter); d(single-handed-letter); d(single-handed-letter)
+toffee,7,0.875,1.0,0.9333,
+tomato,7,0.875,1.0,0.9333,
+tomb,7,1.0,1.0,1.0,
+tomorrow,7,0.8571,0.8571,0.8571,weak
+tools,8,1.0,0.875,0.9333,sheikhupura
+tortoise,7,0.5,0.8571,0.6316,second(unit-of-time)
+tractor,7,0.875,1.0,0.9333,
+train(vehicle),7,0.4615,0.8571,0.6,teacher
+transform,8,1.0,0.75,0.8571,use; beg
+tree,8,1.0,0.875,0.9333,bus
+trouble,7,0.875,1.0,0.9333,
+trousers,7,0.875,1.0,0.9333,
+true,7,1.0,0.5714,0.7273,liy(for); pomegranate; liy(for)
+try,7,1.0,1.0,1.0,
+turkey(country),8,1.0,1.0,1.0,
+tv,7,1.0,1.0,1.0,
+u(double-handed-letter),8,0.6667,0.25,0.3636,train(vehicle); train(vehicle); eraser; r(double-handed-letter); doctor(physician); anxious
+u(single-handed-letter),8,0.375,0.375,0.375,k(single-handed-letter); r(single-handed-letter); v(single-handed-letter); r(single-handed-letter); rrey
+unhappy,8,1.0,0.75,0.8571,happiness; nonsense
+uniform(costume),7,1.0,1.0,1.0,
+university,7,1.0,1.0,1.0,
+unnecessary,7,0.8333,0.7143,0.7692,5; 5
+unoccupied,7,1.0,1.0,1.0,
+until,8,1.0,1.0,1.0,
+untruth,8,0.4615,0.75,0.5714,program; red
+unwell,8,0.875,0.875,0.875,bag(noun)
+upset,7,1.0,1.0,1.0,
+urdu,8,0.7,0.875,0.7778,alif-mad
+us(we),7,1.0,1.0,1.0,
+use,8,0.6667,0.75,0.7059,q(single-handed-letter); 1000
+v(double-handed-letter),8,0.4444,0.5,0.4706,tortoise; train(vehicle); n(double-handed-letter); m(double-handed-letter)
+v(single-handed-letter),8,0.5455,0.75,0.6316,k(single-handed-letter); achievement
+van,7,1.0,1.0,1.0,
+various,7,0.8333,0.7143,0.7692,ship(boat); what
+vegetables,8,1.0,0.875,0.9333,august(month)
+verse(quran),8,1.0,1.0,1.0,
+very,8,1.0,1.0,1.0,
+village,7,0.5556,0.7143,0.625,use; hurry
+volcano,8,1.0,1.0,1.0,
+w(double-handed-letter),8,0.7778,0.875,0.8235,house
+w(single-handed-letter),8,1.0,0.875,0.9333,b(single-handed-letter)
+wait,8,0.5,0.5,0.5,untruth; solider; x(single-handed-letter); solider
+wake,8,1.0,1.0,1.0,
+walk,7,0.875,1.0,0.9333,
+washroom,7,1.0,1.0,1.0,
+watermelon,8,1.0,1.0,1.0,
+we,7,0.75,0.8571,0.8,iran
+weak,7,0.7143,0.7143,0.7143,cheif; beggar
+wealth,8,1.0,0.875,0.9333,backbiting
+weather,7,1.0,1.0,1.0,
+wedding,7,0.75,0.8571,0.8,z(double-handed-letter)
+week,7,0.6667,0.8571,0.75,q(single-handed-letter)
+welcome(reception),8,1.0,1.0,1.0,
+what,7,0.625,0.7143,0.6667,world; aap
+when,7,0.8571,0.8571,0.8571,age
+white,8,0.5714,0.5,0.5333,red; untruth; untruth; untruth
+who,7,1.0,1.0,1.0,
+whom,7,1.0,1.0,1.0,
+wife,8,1.0,0.875,0.9333,wedding
+wise,7,1.0,1.0,1.0,
+with,8,0.875,0.875,0.875,drama
+wo-aaei(came),7,1.0,0.7143,0.8333,wo-aaey; apni
+wo-aaey,7,0.7778,1.0,0.875,
+wo-aaia(came),7,1.0,0.7143,0.8333,wo-aaey; wo-gia-tha
+wo-gia-tha,7,0.875,1.0,0.9333,
+woman,7,1.0,0.8571,0.9231,red
+word,8,0.875,0.875,0.875,wait
+work,7,0.625,0.7143,0.6667,t(single-handed-letter); chicken
+workout,7,1.0,1.0,1.0,
+workshy,7,0.875,1.0,0.9333,
+world,8,0.8571,0.75,0.8,what; what
+worry,7,1.0,1.0,1.0,
+wrong,7,1.0,1.0,1.0,
+x(double-handed-letter),8,1.0,1.0,1.0,
+x(single-handed-letter),8,0.5385,0.875,0.6667,zaal
+y(double-handed-letter),8,0.8333,0.625,0.7143,doctor(physician); drama; 6
+y(single-handed-letter),8,1.0,1.0,1.0,
+year,8,1.0,0.875,0.9333,right(entitlement)
+yellow,7,1.0,0.8571,0.9231,white
+yogurt,8,0.8889,1.0,0.9412,
+z(double-handed-letter),8,0.875,0.875,0.875,r(double-handed-letter)
+z(single-handed-letter),8,1.0,1.0,1.0,
+zaal,8,0.6667,0.75,0.7059,x(single-handed-letter); wait
+zakat,8,1.0,1.0,1.0,
+zoein,7,0.75,0.4286,0.5455,zuaad; i(single-handed-letter); zuaad; 4
+zoo,7,1.0,1.0,1.0,
+zuaad,7,0.75,0.8571,0.8,i(single-handed-letter)
+zuhr,7,1.0,1.0,1.0,

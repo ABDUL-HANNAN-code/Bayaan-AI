@@ -1,0 +1,125 @@
+{
+ "names": 30,
+ "known": 1243,
+ "mean": {
+  "with the list": {
+   "sentence": 0.8444444444444444,
+   "letters": 0.9111111111111111,
+   "pauses": 0.7944444444444444
+  },
+  "name not on the list": {
+   "sentence": 0.12777777777777777,
+   "letters": 0.1611111111111111,
+   "pauses": 0.37222222222222223
+  },
+  "without a list": {
+   "sentence": 0.18333333333333332,
+   "letters": 0.25,
+   "pauses": 0.45
+  }
+ },
+ "people": {
+  "205_front": {
+   "with the list": {
+    "sentence": 0.6333333333333333,
+    "letters": 0.6666666666666666,
+    "pauses": 0.6333333333333333
+   },
+   "name not on the list": {
+    "sentence": 0.03333333333333333,
+    "letters": 0.0,
+    "pauses": 0.1
+   },
+   "without a list": {
+    "sentence": 0.03333333333333333,
+    "letters": 0.0,
+    "pauses": 0.1
+   }
+  },
+  "101_front": {
+   "with the list": {
+    "sentence": 0.9333333333333333,
+    "letters": 1.0,
+    "pauses": 1.0
+   },
+   "name not on the list": {
+    "sentence": 0.2,
+    "letters": 0.3,
+    "pauses": 0.5333333333333333
+   },
+   "without a list": {
+    "sentence": 0.2,
+    "letters": 0.36666666666666664,
+    "pauses": 0.6666666666666666
+   }
+  },
+  "255_front": {
+   "with the list": {
+    "sentence": 1.0,
+    "letters": 1.0,
+    "pauses": 1.0
+   },
+   "name not on the list": {
+    "sentence": 0.3,
+    "letters": 0.3,
+    "pauses": 0.7666666666666667
+   },
+   "without a list": {
+    "sentence": 0.4,
+    "letters": 0.4666666666666667,
+    "pauses": 0.8666666666666667
+   }
+  },
+  "151_front": {
+   "with the list": {
+    "sentence": 0.5333333333333333,
+    "letters": 0.8333333333333334,
+    "pauses": 0.5666666666666667
+   },
+   "name not on the list": {
+    "sentence": 0.03333333333333333,
+    "letters": 0.03333333333333333,
+    "pauses": 0.13333333333333333
+   },
+   "without a list": {
+    "sentence": 0.06666666666666667,
+    "letters": 0.03333333333333333,
+    "pauses": 0.16666666666666666
+   }
+  },
+  "253_front": {
+   "with the list": {
+    "sentence": 0.9666666666666667,
+    "letters": 0.9666666666666667,
+    "pauses": 0.6
+   },
+   "name not on the list": {
+    "sentence": 0.03333333333333333,
+    "letters": 0.06666666666666667,
+    "pauses": 0.06666666666666667
+   },
+   "without a list": {
+    "sentence": 0.06666666666666667,
+    "letters": 0.13333333333333333,
+    "pauses": 0.16666666666666666
+   }
+  },
+  "203_front": {
+   "with the list": {
+    "sentence": 1.0,
+    "letters": 1.0,
+    "pauses": 0.9666666666666667
+   },
+   "name not on the list": {
+    "sentence": 0.16666666666666666,
+    "letters": 0.26666666666666666,
+    "pauses": 0.6333333333333333
+   },
+   "without a list": {
+    "sentence": 0.3333333333333333,
+    "letters": 0.5,
+    "pauses": 0.7333333333333333
+   }
+  }
+ }
+}

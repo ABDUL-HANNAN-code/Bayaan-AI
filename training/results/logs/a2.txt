@@ -1,0 +1,6 @@
+train clips 7880 classes 789 {'205_front': 788, '206_front': 369, 'dict': 789} quiet signs 123 moving signs 607
+params 2.47 M
+ep 8 loss 2.719 acc 0.556 610s {'205_front': [76.0, 94.8], '206_front': [69.9, 92.4], 'dict': [68.7, 90.1], '205_front*': {'sign': 69.9, 'none': 63.4}, '206_front*': {'sign': 64.6, 'none': 65.1}, 'dict*': {'sign': 66.7, 'none': 77.7}}
+ep 16 loss 1.841 acc 0.820 992s {'205_front': [86.9, 97.8], '206_front': [83.2, 95.7], 'dict': [84.3, 95.3], '205_front*': {'sign': 79.6, 'none': 81.7}, '206_front*': {'sign': 77.1, 'none': 78.9}, 'dict*': {'sign': 80.0, 'none': 80.6}}
+ep 24 loss 1.549 acc 0.910 1309s {'205_front': [88.5, 98.1], '206_front': [83.5, 95.9], 'dict': [85.3, 96.3], '205_front*': {'sign': 83.2, 'none': 86.3}, '206_front*': {'sign': 80.8, 'none': 86.9}, 'dict*': {'sign': 81.3, 'none': 85.1}}
+ep 32 loss 1.455 acc 0.938 1593s {'205_front': [88.6, 98.2], '206_front': [84.0, 95.7], 'dict': [85.9, 96.6], '205_front*': {'sign': 83.2, 'none': 87.4}, '206_front*': {'sign': 81.1, 'none': 92.0}, 'dict*': {'sign': 82.5, 'none': 88.0}}

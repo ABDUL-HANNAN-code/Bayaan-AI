@@ -1,0 +1,102 @@
+{
+ "recordings": 380,
+ "before": 0.0526,
+ "after": 0.9026,
+ "each": {
+  "APPLE": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Allah": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Ap": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Duck": {
+   "before": 0.0,
+   "after": 0.9,
+   "n": 20
+  },
+  "Guava": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Jao": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Kesay": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Pigeon": {
+   "before": 0.0,
+   "after": 0.75,
+   "n": 20
+  },
+  "Watermelon": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "parrot": {
+   "before": 0.05,
+   "after": 0.95,
+   "n": 20
+  },
+  "Aj": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Allama Iqbal": {
+   "before": 0.0,
+   "after": 0.3,
+   "n": 20
+  },
+  "Bemar": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Dur hai": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Hain": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "Kab": {
+   "before": 0.0,
+   "after": 0.95,
+   "n": 20
+  },
+  "Muhammad Ali Jinnah": {
+   "before": 0.95,
+   "after": 1.0,
+   "n": 20
+  },
+  "Pineapple": {
+   "before": 0.0,
+   "after": 1.0,
+   "n": 20
+  },
+  "owl": {
+   "before": 0.0,
+   "after": 0.3,
+   "n": 20
+  }
+ }
+}

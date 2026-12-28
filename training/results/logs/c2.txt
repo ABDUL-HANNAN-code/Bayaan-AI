@@ -1,0 +1,6 @@
+train clips 7831 classes 790 {'151_front': 788, '255_front': 788} quiet signs 123 moving signs 613
+params 2.47 M
+ep 8 loss 2.685 acc 0.568 312s {'151_front': [69.7, 89.2], '255_front': [80.8, 96.4], '151_front*': {'sign': 64.8, 'none': 60.6}, '255_front*': {'sign': 75.6, 'none': 46.9}}
+ep 16 loss 1.863 acc 0.816 632s {'151_front': [80.5, 93.8], '255_front': [90.1, 98.6], '151_front*': {'sign': 75.8, 'none': 78.3}, '255_front*': {'sign': 84.8, 'none': 71.4}}
+ep 24 loss 1.578 acc 0.901 1055s {'151_front': [83.4, 95.3], '255_front': [91.9, 99.0], '151_front*': {'sign': 78.9, 'none': 89.1}, '255_front*': {'sign': 86.7, 'none': 80.0}}
+ep 32 loss 1.487 acc 0.933 1326s {'151_front': [84.0, 95.3], '255_front': [92.4, 99.1], '151_front*': {'sign': 80.6, 'none': 90.9}, '255_front*': {'sign': 89.0, 'none': 82.9}}

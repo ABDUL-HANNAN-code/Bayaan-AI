@@ -1,0 +1,442 @@
+# Test sentences for 4_language_model.py and 6_sentences.py. One sentence per line.
+What is your name?
+How are you?
+I am happy.
+I am ill.
+I am busy.
+I am free.
+I am proud.
+Who are you?
+Good morning.
+Good evening.
+Good night.
+Welcome.
+I want to go to school.
+I want tea.
+I want milk.
+I want help.
+I need a doctor.
+I need medicine.
+I need a job.
+I need a book.
+I want to go home.
+I want to go to the hospital.
+I want to go to the market.
+I want to buy fruit.
+My mother is a teacher.
+My father is a doctor.
+My brother is a student.
+My sister is a doctor.
+My husband is a lawyer.
+My friend is a poet.
+My daughter is a student.
+My family is in Lahore.
+He is my friend.
+She is my sister.
+He is a police officer.
+He is a good man.
+She is beautiful.
+This is my house.
+This is my book.
+This is my school.
+Where is the hospital?
+Where is the bank?
+Where is the washroom?
+Where is the market?
+Where is the bus stop?
+Where is the railway station?
+Where is the library?
+Where is my book?
+Where is your house?
+Where are you going?
+Where do you live?
+When is the exam?
+When is your birthday?
+When is the holiday?
+When will you come?
+Who is your teacher?
+Who is he?
+What is this?
+What is the time?
+What are you doing?
+What do you want?
+What is your age?
+Why are you sad?
+Why are you angry?
+I live in Lahore.
+I live in Islamabad.
+I live in Multan.
+I live in a village.
+I study in college.
+I work in a bank.
+I work in an office.
+I work in a factory.
+Today is Friday.
+Today is Sunday.
+Today is my birthday.
+Tomorrow is a holiday.
+Tomorrow is my exam.
+Tomorrow is Monday.
+Today is the wedding.
+I will come tomorrow.
+I will go to Lahore tomorrow.
+I will go to Islamabad on Friday.
+I will come in the evening.
+We will go.
+We will go to the garden.
+I am going to the mosque.
+I am going to school.
+I am going to the market.
+I am going to the office.
+We are going to the zoo.
+He is going to the university.
+The train is coming.
+The bus is coming.
+The guest is coming.
+The weather is good today.
+The weather is cold today.
+The weather is hot.
+It is raining.
+The tea is hot.
+The milk is cold.
+The tea is good.
+The food is good.
+The exam is difficult.
+The exam is easy.
+The question is easy.
+The market is far.
+The school is near.
+My house is far.
+The hospital is near.
+The dress is beautiful.
+The car is new.
+The book is interesting.
+The teacher is good.
+The teacher is angry.
+The patient is weak.
+The flower is beautiful.
+The cat is black.
+The cow is white.
+The car is red.
+I have a car.
+I have a dog.
+I have a question.
+I have a dream.
+I have work.
+I do not know.
+I do not want tea.
+I am not ill.
+I am not going.
+He is not a thief.
+This is not good.
+This is wrong.
+This is true.
+Please help me.
+Please wait.
+Give me the book.
+Give me the medicine.
+Give me the pen.
+Forgive me.
+Come here.
+Go home.
+Look here.
+Wait here.
+Do your work.
+Do not worry.
+Do not make noise.
+Do not be angry.
+Work hard.
+Hurry up.
+Respect your mother.
+Respect your teacher.
+Can you help me?
+Do you want tea?
+Do you want coffee?
+Are you ill?
+Are you a student?
+Is he your brother?
+Is this your book?
+How much is the medicine?
+How much is the book?
+I hate lies.
+I admire my father.
+My father goes to the office.
+My mother works in a hospital.
+The doctor is in the hospital.
+The teacher is in the classroom.
+The principal is in the office.
+The girl is playing.
+The boy is playing.
+The children are playing.
+The farmer is working.
+Pakistan is my country.
+Allah is one.
+Quran is the book of Allah.
+Lahore is a beautiful city.
+The sun is hot.
+The moon is beautiful.
+I am with my family.
+I will meet you tomorrow.
+The thief is in the house.
+There is danger.
+I am afraid.
+I came yesterday.
+He came today.
+She came today.
+He has gone.
+I passed the exam.
+He failed the exam.
+He is a very good teacher.
+I am very happy today.
+I am very tired.
+My brother goes to college.
+My sister works in a bank.
+Tea is ready.
+Where is the mosque?
+Where is the school?
+Where is the university?
+Where is the college?
+Where is the shop?
+Where is the hotel?
+Where is the restaurant?
+Where is the post office?
+Where is the stadium?
+Where is the zoo?
+Where is the garden?
+Where is my pen?
+Where is my newspaper?
+Where is your brother?
+Where is your sister?
+Where is your mother?
+Where is the doctor?
+Where is the principal?
+Where is the staffroom?
+Where is my camera?
+Where is my calculator?
+Where is the gate?
+Where is the bookshop?
+My brother is a farmer.
+My brother is a lawyer.
+My sister is a teacher.
+My sister is a student.
+My mother is a doctor.
+My mother is ill.
+My brother is ill.
+My sister is ill.
+My daughter is ill.
+He is a judge.
+He is a farmer.
+He is a lawyer.
+He is a laborer.
+He is my brother.
+She is my mother.
+She is my daughter.
+He is famous.
+He is lazy.
+He is wise.
+She is responsible.
+He is angry.
+He is ill.
+The judge is famous.
+The farmer is ill.
+The principal is angry.
+My neighbors are good.
+The student is lazy.
+The girl is wise.
+The old man is ill.
+My mother is angry.
+My brother is lazy.
+My sister is wise.
+I want juice.
+I want rice.
+I want bread.
+I want ice cream.
+I want an egg.
+I want a banana.
+I want an orange.
+I want sugar.
+I want salt.
+I want a samosa.
+I want yogurt.
+I want noodles.
+Do you want milk?
+Do you want juice?
+Do you want rice?
+Do you want ice cream?
+The milk is hot.
+The rice is hot.
+The egg is hot.
+I do not want milk.
+I do not want sugar.
+I am going to Lahore.
+I am going to Multan.
+I am going to Murree.
+I am going to the hospital.
+I am going to the library.
+I am going to college.
+I am going to the university.
+I am going to the garden.
+I am going to the shop.
+I am going to the stadium.
+We are going to Murree.
+We are going to Lahore.
+My brother is going to Dubai.
+My mother is going to the hospital.
+My sister is going to college.
+I live in Peshawar.
+I live in Gujrat.
+I live in Gujranwala.
+I live in Faisalabad.
+I live in Sargodha.
+He lives in Dubai.
+My sister lives in Lahore.
+My brother lives in Dubai.
+I work in a hospital.
+I work in a school.
+I work in a shop.
+I work in a hotel.
+My brother works in a factory.
+My brother works in a hotel.
+Today is Saturday.
+Today is a holiday.
+Today is Thursday.
+Tomorrow is Friday.
+Tomorrow is Sunday.
+Sunday is a holiday.
+The exam is on Friday.
+The exam is in March.
+My birthday is in April.
+My birthday is in July.
+My birthday is in January.
+I will come on Friday.
+I will come on Sunday.
+I will go to Lahore on Sunday.
+When is the meeting?
+The meeting is on Saturday.
+When is the result?
+When is the competition?
+When is Hajj?
+The weather is pleasant.
+The weather is very pleasant today.
+The garden is beautiful.
+The mosque is beautiful.
+Faisal Mosque is beautiful.
+Lahore is famous.
+The stadium is beautiful.
+The mountain is beautiful.
+The rainbow is beautiful.
+The peacock is beautiful.
+The sky is beautiful.
+The color is beautiful.
+The book is easy.
+The question is difficult.
+The newspaper is interesting.
+The program is interesting.
+The shop is shut.
+The gate is shut.
+The road is deserted.
+The hospital is far.
+The mosque is near.
+The hotel is beautiful.
+The library is near.
+The giraffe is beautiful.
+Give me the newspaper.
+Give me the calculator.
+Give me the milk.
+Give me the tea.
+Give me the salt.
+Give me the sugar.
+Give me the camera.
+Give me the photo.
+Respect your father.
+Respect your neighbors.
+Ignore him.
+Relax.
+Do not hate.
+Do not be lazy.
+Do not be upset.
+Make tea.
+Look at the sky.
+Look at the rainbow.
+I have a book.
+I have a cat.
+I have a cow.
+I have a camera.
+I have a motorcycle.
+I have a calculator.
+I have a sister.
+I have a brother.
+I have an exam tomorrow.
+I have a meeting.
+I am a student.
+I am a teacher.
+I am a farmer.
+I am a doctor.
+I am responsible.
+I am not angry.
+I am not lazy.
+I am not a student.
+I am not a doctor.
+I am upset.
+I am angry.
+I am lazy.
+I am very upset.
+I am very angry.
+I need a pen.
+I need sugar.
+I need information.
+I need a loan.
+I need a camera.
+Allama Iqbal is a famous poet.
+Islamabad is a beautiful city.
+Murree is beautiful.
+Badshahi Mosque is in Lahore.
+Minar-e-Pakistan is in Lahore.
+I am a Muslim.
+He is a Christian.
+The mosque is in Lahore.
+The teacher is in the school.
+The student is in the classroom.
+The student is in the library.
+The principal is in the staffroom.
+My brother studies in college.
+My sister studies at university.
+Science is easy.
+Science is difficult.
+Science is interesting.
+Islamiat is easy.
+Pakistan Studies is easy.
+The timetable is wrong.
+The result is good.
+Is your brother a student?
+Is your mother ill?
+Is your sister a doctor?
+Is she your sister?
+Is he your teacher?
+Are you angry?
+Are you a doctor?
+Are you a teacher?
+Are you busy?
+Are you free?
+Are you upset?
+The farmer is in the garden.
+The cat is in the house.
+The cow is in the garden.
+The patient is in the hospital.
+My mother is in the hospital.
+My sister is in college.
+My brother is in Dubai.
+My mother is in the house.
+The laborer is working.
+The people are in the stadium.
+The sparrow is in the garden.
+The elephant is in the zoo.
+The crocodile is in the zoo.
+The bunny is in the garden.
+Who is the principal?
+Who is the judge?
+Who is ill?
+Who is angry?
+What is your brother's name?
+What is your mother's name?
+What is your sister's name?

@@ -1,0 +1,668 @@
+{
+ "single_signs": {
+  "network 1": {
+   "tests": 5885,
+   "accuracy": 0.8700084961767205,
+   "among_five": 0.9639762107051827,
+   "precision": 0.8838698354579961,
+   "recall": 0.8710569253081943,
+   "f1": 0.8713583601427184,
+   "precision_weighted": 0.8830804651892662,
+   "recall_weighted": 0.8700084961767205,
+   "f1_weighted": 0.8704115392057661
+  },
+  "network 2": {
+   "tests": 5885,
+   "accuracy": 0.8937977909940527,
+   "among_five": 0.9751911639762108,
+   "precision": 0.9049261194248505,
+   "recall": 0.8943527918781726,
+   "f1": 0.8938706878165608,
+   "precision_weighted": 0.9044083387583812,
+   "recall_weighted": 0.8937977909940525,
+   "f1_weighted": 0.8933473576608296
+  },
+  "both": {
+   "tests": 5885,
+   "accuracy": 0.9050127442650807,
+   "among_five": 0.9765505522514868,
+   "precision": 0.9146748344717888,
+   "recall": 0.9056154822335025,
+   "f1": 0.9052275133523857,
+   "precision_weighted": 0.9142371199083179,
+   "recall_weighted": 0.9050127442650807,
+   "f1_weighted": 0.9047053278180849
+  }
+ },
+ "by_person": {
+  "205_front": {
+   "network 1": 0.8604060913705583,
+   "network 2": 0.8895939086294417,
+   "both": 0.9022842639593909
+  },
+  "206_front": {
+   "network 1": 0.8238482384823849,
+   "network 2": 0.8455284552845529,
+   "both": 0.8699186991869918
+  },
+  "dict": {
+   "network 1": 0.8083756345177665,
+   "network 2": 0.8743654822335025,
+   "both": 0.881979695431472
+  },
+  "101_front": {
+   "network 1": 0.9251269035532995,
+   "network 2": 0.9467005076142132,
+   "both": 0.9390862944162437
+  },
+  "253_front": {
+   "network 1": 0.8553299492385786,
+   "network 2": 0.8730964467005076,
+   "both": 0.8908629441624365
+  },
+  "151_front": {
+   "network 1": 0.817258883248731,
+   "network 2": 0.8401015228426396,
+   "both": 0.8578680203045685
+  },
+  "255_front": {
+   "network 1": 0.9314720812182741,
+   "network 2": 0.932741116751269,
+   "both": 0.949238578680203
+  },
+  "203_front": {
+   "network 1": 0.9137055837563451,
+   "network 2": 0.9225888324873096,
+   "both": 0.9302030456852792
+  }
+ },
+ "together": {
+  "both_right": 0.832625318606627,
+  "only_first": 0.037383177570093455,
+  "only_second": 0.06117247238742566,
+  "none": 0.06881903143585387,
+  "luck_against_1": 9.03757612746981e-33,
+  "luck_against_2": 6.217470999695536e-05
+ },
+ "f1_of_signs": {
+  "1.0": 375,
+  "0.9 to 1.0": 156,
+  "0.8 to 0.9": 124,
+  "0.7 to 0.8": 72,
+  "below 0.7": 61
+ },
+ "sentences": {
+  "both": {
+   "mean": {
+    "with_pauses": 0.8956916099773243,
+    "without_pauses": 0.7885802469135803,
+    "sign_errors": 0.04672778202189967,
+    "sign_errors_without_pauses": 0.09949655537890834
+   },
+   "tests": [
+    2646,
+    2592
+   ],
+   "people": {
+    "205_front": {
+     "with_pauses": 0.9319727891156463,
+     "without_pauses": 0.7083333333333334,
+     "sign_errors": 0.026737967914438502,
+     "sign_errors_without_pauses": 0.13751987281399047,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "101_front": {
+     "with_pauses": 0.9773242630385488,
+     "without_pauses": 0.9027777777777778,
+     "sign_errors": 0.008403361344537815,
+     "sign_errors_without_pauses": 0.038950715421303655,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "255_front": {
+     "with_pauses": 0.9342403628117913,
+     "without_pauses": 0.8981481481481481,
+     "sign_errors": 0.02215431627196333,
+     "sign_errors_without_pauses": 0.04292527821939587,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "151_front": {
+     "with_pauses": 0.7006802721088435,
+     "without_pauses": 0.5856481481481481,
+     "sign_errors": 0.15126050420168066,
+     "sign_errors_without_pauses": 0.20111287758346583,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "253_front": {
+     "with_pauses": 0.8956916099773242,
+     "without_pauses": 0.7337962962962963,
+     "sign_errors": 0.04201680672268908,
+     "sign_errors_without_pauses": 0.13116057233704292,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "203_front": {
+     "with_pauses": 0.9342403628117913,
+     "without_pauses": 0.9027777777777778,
+     "sign_errors": 0.029793735676088617,
+     "sign_errors_without_pauses": 0.04531001589825119,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "dict": {
+     "with_pauses": 0.6575963718820862,
+     "without_pauses": 0.6134259259259259,
+     "sign_errors": 0.12146676852559206,
+     "sign_errors_without_pauses": 0.15977742448330684,
+     "tests": [
+      441,
+      432
+     ]
+    }
+   },
+   "luck_right": 1.0,
+   "luck_joined": 1.0
+  },
+  "both, no language model": {
+   "mean": {
+    "with_pauses": 0.8235071806500378,
+    "without_pauses": 0.6732253086419754,
+    "sign_errors": 0.07346574993633818,
+    "sign_errors_without_pauses": 0.17209856915739266
+   },
+   "tests": [
+    2646,
+    2592
+   ],
+   "people": {
+    "205_front": {
+     "with_pauses": 0.8140589569160998,
+     "without_pauses": 0.5509259259259259,
+     "sign_errors": 0.0718105423987777,
+     "sign_errors_without_pauses": 0.2384737678855326,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "101_front": {
+     "with_pauses": 0.9863945578231292,
+     "without_pauses": 0.7847222222222222,
+     "sign_errors": 0.008403361344537815,
+     "sign_errors_without_pauses": 0.10095389507154214,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "255_front": {
+     "with_pauses": 0.927437641723356,
+     "without_pauses": 0.7893518518518519,
+     "sign_errors": 0.024446142093200916,
+     "sign_errors_without_pauses": 0.09936406995230525,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "151_front": {
+     "with_pauses": 0.6009070294784581,
+     "without_pauses": 0.44212962962962965,
+     "sign_errors": 0.1925133689839572,
+     "sign_errors_without_pauses": 0.30286168521462636,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "253_front": {
+     "with_pauses": 0.6893424036281179,
+     "without_pauses": 0.6319444444444444,
+     "sign_errors": 0.11764705882352941,
+     "sign_errors_without_pauses": 0.21303656597774245,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "203_front": {
+     "with_pauses": 0.9229024943310657,
+     "without_pauses": 0.8402777777777778,
+     "sign_errors": 0.025974025974025976,
+     "sign_errors_without_pauses": 0.07790143084260731,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "dict": {
+     "with_pauses": 0.655328798185941,
+     "without_pauses": 0.5439814814814815,
+     "sign_errors": 0.12223071046600459,
+     "sign_errors_without_pauses": 0.20349761526232116,
+     "tests": [
+      441,
+      432
+     ]
+    }
+   },
+   "luck_right": 9.002881042282177e-37,
+   "luck_joined": 6.190888246636002e-54
+  },
+  "network 1": {
+   "mean": {
+    "with_pauses": 0.8442932728647015,
+    "without_pauses": 0.7299382716049383,
+    "sign_errors": 0.07448433919022154,
+    "sign_errors_without_pauses": 0.13553259141494434
+   },
+   "tests": [
+    2646,
+    2592
+   ],
+   "people": {
+    "205_front": {
+     "with_pauses": 0.8934240362811792,
+     "without_pauses": 0.6435185185185185,
+     "sign_errors": 0.04430863254392666,
+     "sign_errors_without_pauses": 0.18680445151033387,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "101_front": {
+     "with_pauses": 0.9591836734693877,
+     "without_pauses": 0.8912037037037037,
+     "sign_errors": 0.02291825821237586,
+     "sign_errors_without_pauses": 0.04531001589825119,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "255_front": {
+     "with_pauses": 0.9160997732426304,
+     "without_pauses": 0.8518518518518519,
+     "sign_errors": 0.03284950343773873,
+     "sign_errors_without_pauses": 0.06836248012718601,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "151_front": {
+     "with_pauses": 0.5918367346938775,
+     "without_pauses": 0.5023148148148148,
+     "sign_errors": 0.23071046600458364,
+     "sign_errors_without_pauses": 0.2591414944356121,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "253_front": {
+     "with_pauses": 0.7777777777777778,
+     "without_pauses": 0.6504629629629629,
+     "sign_errors": 0.08861726508785332,
+     "sign_errors_without_pauses": 0.17965023847376788,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "203_front": {
+     "with_pauses": 0.927437641723356,
+     "without_pauses": 0.8402777777777778,
+     "sign_errors": 0.02750190985485103,
+     "sign_errors_without_pauses": 0.0739268680445151,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "dict": {
+     "with_pauses": 0.6009070294784581,
+     "without_pauses": 0.4861111111111111,
+     "sign_errors": 0.173414820473644,
+     "sign_errors_without_pauses": 0.23449920508744038,
+     "tests": [
+      441,
+      432
+     ]
+    }
+   },
+   "luck_right": 1.860014371828843e-22,
+   "luck_joined": 1.3525477210517222e-20
+  },
+  "network 2": {
+   "mean": {
+    "with_pauses": 0.8624338624338623,
+    "without_pauses": 0.7403549382716049,
+    "sign_errors": 0.056531703590527116,
+    "sign_errors_without_pauses": 0.12837837837837837
+   },
+   "tests": [
+    2646,
+    2592
+   ],
+   "people": {
+    "205_front": {
+     "with_pauses": 0.9319727891156463,
+     "without_pauses": 0.6597222222222222,
+     "sign_errors": 0.025974025974025976,
+     "sign_errors_without_pauses": 0.17885532591414943,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "101_front": {
+     "with_pauses": 0.9659863945578231,
+     "without_pauses": 0.8333333333333334,
+     "sign_errors": 0.012223071046600458,
+     "sign_errors_without_pauses": 0.08028616852146264,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "255_front": {
+     "with_pauses": 0.9229024943310657,
+     "without_pauses": 0.8402777777777778,
+     "sign_errors": 0.03132161955691368,
+     "sign_errors_without_pauses": 0.07472178060413355,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "151_front": {
+     "with_pauses": 0.6689342403628118,
+     "without_pauses": 0.5555555555555556,
+     "sign_errors": 0.1382734912146677,
+     "sign_errors_without_pauses": 0.21860095389507153,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "253_front": {
+     "with_pauses": 0.8095238095238095,
+     "without_pauses": 0.6921296296296297,
+     "sign_errors": 0.08021390374331551,
+     "sign_errors_without_pauses": 0.15580286168521462,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "203_front": {
+     "with_pauses": 0.8752834467120182,
+     "without_pauses": 0.8611111111111112,
+     "sign_errors": 0.05118411000763942,
+     "sign_errors_without_pauses": 0.06200317965023847,
+     "tests": [
+      441,
+      432
+     ]
+    },
+    "dict": {
+     "with_pauses": 0.6575963718820862,
+     "without_pauses": 0.6319444444444444,
+     "sign_errors": 0.12146676852559206,
+     "sign_errors_without_pauses": 0.16454689984101747,
+     "tests": [
+      441,
+      432
+     ]
+    }
+   },
+   "luck_right": 3.940908202398476e-14,
+   "luck_joined": 2.6965766974350935e-14
+  }
+ },
+ "certainty": {
+  "70% and more": {
+   "words": 7442,
+   "right": 0.9766191883902177
+  },
+  "50% to 70%": {
+   "words": 281,
+   "right": 0.5765124555160143
+  },
+  "below 50%": {
+   "words": 265,
+   "right": 0.3886792452830189
+  }
+ },
+ "independent": {
+  "words": {
+   "recordings": 959,
+   "signs": 19,
+   "first": {
+    "network 1": 0.054223149113660066,
+    "network 2": 0.07194994786235662,
+    "both": 0.06569343065693431
+   },
+   "five": {
+    "network 1": 0.06986444212721585,
+    "network 2": 0.10844629822732013,
+    "both": 0.09697601668404589
+   },
+   "mean_of_signs": 0.06631578947368422,
+   "mean_of_signs_five": 0.09789473684210526,
+   "each": {
+    "APPLE": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Allah": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Allama Iqbal": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Aj": {
+     "n": 50,
+     "first": 0.08,
+     "five": 0.16
+    },
+    "Ap": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.06
+    },
+    "Bemar": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Duck": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Guava": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Hain": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Jao": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Kab": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Dur hai": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Kesay": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Muhammad Ali Jinnah": {
+     "n": 50,
+     "first": 0.98,
+     "five": 1.0
+    },
+    "Pigeon": {
+     "n": 59,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Pineapple": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Watermelon": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "owl": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "parrot": {
+     "n": 50,
+     "first": 0.2,
+     "five": 0.64
+    }
+   }
+  },
+  "urdu_letters": {
+   "recordings": 650,
+   "signs": 13,
+   "first": {
+    "network 1": 0.34307692307692306,
+    "network 2": 0.32769230769230767,
+    "both": 0.3446153846153846
+   },
+   "five": {
+    "network 1": 0.5923076923076923,
+    "network 2": 0.6138461538461538,
+    "both": 0.5892307692307692
+   },
+   "mean_of_signs": 0.34461538461538466,
+   "mean_of_signs_five": 0.5892307692307692,
+   "each": {
+    "Chay": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.22
+    },
+    "He": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Jeem": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.52
+    },
+    "Khay": {
+     "n": 50,
+     "first": 1.0,
+     "five": 1.0
+    },
+    "Noon": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "Sheen": {
+     "n": 50,
+     "first": 0.44,
+     "five": 0.92
+    },
+    "Tay": {
+     "n": 50,
+     "first": 0.02,
+     "five": 0.3
+    },
+    "Toain": {
+     "n": 50,
+     "first": 0.06,
+     "five": 0.88
+    },
+    "Zal": {
+     "n": 50,
+     "first": 0.88,
+     "five": 0.98
+    },
+    "Zoain": {
+     "n": 50,
+     "first": 0.12,
+     "five": 0.86
+    },
+    "Zuaad": {
+     "n": 50,
+     "first": 0.96,
+     "five": 0.98
+    },
+    "rray": {
+     "n": 50,
+     "first": 0.0,
+     "five": 0.0
+    },
+    "suaad": {
+     "n": 50,
+     "first": 1.0,
+     "five": 1.0
+    }
+   }
+  },
+  "control": {
+   "all signs": {
+    "tests": 788,
+    "whole": 0.8908629441624365,
+    "cut_down": 0.7309644670050761,
+    "whole_five": 0.9606598984771574,
+    "cut_down_five": 0.9010152284263959
+   },
+   "urdu letters": {
+    "tests": 15,
+    "whole": 0.9333333333333333,
+    "cut_down": 0.6666666666666666,
+    "whole_five": 1.0,
+    "cut_down_five": 0.9333333333333333
+   }
+  }
+ }
+}
