@@ -1,0 +1,6978 @@
+{
+"signs_to_text": [
+[
+"that house in is",
+"He is at home.",
+"وہ گھر میں ہے۔"
+],
+[
+"what tomorrow holiday is",
+"Is tomorrow a holiday?",
+"کیا کل چھٹی ہے؟"
+],
+[
+"that book give",
+"He gives a book.",
+"وہ کتاب دیتا ہے۔"
+],
+[
+"school friday to shut is",
+"School is closed on Friday.",
+"جمعہ کو اسکول بند ہے۔"
+],
+[
+"me tm from hate not",
+"I do not hate you.",
+"میں تم سے نفرت نہیں کرتا۔"
+],
+[
+"me tmhari help krun ga(will)",
+"I will help you.",
+"میں تمہاری مدد کروں گا۔"
+],
+[
+"teacher of(ki) help kro",
+"Help the teacher.",
+"استاد کی مدد کرو۔"
+],
+[
+"mery papa doctor(physician) are",
+"My father is a doctor.",
+"میرے والد ڈاکٹر ہیں۔"
+],
+[
+"mery papa office jao",
+"My father is going to the office.",
+"میرے والد آفس جا رہے ہیں۔"
+],
+[
+"what tmhari sister ill is",
+"Is your sister ill?",
+"کیا تمہاری بہن بیمار ہے؟"
+],
+[
+"who tmhara teacher is",
+"Who is your teacher?",
+"تمہارے استاد کون ہیں؟"
+],
+[
+"me apna(zati) work does(krta) am",
+"I do my own work.",
+"میں اپنا کام کرتا ہوں۔"
+],
+[
+"we friday to mosque jaein gy",
+"We will go to the mosque on Friday.",
+"جمعہ کو ہم مسجد جائیں گے۔"
+],
+[
+"that good boy is",
+"He is a good boy.",
+"وہ اچھا لڑکا ہے۔"
+],
+[
+"that lahore in work does(krta) is",
+"He works in Lahore.",
+"وہ لاہور میں کام کرتا ہے۔"
+],
+[
+"tm when lahore jao gy",
+"When will you go to Lahore?",
+"تم لاہور کب جاؤ گے؟"
+],
+[
+"me new car necessary is",
+"I need a new car.",
+"مجھے نئی گاڑی کی ضرورت ہے۔"
+],
+[
+"me tea desire",
+"I want tea.",
+"مجھے چائے چاہیے۔"
+],
+[
+"what tm tea desire",
+"Do you want tea?",
+"کیا تمہیں چائے چاہیے؟"
+],
+[
+"mera brother 5 book give",
+"My brother gives five books.",
+"میرا بھائی پانچ کتابیں دیتا ہے۔"
+],
+[
+"night cold is",
+"The night is cold.",
+"رات ٹھنڈی ہے۔"
+],
+[
+"evening to aao",
+"Come in the evening.",
+"شام کو آؤ۔"
+],
+[
+"hospital near is",
+"The hospital is near.",
+"ہسپتال قریب ہے۔"
+],
+[
+"allah tm at mercy kry",
+"May Allah have mercy on you.",
+"اللہ تم پر رحم کرے۔"
+],
+[
+"me tomorrow examination is",
+"I have an exam tomorrow.",
+"کل میرا امتحان ہے۔"
+],
+[
+"mera examination tomorrow is",
+"My exam is tomorrow.",
+"کل میرا امتحان ہے۔"
+],
+[
+"that ill tha",
+"He was ill.",
+"وہ بیمار تھا۔"
+],
+[
+"we happiness are",
+"We are happy.",
+"ہم خوش ہیں۔"
+],
+[
+"work complete kro",
+"Complete work.",
+"کام مکمل کرو۔"
+],
+[
+"me right-now busy am",
+"I am busy right now.",
+"ابھی میں مصروف ہوں۔"
+],
+[
+"me always work does(krta) am",
+"I always work.",
+"ہمیشہ میں کام کرتا ہوں۔"
+],
+[
+"tm very beautiful are",
+"You are very beautiful.",
+"تم بہت خوبصورت ہو۔"
+],
+[
+"it food good is",
+"This food is good.",
+"یہ food اچھا ہے۔"
+],
+[
+"me movie dekhun ga(will)",
+"I will see a movie.",
+"میں فلم دیکھوں گا۔"
+],
+[
+"that movie dekhi",
+"She saw a movie.",
+"اس نے فلم دیکھی۔"
+],
+[
+"good morning",
+"Good morning!",
+"صبح بخیر!"
+],
+[
+"good night",
+"Good night!",
+"شب بخیر!"
+],
+[
+"tm kesy",
+"How are you?",
+"تم کیسے ہو؟"
+],
+[
+"aap kesy",
+"How are you?",
+"آپ کیسے ہیں؟"
+],
+[
+"me good",
+"I am good.",
+"میں اچھا ہوں۔"
+],
+[
+"tmhara name what",
+"What is your name?",
+"تمہارا نام کیا ہے؟"
+],
+[
+"mera name name",
+"My name",
+"میرا نام"
+],
+[
+"tm place what",
+"Where are you?",
+"تم کہاں ہو؟"
+],
+[
+"tm house place what",
+"Where is your house?",
+"تمہارا گھر کہاں ہے؟"
+],
+[
+"tm kro what",
+"What are you doing?",
+"تم کیا کر رہے ہو؟"
+],
+[
+"me school jao",
+"I am going to school.",
+"میں اسکول جا رہا ہوں۔"
+],
+[
+"we market jao desire",
+"We want to go to the market.",
+"ہم بازار جانا چاہتے ہیں۔"
+],
+[
+"me water desire",
+"I want a water.",
+"مجھے water چاہیے۔"
+],
+[
+"tea desire",
+"I want tea.",
+"مجھے چائے چاہیے۔"
+],
+[
+"me tea desire",
+"I want tea.",
+"مجھے چائے چاہیے۔"
+],
+[
+"me doctor(physician) necessary",
+"I need a doctor.",
+"مجھے ڈاکٹر کی ضرورت ہے۔"
+],
+[
+"doctor(physician) desire",
+"I want a doctor.",
+"مجھے ڈاکٹر چاہیے۔"
+],
+[
+"mera mother ill",
+"My mother is ill.",
+"میری امی بیمار ہیں۔"
+],
+[
+"mera brother student",
+"My brother is a student.",
+"میرا بھائی طالب علم ہے۔"
+],
+[
+"mera sister teacher",
+"My sister is a teacher.",
+"میری بہن استاد ہے۔"
+],
+[
+"mera friend good",
+"My friend is good.",
+"میرا دوست اچھا ہے۔"
+],
+[
+"today mera holiday is",
+"My holiday is today.",
+"آج میری چھٹی ہے۔"
+],
+[
+"today holiday",
+"Today is a holiday.",
+"آج چھٹی ہے۔"
+],
+[
+"tomorrow examination",
+"The exam is tomorrow.",
+"کل امتحان ہے۔"
+],
+[
+"tomorrow examination is",
+"The exam is tomorrow.",
+"کل امتحان ہے۔"
+],
+[
+"tomorrow mera examination",
+"My exam is tomorrow.",
+"کل میرا امتحان ہے۔"
+],
+[
+"today weather good",
+"The weather is good today.",
+"آج موسم اچھا ہے۔"
+],
+[
+"today weather hot",
+"The weather is hot today.",
+"آج موسم گرم ہے۔"
+],
+[
+"today rain",
+"It is raining today.",
+"آج بارش ہو رہی ہے۔"
+],
+[
+"me ill",
+"I am ill.",
+"میں بیمار ہوں۔"
+],
+[
+"me ache",
+"I am in pain.",
+"مجھے تکلیف ہے۔"
+],
+[
+"me thirst",
+"I am thirsty.",
+"مجھے پیاس لگی ہے۔"
+],
+[
+"me happiness",
+"I am happy.",
+"میں خوش ہوں۔"
+],
+[
+"me upset",
+"I am upset.",
+"میں پریشان ہوں۔"
+],
+[
+"tm upset purpose what",
+"Why are you upset?",
+"تم پریشان کیوں ہو؟"
+],
+[
+"tm unhappy purpose what",
+"Why are you sad?",
+"تم اداس کیوں ہو؟"
+],
+[
+"that who",
+"Who is he?",
+"وہ کون ہے؟"
+],
+[
+"it what",
+"What is this?",
+"یہ کیا ہے؟"
+],
+[
+"it who",
+"Who is this?",
+"یہ کون ہے؟"
+],
+[
+"book it what",
+"The book. What is this?",
+"کتاب۔ یہ کیا ہے؟"
+],
+[
+"it book mera",
+"This book is mine.",
+"یہ کتاب میری ہے۔"
+],
+[
+"it mera book",
+"This is my book.",
+"یہ میری کتاب ہے۔"
+],
+[
+"it mera house",
+"This is my house.",
+"یہ میرا گھر ہے۔"
+],
+[
+"that mera papa",
+"He is my father.",
+"وہ میرے والد ہیں۔"
+],
+[
+"mera papa doctor(physician)",
+"My father is a doctor.",
+"میرے والد ڈاکٹر ہیں۔"
+],
+[
+"mera papa shop work",
+"My father works in the shop.",
+"میرے والد دکان میں کام کرتے ہیں۔"
+],
+[
+"me office work",
+"I work in the office.",
+"میں آفس میں کام کرتا ہوں۔"
+],
+[
+"me university jao",
+"I am going to university.",
+"میں یونیورسٹی جا رہا ہوں۔"
+],
+[
+"me library book dekho",
+"I see a book in the library.",
+"میں لائبریری میں کتاب دیکھتا ہوں۔"
+],
+[
+"me mosque jao",
+"I am going to the mosque.",
+"میں مسجد جا رہا ہوں۔"
+],
+[
+"me salat",
+"I pray.",
+"میں نماز پڑھتا ہوں۔"
+],
+[
+"hospital place what",
+"Where is the hospital?",
+"ہسپتال کہاں ہے؟"
+],
+[
+"washroom place what",
+"Where is the washroom?",
+"واش روم کہاں ہے؟"
+],
+[
+"market place what",
+"Where is the market?",
+"بازار کہاں ہے؟"
+],
+[
+"library where",
+"The library is a where.",
+"لائبریری where ہے۔"
+],
+[
+"bus-stop place what",
+"Where is the bus stop?",
+"بس اسٹاپ کہاں ہے؟"
+],
+[
+"time what",
+"What time is it?",
+"کیا وقت ہوا ہے؟"
+],
+[
+"accounting what",
+"How much?",
+"کتنا؟"
+],
+[
+"it accounting what",
+"How much is this?",
+"یہ کتنے کا ہے؟"
+],
+[
+"tm age what",
+"How old are you?",
+"تمہاری عمر کیا ہے؟"
+],
+[
+"tmhari age what",
+"How old are you?",
+"تمہاری عمر کیا ہے؟"
+],
+[
+"me help",
+"Help me.",
+"میری مدد کرو۔"
+],
+[
+"me help kro",
+"Help me.",
+"میری مدد کرو۔"
+],
+[
+"me help necessary",
+"I need help.",
+"مجھے مدد کی ضرورت ہے۔"
+],
+[
+"tm me help kro",
+"Help me.",
+"میری مدد کرو۔"
+],
+[
+"wait",
+"Wait",
+"انتظار"
+],
+[
+"me wait",
+"I am waiting.",
+"میں انتظار کر رہا ہوں۔"
+],
+[
+"here aao",
+"Come here.",
+"یہاں آؤ۔"
+],
+[
+"there jao",
+"Go there.",
+"وہاں جاؤ۔"
+],
+[
+"tm here aao",
+"Come here.",
+"یہاں آؤ۔"
+],
+[
+"house jao",
+"Go home.",
+"گھر جاؤ۔"
+],
+[
+"me house jao",
+"I am going home.",
+"میں گھر جا رہا ہوں۔"
+],
+[
+"me house jao desire",
+"I want to go home.",
+"میں گھر جانا چاہتا ہوں۔"
+],
+[
+"me tm respect",
+"I respect you.",
+"میں تمہاری عزت کرتا ہوں۔"
+],
+[
+"me tm admire",
+"I like you.",
+"مجھے تم پسند ہو۔"
+],
+[
+"me it admire",
+"I like this.",
+"مجھے یہ پسند ہے۔"
+],
+[
+"me it admire not",
+"I do not like this.",
+"مجھے یہ پسند نہیں ہے۔"
+],
+[
+"me pakistan admire",
+"I like a pakistan.",
+"مجھے pakistan پسند ہے۔"
+],
+[
+"me lahore in is",
+"I am in Lahore.",
+"میں لاہور میں ہوں۔"
+],
+[
+"me lahore from",
+"I am from Lahore.",
+"میں لاہور سے ہوں۔"
+],
+[
+"me lahore house",
+"I live in Lahore.",
+"میں لاہور میں رہتا ہوں۔"
+],
+[
+"tm lahore jao",
+"Go to Lahore.",
+"لاہور جاؤ۔"
+],
+[
+"tomorrow me lahore jao",
+"I will go to Lahore tomorrow.",
+"کل میں لاہور جاؤں گا۔"
+],
+[
+"tomorrow we islamabad jao",
+"We will go to Islamabad tomorrow.",
+"کل ہم اسلام آباد جائیں گے۔"
+],
+[
+"day before me market gia",
+"I went to the market yesterday.",
+"کل میں بازار گیا۔"
+],
+[
+"me roti desire",
+"I want roti.",
+"مجھے روٹی چاہیے۔"
+],
+[
+"me rice desire",
+"I want rice.",
+"مجھے چاول چاہیے۔"
+],
+[
+"me milk desire",
+"I want milk.",
+"مجھے دودھ چاہیے۔"
+],
+[
+"me medication necessary",
+"I need medicine.",
+"مجھے دوا کی ضرورت ہے۔"
+],
+[
+"doctor(physician) me medication give",
+"The doctor gives me medicine.",
+"ڈاکٹر مجھے دوا دیتا ہے۔"
+],
+[
+"teacher me book give",
+"The teacher gives me a book.",
+"استاد مجھے کتاب دیتے ہیں۔"
+],
+[
+"me tm book give",
+"I give you a book.",
+"میں تمہیں کتاب دیتا ہوں۔"
+],
+[
+"book give",
+"Give a book.",
+"کتاب دو۔"
+],
+[
+"tea give",
+"Give tea.",
+"چائے دو۔"
+],
+[
+"gate(noun) shut",
+"Close the gate.",
+"گیٹ بند کرو۔"
+],
+[
+"market shut",
+"The market is closed.",
+"بازار بند ہے۔"
+],
+[
+"school shut",
+"School is closed.",
+"اسکول بند ہے۔"
+],
+[
+"school tomorrow shut",
+"School is closed tomorrow.",
+"کل اسکول بند ہے۔"
+],
+[
+"school shut is",
+"School is closed.",
+"اسکول بند ہے۔"
+],
+[
+"mera car spoiled",
+"My car is broken.",
+"میری گاڑی خراب ہے۔"
+],
+[
+"car spoiled",
+"The car is broken.",
+"گاڑی خراب ہے۔"
+],
+[
+"mera car new",
+"My car is new.",
+"میری گاڑی نئی ہے۔"
+],
+[
+"mera book new is",
+"My book is new.",
+"میری کتاب نئی ہے۔"
+],
+[
+"it easy",
+"This is easy.",
+"یہ آسان ہے۔"
+],
+[
+"it difficult",
+"This is difficult.",
+"یہ مشکل ہے۔"
+],
+[
+"examination difficult",
+"The exam is difficult.",
+"امتحان مشکل ہے۔"
+],
+[
+"examination easy",
+"The exam is easy.",
+"امتحان آسان ہے۔"
+],
+[
+"urdu difficult",
+"Urdu is difficult.",
+"اردو مشکل ہے۔"
+],
+[
+"me urdu",
+"I know Urdu.",
+"مجھے اردو آتی ہے۔"
+],
+[
+"me english(language) not",
+"I do not know English.",
+"مجھے انگریزی نہیں آتی۔"
+],
+[
+"tm urdu what",
+"Do you know Urdu?",
+"کیا تمہیں اردو آتی ہے؟"
+],
+[
+"me true",
+"I am true.",
+"میں سچ ہوں۔"
+],
+[
+"that untruth",
+"That is false.",
+"وہ جھوٹ ہے۔"
+],
+[
+"true",
+"True",
+"سچ"
+],
+[
+"wrong",
+"Wrong",
+"غلط"
+],
+[
+"me forgive",
+"Forgive me.",
+"مجھے معاف کرو۔"
+],
+[
+"papa office jao",
+"Father is going to the office.",
+"والد آفس جا رہے ہیں۔"
+],
+[
+"mother market gei",
+"Mother went to the market.",
+"امی بازار گئیں۔"
+],
+[
+"brother school gia",
+"My brother went to school.",
+"بھائی اسکول گیا۔"
+],
+[
+"sister college jao",
+"My sister is going to college.",
+"بہن کالج جا رہی ہے۔"
+],
+[
+"friend house aaia(came)",
+"My friend came home.",
+"دوست گھر آیا۔"
+],
+[
+"teacher here",
+"The teacher is here.",
+"استاد یہاں ہیں۔"
+],
+[
+"teacher here not",
+"The teacher is not here.",
+"استاد یہاں نہیں ہیں۔"
+],
+[
+"me here",
+"I am here.",
+"میں یہاں ہوں۔"
+],
+[
+"all here aao",
+"Everyone, come here.",
+"سب یہاں آؤ۔"
+],
+[
+"people very",
+"A lot of people",
+"بہت لوگ"
+],
+[
+"very people",
+"A lot of people",
+"بہت لوگ"
+],
+[
+"people very here",
+"A lot of people are here.",
+"بہت لوگ یہاں ہیں۔"
+],
+[
+"me lazy",
+"I am lazy.",
+"میں سست ہوں۔"
+],
+[
+"me busy",
+"I am busy.",
+"میں مصروف ہوں۔"
+],
+[
+"today me busy",
+"I am busy today.",
+"آج میں مصروف ہوں۔"
+],
+[
+"me unoccupied",
+"I am free.",
+"میں فارغ ہوں۔"
+],
+[
+"me unwell",
+"I am unwell.",
+"میں بے حال ہوں۔"
+],
+[
+"that wise",
+"He is wise.",
+"وہ عقلمند ہے۔"
+],
+[
+"girl beautiful",
+"The girl is beautiful.",
+"لڑکی خوبصورت ہے۔"
+],
+[
+"flower beautiful",
+"The flower is beautiful.",
+"پھول خوبصورت ہے۔"
+],
+[
+"flower red",
+"The flower is red.",
+"پھول لال ہے۔"
+],
+[
+"car red",
+"The car is red.",
+"گاڑی لال ہے۔"
+],
+[
+"sky blue",
+"The sky is blue.",
+"آسمان نیلا ہے۔"
+],
+[
+"milk white",
+"Milk is white.",
+"دودھ سفید ہے۔"
+],
+[
+"cat black",
+"The cat is black.",
+"بلی کالی ہے۔"
+],
+[
+"dog house in",
+"The dog is in the house.",
+"کتا گھر میں ہے۔"
+],
+[
+"me workout",
+"I exercise.",
+"میں ورزش کرتا ہوں۔"
+],
+[
+"me relax desire",
+"I want to rest.",
+"میں آرام کرنا چاہتا ہوں۔"
+],
+[
+"me relax",
+"I rest.",
+"میں آرام کرتا ہوں۔"
+],
+[
+"me tm conversation",
+"I am talking to you.",
+"میں تم سے بات کر رہا ہوں۔"
+],
+[
+"me tm conversation desire",
+"I want to talk to you.",
+"میں تم سے بات کرنا چاہتا ہوں۔"
+],
+[
+"teacher conversation",
+"The teacher is talking.",
+"استاد بات کر رہے ہیں۔"
+],
+[
+"that me hate",
+"He hates me.",
+"وہ مجھ سے نفرت کرتا ہے۔"
+],
+[
+"me that hate",
+"I hate him.",
+"میں اس سے نفرت کرتا ہوں۔"
+],
+[
+"all happiness",
+"Everyone is happy.",
+"سب خوش ہیں۔"
+],
+[
+"all good",
+"Everyone is good.",
+"سب اچھے ہیں۔"
+],
+[
+"all here",
+"Everyone is here.",
+"سب یہاں ہیں۔"
+],
+[
+"me very work kro",
+"I work a lot.",
+"میں بہت کام کرتا ہوں۔"
+],
+[
+"very work",
+"Work",
+"کام"
+],
+[
+"me sindh house",
+"I live in Sindh.",
+"میں سندھ میں رہتا ہوں۔"
+],
+[
+"we lahore house",
+"We live in Lahore.",
+"ہم لاہور میں رہتے ہیں۔"
+],
+[
+"tm lahore house what",
+"Do you live in Lahore?",
+"کیا تم لاہور میں رہتے ہو؟"
+],
+[
+"teacher ill",
+"The teacher is ill.",
+"استاد بیمار ہیں۔"
+],
+[
+"mother gei",
+"Mother went.",
+"امی گئیں۔"
+],
+[
+"papa aaia(came)",
+"Father came.",
+"والد آئے۔"
+],
+[
+"that wrong",
+"That is wrong.",
+"وہ غلط ہے۔"
+],
+[
+"it wrong",
+"This is wrong.",
+"یہ غلط ہے۔"
+],
+[
+"tm punish",
+"Punish.",
+"سزا دو۔"
+],
+[
+"me salat gia",
+"I went for prayer.",
+"میں نماز کے لیے گیا۔"
+],
+[
+"school in student very",
+"A lot of students are in school.",
+"بہت طالب علم اسکول میں ہیں۔"
+],
+[
+"tmhara name what | me school jao desire",
+"What is your name? I want to go to school.",
+"تمہارا نام کیا ہے؟ میں اسکول جانا چاہتا ہوں۔"
+],
+[
+"tmhara name what me school jao desire",
+"What is your name? I want to go to school.",
+"تمہارا نام کیا ہے؟ میں اسکول جانا چاہتا ہوں۔"
+],
+[
+"me | school | jao | desire",
+"I want to go to school.",
+"میں اسکول جانا چاہتا ہوں۔"
+],
+[
+"today weather good | me happiness",
+"The weather is good today. I am happy.",
+"آج موسم اچھا ہے۔ میں خوش ہوں۔"
+],
+[
+"mera name a(single-handed-letter) l(single-handed-letter) i(single-handed-letter) | me student",
+"My name is Ali. I am a student.",
+"میرا نام علی ہے۔ میں طالب علم ہوں۔"
+],
+[
+"me | tea | desire | tm | tea | desire",
+"I want tea. Do you want tea?",
+"مجھے چائے چاہیے۔ کیا تمہیں چائے چاہیے؟"
+],
+[
+"hospital | place | what",
+"Where is the hospital?",
+"ہسپتال کہاں ہے؟"
+],
+[
+"mera brother doctor(physician) | that good",
+"My brother is a doctor. He is good.",
+"میرا بھائی ڈاکٹر ہے۔ وہ اچھا ہے۔"
+],
+[
+"good morning | tm kesy",
+"Good morning! How are you?",
+"صبح بخیر! تم کیسے ہو؟"
+],
+[
+"me school | jao | not",
+"I am not going to school.",
+"میں اسکول نہیں جا رہا۔"
+],
+[
+"tm what | kro",
+"What are you doing?",
+"تم کیا کر رہے ہو؟"
+],
+[
+"me help | necessary",
+"I need help.",
+"مجھے مدد کی ضرورت ہے۔"
+],
+[
+"v(single-handed-letter) hour",
+"Two hours",
+"دو گھنٹے"
+],
+[
+"me v(single-handed-letter) day wait",
+"I am waiting for two days.",
+"میں دو دن کا انتظار کر رہا ہوں۔"
+],
+[
+"5 year before",
+"Five years ago",
+"پانچ سال پہلے"
+],
+[
+"w(single-handed-letter) brother",
+"Three brothers",
+"تین بھائی"
+],
+[
+"me v(single-handed-letter) brother",
+"I have two brothers.",
+"میرے دو بھائی ہیں۔"
+],
+[
+"me w(single-handed-letter) sister",
+"I have three sisters.",
+"میری تین بہنیں ہیں۔"
+],
+[
+"mera brother 10 year",
+"My brother is ten years old.",
+"میرا بھائی دس سال کا ہے۔"
+],
+[
+"100 half-an-hour",
+"One hundred half an hours",
+"ایک سو آدھے گھنٹے"
+],
+[
+"v(single-handed-letter) week",
+"Two weeks",
+"دو ہفتے"
+],
+[
+"half-an-hour wait",
+"Wait for half an hour.",
+"آدھے گھنٹے کا انتظار کرو۔"
+],
+[
+"1 month",
+"One month",
+"ایک مہینہ"
+],
+[
+"me 5 day school jao not",
+"I am not going to school for five days.",
+"میں پانچ دن کے لیے اسکول نہیں جا رہا۔"
+],
+[
+"me 5 day before school jao",
+"I went to school five days ago.",
+"پانچ دن پہلے میں اسکول گیا۔"
+],
+[
+"me v(single-handed-letter) o(single-handed-letter) year",
+"I am 20 years old.",
+"میں 20 سال کا ہوں۔"
+],
+[
+"tm 1 5 year what",
+"Are you 15 years old?",
+"کیا تم 15 سال کے ہو؟"
+],
+[
+"time 5",
+"It is five o'clock.",
+"پانچ بجے ہیں۔"
+],
+[
+"time 5 me school jao",
+"I am going to school at five o'clock.",
+"پانچ بجے میں اسکول جا رہا ہوں۔"
+],
+[
+"day before me school jao",
+"I went to school yesterday.",
+"کل میں اسکول گیا۔"
+],
+[
+"me day before market jao",
+"I went to the market yesterday.",
+"کل میں بازار گیا۔"
+],
+[
+"day before that aao",
+"He came yesterday.",
+"کل وہ آیا۔"
+],
+[
+"mera name v(single-handed-letter) i(single-handed-letter) k(single-handed-letter) i(single-handed-letter)",
+"My name is Viki.",
+"میرا نام Viki ہے۔"
+],
+[
+"v(single-handed-letter)",
+"V",
+"V"
+],
+[
+"o(single-handed-letter) w(single-handed-letter) o(single-handed-letter) o(single-handed-letter) 1 5 6",
+"0300156",
+"0300156"
+],
+[
+"v(single-handed-letter) 1000 v(single-handed-letter) 6",
+"2,026",
+"2,026"
+],
+[
+"mera daughter 6 year",
+"My daughter is six years old.",
+"میری بیٹی چھ سال کی ہے۔"
+],
+[
+"mera daughter 6 year is not",
+"My daughter is not six years old.",
+"میری بیٹی چھ سال کی نہیں ہے۔"
+],
+[
+"wo-gia-tha",
+"He had gone.",
+"وہ گیا تھا۔"
+],
+[
+"me before year university jao",
+"I went to university last year.",
+"پچھلے سال میں یونیورسٹی گیا۔"
+],
+[
+"me next year university jao",
+"I will go to university next year.",
+"اگلے سال میں یونیورسٹی جاؤں گا۔"
+],
+[
+"me before week market jao",
+"I went to the market last week.",
+"پچھلے ہفتے میں بازار گیا۔"
+],
+[
+"next week holiday",
+"Next week is a holiday.",
+"اگلے ہفتے چھٹی ہے۔"
+],
+[
+"half-an-hour wait",
+"Wait for half an hour.",
+"آدھے گھنٹے کا انتظار کرو۔"
+],
+[
+"tm 1 5 year what",
+"Are you 15 years old?",
+"کیا تم 15 سال کے ہو؟"
+],
+[
+"me v(single-handed-letter) brother",
+"I have two brothers.",
+"میرے دو بھائی ہیں۔"
+],
+[
+"me v(single-handed-letter) brother and 1 sister",
+"I have two brothers and one sister.",
+"میرے دو بھائی اور ایک بہن ہیں۔"
+],
+[
+"tm w(single-handed-letter) daughter",
+"You have three daughters.",
+"تمہاری تین بیٹیاں ہیں۔"
+],
+[
+"me 1 son",
+"I have one son.",
+"میرا ایک بیٹا ہے۔"
+],
+[
+"me v(single-handed-letter) book desire",
+"I want two books.",
+"مجھے دو کتابیں چاہئیں۔"
+],
+[
+"tm anger purpose what",
+"Why are you angry?",
+"تمہیں غصہ کیوں ہے؟"
+],
+[
+"tm thirst purpose what",
+"Why are you thirsty?",
+"تمہیں پیاس کیوں لگی ہے؟"
+],
+[
+"me lahore in house",
+"I live in Lahore.",
+"میں لاہور میں رہتا ہوں۔"
+],
+[
+"me village in house",
+"I live in the village.",
+"میں گاؤں میں رہتا ہوں۔"
+],
+[
+"mera family islamabad in house",
+"My family lives in Islamabad.",
+"میرا خاندان اسلام آباد میں رہتا ہے۔"
+],
+[
+"me information not",
+"I do not know.",
+"مجھے معلوم نہیں۔"
+],
+[
+"that information",
+"He knows.",
+"اسے معلوم ہے۔"
+],
+[
+"me tmhara name information not",
+"I do not know your name.",
+"مجھے تمہارا نام معلوم نہیں۔"
+],
+[
+"me jao not",
+"I am not going.",
+"میں نہیں جا رہا۔"
+],
+[
+"me school jao not",
+"I am not going to school.",
+"میں اسکول نہیں جا رہا۔"
+],
+[
+"here dekho",
+"Look here.",
+"یہاں دیکھو۔"
+],
+[
+"dekho",
+"See",
+"دیکھو"
+],
+[
+"worry not",
+"Don't worry.",
+"فکر مت کرو۔"
+],
+[
+"noise not",
+"Don't make noise.",
+"شور مت کرو۔"
+],
+[
+"me untruth hate",
+"I hate lies.",
+"میں جھوٹ سے نفرت کرتا ہوں۔"
+],
+[
+"me tm hate not",
+"I do not hate you.",
+"میں تم سے نفرت نہیں کرتا۔"
+],
+[
+"allah 1",
+"Allah is one.",
+"اللہ ایک ہے۔"
+],
+[
+"me examination pass(succeed) has(chuka)",
+"I passed the exam.",
+"میں امتحان میں پاس ہو گیا۔"
+],
+[
+"that examination fail has(chuka)",
+"He failed the exam.",
+"وہ امتحان میں فیل ہو گیا۔"
+],
+[
+"that examination fail",
+"He failed the exam.",
+"وہ امتحان میں فیل ہو گیا۔"
+],
+[
+"mera examination pass(succeed)",
+"I passed my exam.",
+"میں اپنے امتحان میں پاس ہو گیا۔"
+],
+[
+"me examination pass(succeed) ga(will)",
+"I will pass the exam.",
+"میں امتحان میں پاس ہو جاؤں گا۔"
+],
+[
+"me mera family with",
+"I am with my family.",
+"میں اپنے خاندان کے ساتھ ہوں۔"
+],
+[
+"me mera mother admire",
+"I like my mother.",
+"مجھے اپنی امی پسند ہیں۔"
+],
+[
+"me mera family admire",
+"I like my family.",
+"مجھے اپنا خاندان پسند ہے۔"
+],
+[
+"tmhara mother respect kro",
+"Respect your mother.",
+"اپنی امی کی عزت کرو۔"
+],
+[
+"tmhara work kro",
+"Do your work.",
+"اپنا کام کرو۔"
+],
+[
+"thief house in",
+"The thief is in the house.",
+"چور گھر میں ہے۔"
+],
+[
+"mera papa house in",
+"My father is at home.",
+"میرے والد گھر میں ہیں۔"
+],
+[
+"me college in book focus",
+"I study in college.",
+"میں کالج میں پڑھائی کرتا ہوں۔"
+],
+[
+"me urdu book focus",
+"I study Urdu.",
+"میں اردو کی پڑھائی کرتا ہوں۔"
+],
+[
+"hard-work kro",
+"Work hard.",
+"محنت کرو۔"
+],
+[
+"tm mera book give",
+"Give my book.",
+"میری کتاب دو۔"
+],
+[
+"me mera book desire",
+"I want my book.",
+"مجھے اپنی کتاب چاہیے۔"
+],
+[
+"g(single-handed-letter) u(single-handed-letter) e(single-handed-letter) s(single-handed-letter) t(single-handed-letter) aao",
+"The guest is coming.",
+"مہمان آ رہا ہے۔"
+],
+[
+"tomorrow m(single-handed-letter) o(single-handed-letter) n(single-handed-letter) d(single-handed-letter) a(single-handed-letter) y(single-handed-letter)",
+"Tomorrow is Monday.",
+"کل پیر ہے۔"
+],
+[
+"tea r(single-handed-letter) e(single-handed-letter) a(single-handed-letter) d(single-handed-letter) y(single-handed-letter)",
+"Tea is ready.",
+"چائے تیار ہے۔"
+],
+[
+"mera q(single-handed-letter) u(single-handed-letter) e(single-handed-letter) s(single-handed-letter) t(single-handed-letter) i(single-handed-letter) o(single-handed-letter) n(single-handed-letter) is",
+"I have a question.",
+"میرے پاس سوال ہے۔"
+],
+[
+"mera name a(single-handed-letter) l(single-handed-letter) i(single-handed-letter)",
+"My name is Ali.",
+"میرا نام علی ہے۔"
+],
+[
+"friday",
+"Friday",
+"جمعہ"
+],
+[
+"quran allah ka book",
+"The Quran is Allah's book.",
+"قرآن اللہ کی کتاب ہے۔"
+],
+[
+"it tmhara book",
+"This is your book.",
+"یہ تمہاری کتاب ہے۔"
+],
+[
+"me fruit desire",
+"I want fruit.",
+"مجھے پھل چاہیے۔"
+],
+[
+"me",
+"I",
+"میں"
+],
+[
+"me tea",
+"I have tea.",
+"میرے پاس چائے ہے۔"
+],
+[
+"me tea desire",
+"I want tea.",
+"مجھے چائے چاہیے۔"
+],
+[
+"me desire",
+"I want…",
+"میں چاہتا ہوں…"
+],
+[
+"me school",
+"I am at school.",
+"میں اسکول میں ہوں۔"
+],
+[
+"me school jao",
+"I am going to school.",
+"میں اسکول جا رہا ہوں۔"
+],
+[
+"me school jao desire",
+"I want to go to school.",
+"میں اسکول جانا چاہتا ہوں۔"
+],
+[
+"tmhara",
+"Your",
+"تمہارا"
+],
+[
+"tmhara name",
+"Your name",
+"تمہارا نام"
+],
+[
+"tmhara name what",
+"What is your name?",
+"تمہارا نام کیا ہے؟"
+],
+[
+"papa tea",
+"Father has tea.",
+"والد کے پاس چائے ہے۔"
+],
+[
+"papa tea desire",
+"Father wants tea.",
+"والد کو چائے چاہیے۔"
+],
+[
+"me help",
+"Help me.",
+"میری مدد کرو۔"
+],
+[
+"me help necessary",
+"I need help.",
+"مجھے مدد کی ضرورت ہے۔"
+],
+[
+"tm place",
+"You have a place.",
+"تمہارے پاس جگہ ہے۔"
+],
+[
+"tm place what",
+"Where are you?",
+"تم کہاں ہو؟"
+],
+[
+"me doctor(physician)",
+"I am a doctor.",
+"میں ڈاکٹر ہوں۔"
+],
+[
+"me doctor(physician) necessary",
+"I need a doctor.",
+"مجھے ڈاکٹر کی ضرورت ہے۔"
+],
+[
+"tomorrow",
+"Tomorrow",
+"کل"
+],
+[
+"tomorrow me",
+"Tomorrow, I…",
+"کل میں…"
+],
+[
+"tomorrow me market",
+"I am at the market tomorrow.",
+"کل میں بازار میں ہوں۔"
+],
+[
+"tomorrow me market jao",
+"I will go to the market tomorrow.",
+"کل میں بازار جاؤں گا۔"
+],
+[
+"mother ill",
+"Mother is ill.",
+"امی بیمار ہیں۔"
+],
+[
+"mother ill is",
+"Mother is ill.",
+"امی بیمار ہیں۔"
+],
+[
+"me necessary",
+"I need…",
+"مجھے ضرورت ہے…"
+],
+[
+"desire",
+"Desire",
+"خواہش"
+],
+[
+"tm desire",
+"You want…",
+"تم چاہتے ہو…"
+],
+[
+"tm what",
+"What are you?",
+"تم کیا ہو؟"
+],
+[
+"tm what desire",
+"What do you want?",
+"تمہیں کیا چاہیے؟"
+],
+[
+"mother tea desire",
+"Mother wants tea.",
+"امی کو چائے چاہیے۔"
+],
+[
+"teacher book necessary",
+"The teacher needs a book.",
+"استاد کو کتاب کی ضرورت ہے۔"
+],
+[
+"papa doctor(physician) necessary",
+"Father needs a doctor.",
+"والد کو ڈاکٹر کی ضرورت ہے۔"
+],
+[
+"brother school desire",
+"My brother wants school.",
+"بھائی کو اسکول چاہیے۔"
+],
+[
+"me desire not",
+"I do not want it.",
+"مجھے نہیں چاہیے۔"
+],
+[
+"me tea desire not",
+"I do not want tea.",
+"مجھے چائے نہیں چاہیے۔"
+],
+[
+"tm necessary",
+"You need…",
+"تمہیں ضرورت ہے…"
+],
+[
+"that desire",
+"He wants…",
+"وہ چاہتا ہے…"
+],
+[
+"papa market",
+"Father is at the market.",
+"والد بازار میں ہیں۔"
+],
+[
+"mother house",
+"Mother is at home.",
+"امی گھر میں ہیں۔"
+],
+[
+"me lahore",
+"I am in Lahore.",
+"میں لاہور میں ہوں۔"
+],
+[
+"papa book",
+"Father has a book.",
+"والد کے پاس کتاب ہے۔"
+],
+[
+"teacher examination",
+"The teacher has an exam.",
+"استاد کا امتحان ہے۔"
+],
+[
+"papa meeting(noun)",
+"Father has a meeting.",
+"والد کی میٹنگ ہے۔"
+],
+[
+"boy car",
+"The boy has a car.",
+"لڑکے کے پاس گاڑی ہے۔"
+],
+[
+"me house",
+"I am at home.",
+"میں گھر میں ہوں۔"
+],
+[
+"tm school",
+"You are at school.",
+"تم اسکول میں ہو۔"
+],
+[
+"what tm school",
+"Do you have school?",
+"کیا تمہارے پاس اسکول ہے؟"
+],
+[
+"tomorrow papa",
+"Tomorrow, Father…",
+"کل والد…"
+],
+[
+"papa school jao",
+"Father is going to school.",
+"والد اسکول جا رہے ہیں۔"
+],
+[
+"papa school jao desire",
+"Father wants to go to school.",
+"والد اسکول جانا چاہتے ہیں۔"
+],
+[
+"sister book desire",
+"My sister wants a book.",
+"بہن کو کتاب چاہیے۔"
+],
+[
+"that desire",
+"He wants…",
+"وہ چاہتا ہے…"
+],
+[
+"that tea desire",
+"He wants tea.",
+"اسے چائے چاہیے۔"
+],
+[
+"tomorrow papa",
+"Tomorrow, Father…",
+"کل والد…"
+],
+[
+"tm place",
+"You have a place.",
+"تمہارے پاس جگہ ہے۔"
+],
+[
+"p(single-handed-letter) a(single-handed-letter) k(single-handed-letter) i(single-handed-letter) s(single-handed-letter) t(single-handed-letter) a(single-handed-letter) n(single-handed-letter) mera country(homeland)",
+"Pakistan is my country.",
+"پاکستان میرا ملک ہے۔"
+],
+[
+"boy girl apple desire",
+"Children want an apple.",
+"بچوں کو سیب چاہیے۔"
+],
+[
+"boy girl to book give",
+"Give children a book.",
+"بچوں کو کتاب دو۔"
+],
+[
+"5 brother to book give",
+"Give five brothers a book.",
+"پانچ بھائیوں کو کتاب دو۔"
+],
+[
+"5 student to help kro",
+"Help five students.",
+"پانچ طالب علموں کی مدد کرو۔"
+],
+[
+"5 friend with market jao",
+"Go to the market with five friends.",
+"پانچ دوستوں کے ساتھ بازار جاؤ۔"
+],
+[
+"tmhara name",
+"Your name",
+"تمہارا نام"
+],
+[
+"me papa with market jao",
+"I am going to the market with my father.",
+"میں والد کے ساتھ بازار جا رہا ہوں۔"
+],
+[
+"today me office",
+"I am at the office today.",
+"آج میں آفس میں ہوں۔"
+],
+[
+"all student school jao",
+"All students are going to school.",
+"سب طالب علم اسکول جا رہے ہیں۔"
+],
+[
+"me student tm teacher",
+"I am a student. You are a teacher.",
+"میں طالب علم ہوں۔ تم استاد ہو۔"
+],
+[
+"place what tm jao",
+"Where are you going?",
+"تم کہاں جا رہے ہو؟"
+],
+[
+"ill who",
+"Who is ill?",
+"کون بیمار ہے؟"
+],
+[
+"anger who",
+"Who is angry?",
+"کسے غصہ ہے؟"
+],
+[
+"who thirst",
+"Who is thirsty?",
+"کسے پیاس لگی ہے؟"
+],
+[
+"lazy kro not",
+"Don't be lazy.",
+"سست مت بنو۔"
+],
+[
+"upset kro not",
+"Don't be upset.",
+"پریشان مت ہو۔"
+],
+[
+"hate not",
+"Don't hate.",
+"نفرت مت کرو۔"
+],
+[
+"rainbow at dekho",
+"Look at the rainbow.",
+"قوس قزح کی طرف دیکھو۔"
+],
+[
+"me at dekho",
+"Look at me.",
+"میری طرف دیکھو۔"
+],
+[
+"sunday holiday",
+"Sunday is a holiday.",
+"اتوار کو چھٹی ہے۔"
+],
+[
+"tm milk desire",
+"Do you want milk?",
+"کیا تمہیں دودھ چاہیے؟"
+],
+[
+"tm milk desire not",
+"You do not want milk.",
+"تمہیں دودھ نہیں چاہیے۔"
+],
+[
+"tm school jao desire",
+"Do you want to go to school?",
+"کیا تم اسکول جانا چاہتے ہو؟"
+],
+[
+"tm ill",
+"Are you ill?",
+"کیا تم بیمار ہو؟"
+],
+[
+"tm anger",
+"Are you angry?",
+"کیا تمہیں غصہ ہے؟"
+],
+[
+"tm teacher",
+"You are a teacher.",
+"تم استاد ہو۔"
+],
+[
+"school place what",
+"Where is the school?",
+"اسکول کہاں ہے؟"
+],
+[
+"university place what",
+"Where is the university?",
+"یونیورسٹی کہاں ہے؟"
+],
+[
+"faisal-mosque beautiful",
+"The Faisal Mosque is beautiful.",
+"فیصل مسجد خوبصورت ہے۔"
+],
+[
+"badshahi-mosque lahore in",
+"The Badshahi Mosque is in Lahore.",
+"بادشاہی مسجد لاہور میں ہے۔"
+],
+[
+"mera mother hospital in",
+"My mother is in the hospital.",
+"میری امی ہسپتال میں ہیں۔"
+],
+[
+"tmhara brother name what",
+"What is your brother's name?",
+"تمہارے بھائی کا نام کیا ہے؟"
+],
+[
+"me tea milk desire",
+"I want tea and milk.",
+"مجھے چائے اور دودھ چاہیے۔"
+],
+[
+"me tea milk bread desire",
+"I want tea, milk and bread.",
+"مجھے چائے، دودھ اور ڈبل روٹی چاہیے۔"
+],
+[
+"me book pen necessary",
+"I need a book and a pen.",
+"مجھے کتاب اور قلم کی ضرورت ہے۔"
+],
+[
+"lahore islamabad beautiful",
+"Lahore and Islamabad are beautiful.",
+"لاہور اور اسلام آباد خوبصورت ہیں۔"
+],
+[
+"mera mother papa teacher",
+"My mother and father are teachers.",
+"میری امی اور والد استاد ہیں۔"
+],
+[
+"papa mother lahore jao",
+"My father and mother are going to Lahore.",
+"والد اور امی لاہور جا رہے ہیں۔"
+],
+[
+"me papa teacher",
+"My father is a teacher.",
+"میرے والد استاد ہیں۔"
+],
+[
+"me mother ill",
+"My mother is ill.",
+"میری امی بیمار ہیں۔"
+],
+[
+"me mother help",
+"I help my mother.",
+"میں امی کی مدد کرتا ہوں۔"
+],
+[
+"me papa with lahore jao",
+"I am going to Lahore with my father.",
+"میں والد کے ساتھ لاہور جا رہا ہوں۔"
+],
+[
+"tm brother name what",
+"What is your brother's name?",
+"تمہارے بھائی کا نام کیا ہے؟"
+],
+[
+"me papa age what",
+"How old is my father?",
+"میرے والد کی عمر کیا ہے؟"
+],
+[
+"me brother tea desire",
+"My brother wants tea.",
+"میرے بھائی کو چائے چاہیے۔"
+],
+[
+"me school jao tomorrow",
+"I will go to school tomorrow.",
+"کل میں اسکول جاؤں گا۔"
+],
+[
+"me jao friday not",
+"I am not going on Friday.",
+"جمعہ کو میں نہیں جا رہا۔"
+],
+[
+"tomorrow not",
+"Not tomorrow",
+"کل نہیں۔"
+],
+[
+"me hospital shop jao",
+"I am going to the hospital and the shop.",
+"میں ہسپتال اور دکان جا رہا ہوں۔"
+],
+[
+"that science teacher",
+"He is a science teacher.",
+"وہ سائنس کا استاد ہے۔"
+],
+[
+"fruit shop place what",
+"Where is the fruit shop?",
+"پھل کی دکان کہاں ہے؟"
+],
+[
+"book shop shut",
+"The book shop is closed.",
+"کتاب کی دکان بند ہے۔"
+],
+[
+"me fruit shop desire",
+"I want to buy fruit.",
+"میں پھل کی خریداری کرنا چاہتا ہوں۔"
+],
+[
+"me doctor(physician) ambulance necessary",
+"I need a doctor. Ambulance.",
+"مجھے ڈاکٹر کی ضرورت ہے۔ ایمبولینس۔"
+],
+[
+"tmhara name farmer what",
+"What is your name? Farmer.",
+"تمہارا نام کیا ہے؟ کسان۔"
+],
+[
+"owl me happiness",
+"The owl. I am happy.",
+"الو۔ میں خوش ہوں۔"
+],
+[
+"tm that information",
+"You know him.",
+"تم اسے جانتے ہو۔"
+],
+[
+"we student",
+"We are students.",
+"ہم طالب علم ہیں۔"
+],
+[
+"aap teacher",
+"You are a teacher.",
+"آپ استاد ہیں۔"
+],
+[
+"tm papa mother kesy",
+"How are your father and mother?",
+"تمہارے والد اور امی کیسے ہیں؟"
+],
+[
+"what tm ill not",
+"Are you not ill?",
+"کیا تم بیمار نہیں ہو؟"
+],
+[
+"what tm tea desire not",
+"Do you not want tea?",
+"کیا تمہیں چائے نہیں چاہیے؟"
+],
+[
+"what tm school jao not",
+"Are you not going to school?",
+"کیا تم اسکول نہیں جا رہے؟"
+],
+[
+"what that teacher not",
+"Is he not a teacher?",
+"کیا وہ استاد نہیں ہے؟"
+],
+[
+"tm purpose what school jao not",
+"Why are you not going to school?",
+"تم اسکول کیوں نہیں جا رہے؟"
+],
+[
+"what tomorrow holiday not",
+"Is tomorrow not a holiday?",
+"کیا کل چھٹی نہیں ہے؟"
+],
+[
+"what tmhara mother teacher",
+"Is your mother a teacher?",
+"کیا تمہاری امی استاد ہیں؟"
+],
+[
+"what mera papa doctor(physician)",
+"Is my father a doctor?",
+"کیا میرے والد ڈاکٹر ہیں؟"
+],
+[
+"what tmhara name a(single-handed-letter) l(single-handed-letter) i(single-handed-letter)",
+"Is your name Ali?",
+"کیا تمہارا نام علی ہے؟"
+],
+[
+"what rain",
+"Is it raining?",
+"کیا بارش ہو رہی ہے؟"
+],
+[
+"who tea desire",
+"Who wants tea?",
+"کسے چائے چاہیے؟"
+],
+[
+"who school jao",
+"Who is going to school?",
+"کون اسکول جا رہا ہے؟"
+],
+[
+"who school jao desire",
+"Who wants to go to school?",
+"کون اسکول جانا چاہتا ہے؟"
+],
+[
+"who medication necessary",
+"Who needs medicine?",
+"کسے دوا کی ضرورت ہے؟"
+],
+[
+"who milk admire",
+"Who likes milk?",
+"کسے دودھ پسند ہے؟"
+],
+[
+"who tomorrow school jao",
+"Who will go to school tomorrow?",
+"کل کون اسکول جائے گا؟"
+],
+[
+"who aaia(came)",
+"Who came?",
+"کون آیا؟"
+],
+[
+"who mera book dekhi",
+"Who saw my book?",
+"کس نے میری کتاب دیکھی؟"
+],
+[
+"who p(single-handed-letter) s(single-handed-letter) l(single-handed-letter) information",
+"Who knows PSL?",
+"کسے پی ایس ایل معلوم ہے؟"
+],
+[
+"who me help desire",
+"Who wants to help me?",
+"کون میری مدد کرنا چاہتا ہے؟"
+],
+[
+"who car",
+"Who has a car?",
+"کس کے پاس گاڑی ہے؟"
+],
+[
+"teacher who",
+"Who is the teacher?",
+"استاد کون ہیں؟"
+],
+[
+"tmhara teacher who",
+"Who is your teacher?",
+"تمہارے استاد کون ہیں؟"
+],
+[
+"me tm help desire",
+"I want to help you.",
+"میں تمہاری مدد کرنا چاہتا ہوں۔"
+],
+[
+"me mera mother help desire",
+"I want to help my mother.",
+"میں اپنی امی کی مدد کرنا چاہتا ہوں۔"
+],
+[
+"me tmhari help desire",
+"I want your help.",
+"مجھے تمہاری مدد چاہیے۔"
+],
+[
+"me help desire",
+"I want help.",
+"مجھے مدد چاہیے۔"
+],
+[
+"me tm stroll desire",
+"I want to stroll with you.",
+"میں تمہارے ساتھ سیر کرنا چاہتا ہوں۔"
+],
+[
+"me tm work kro",
+"I work with you.",
+"میں تمہارے ساتھ کام کرتا ہوں۔"
+],
+[
+"tm what desire not",
+"What do you not want?",
+"تمہیں کیا نہیں چاہیے؟"
+],
+[
+"me papa mother with lahore jao",
+"I am going to Lahore with my father and mother.",
+"میں والد اور امی کے ساتھ لاہور جا رہا ہوں۔"
+]
+],
+"text_to_signs": [
+[
+"I have two brothers",
+"mera 2 brother is"
+],
+[
+"I have three sisters",
+"mera 3 sister is"
+],
+[
+"I am 22 years old",
+"me 2 2 year"
+],
+[
+"I am twenty two years old",
+"me 2 2 year"
+],
+[
+"It is 5 o'clock",
+"time 5"
+],
+[
+"I go to school at eight o'clock",
+"me school time 8 jao"
+],
+[
+"My phone number is 0300",
+"mera <phone> accounting 0 3 0 0"
+],
+[
+"twelve",
+"1 2"
+],
+[
+"مجھے دو کتابیں چاہئیں",
+"me 2 book desire"
+],
+[
+"مجھے کتاب دو",
+"me book give"
+],
+[
+"تین دن",
+"3 day"
+],
+[
+"two hundred rupees",
+"2 100 wealth"
+],
+[
+"2026",
+"2 1000 2 6"
+],
+[
+"fifteen minutes",
+"1 5 minute(unit-of-time)"
+],
+[
+"one hundred and fifty",
+"100 5 0"
+],
+[
+"I went to Lahore two years ago",
+"2 year before me lahore gia"
+],
+[
+"I will go to Karachi next week",
+"me k a r a c h i next week jaun ga(will)"
+],
+[
+"میری عمر بیس سال ہے",
+"meri age 2 0 year"
+],
+[
+"میں آٹھ بجے سکول جاتا ہوں",
+"me time 8 school jao"
+],
+[
+"پانچ سو روپے",
+"500 wealth"
+],
+[
+"mujhe do kitabein chahiye",
+"me 2 book desire"
+],
+[
+"mere teen bhai hain",
+"mery 3 brother are"
+],
+[
+"one",
+"1"
+],
+[
+"someone",
+"s o m e o n e"
+],
+[
+"twenty-five people",
+"2 5 people"
+],
+[
+"a hundred",
+"100"
+],
+[
+"My name is Ayesha",
+"mera name a y e s h a"
+],
+[
+"an hour ago",
+"1 hour before"
+],
+[
+"I came home two days ago",
+"2 day before me house aaia(came)"
+],
+[
+"main do saal pehle lahore gaya",
+"2 year before me lahore gia"
+],
+[
+"panch baje",
+"time 5"
+],
+[
+"do bhai aur teen behnein",
+"2 brother and 3 sister"
+],
+[
+"kitab do",
+"book give"
+],
+[
+"mujhe pani do",
+"me beverage give"
+],
+[
+"mera naam Bilal hai",
+"mera name b i l a l"
+],
+[
+"بہن دو کپ چائے دو",
+"sister 2 c u p tea give"
+],
+[
+"میرے پاس دو سو روپے ہیں",
+"mera 2 100 wealth are"
+],
+[
+"Last year I went to Lahore",
+"before year me lahore gia"
+],
+[
+"میں پچھلے سال لاہور گیا",
+"before year me lahore gia"
+],
+[
+"اگلے ہفتے چھٹی ہے",
+"next week holiday"
+],
+[
+"میرے پاس کتاب ہے",
+"mera book is"
+],
+[
+"تمہارے پاس قلم ہے؟",
+"tmhara pen is"
+],
+[
+"ہمارے تین بچے ہیں",
+"hmary 3 boy girl are"
+],
+[
+"میری بہنیں سکول جاتی ہیں",
+"meri sister school jao"
+],
+[
+"mere paas do kitabein hain",
+"mera 2 book are"
+],
+[
+"استادوں کا احترام کرو",
+"teacher respect kro"
+],
+[
+"سیبوں کا رس",
+"apple ka juice"
+],
+[
+"This costs 500 rupees",
+"it 500 wealth"
+],
+[
+"Next week I will go to school",
+"next week me school jaey ga(will)"
+],
+[
+"How much does this cost",
+"it accounting what"
+],
+[
+"How much does the car cost?",
+"car accounting what"
+],
+[
+"What is your name?",
+"tmhara name what"
+],
+[
+"How are you?",
+"tm kesy"
+],
+[
+"I am happy.",
+"me happiness"
+],
+[
+"I am ill.",
+"me ill"
+],
+[
+"I am busy.",
+"me busy"
+],
+[
+"I am free.",
+"me unoccupied"
+],
+[
+"I am worried.",
+"me upset"
+],
+[
+"I am proud.",
+"me proud"
+],
+[
+"Who are you?",
+"tm who"
+],
+[
+"Good morning.",
+"good morning"
+],
+[
+"Good evening.",
+"good evening"
+],
+[
+"Good night.",
+"good night"
+],
+[
+"Welcome.",
+"happiness welcome(reception)"
+],
+[
+"I want to go to school.",
+"me school jao desire"
+],
+[
+"I want tea.",
+"me tea desire"
+],
+[
+"I want milk.",
+"me milk desire"
+],
+[
+"I want help.",
+"me help desire"
+],
+[
+"I need a doctor.",
+"me doctor(physician) necessary"
+],
+[
+"I need medicine.",
+"me medication necessary"
+],
+[
+"I need a job.",
+"me work necessary"
+],
+[
+"I need a book.",
+"me book necessary"
+],
+[
+"I want to go home.",
+"me house jao desire"
+],
+[
+"I want to go to the hospital.",
+"me hospital jao desire"
+],
+[
+"I want to go to the market.",
+"me market jao desire"
+],
+[
+"I want to buy fruit.",
+"me fruit shop desire"
+],
+[
+"My mother is a teacher.",
+"mera mother teacher"
+],
+[
+"My father is a doctor.",
+"mera papa doctor(physician)"
+],
+[
+"My brother is a student.",
+"mera brother student"
+],
+[
+"My sister is a doctor.",
+"mera sister doctor(physician)"
+],
+[
+"My husband is a lawyer.",
+"mera husband lawyer"
+],
+[
+"My friend is a poet.",
+"mera friend poet"
+],
+[
+"My daughter is a student.",
+"mera daughter student"
+],
+[
+"My family is in Lahore.",
+"mera family lahore in"
+],
+[
+"He is my friend.",
+"that mera friend"
+],
+[
+"She is my sister.",
+"that mera sister"
+],
+[
+"He is a police officer.",
+"that police-officer"
+],
+[
+"He is a good man.",
+"that good male"
+],
+[
+"She is beautiful.",
+"that beautiful"
+],
+[
+"This is my house.",
+"it mera house"
+],
+[
+"This is my book.",
+"it mera book"
+],
+[
+"This is my school.",
+"it mera school"
+],
+[
+"Where is the hospital?",
+"hospital place what"
+],
+[
+"Where is the bank?",
+"bank(institution) place what"
+],
+[
+"Where is the washroom?",
+"washroom place what"
+],
+[
+"Where is the market?",
+"market place what"
+],
+[
+"Where is the bus stop?",
+"bus-stop place what"
+],
+[
+"Where is the railway station?",
+"railway-station place what"
+],
+[
+"Where is the library?",
+"library place what"
+],
+[
+"Where is my book?",
+"mera book place what"
+],
+[
+"Where is your house?",
+"tmhara house place what"
+],
+[
+"Where are you going?",
+"tm jao place what"
+],
+[
+"Where do you live?",
+"tm house place what"
+],
+[
+"When is the exam?",
+"examination when"
+],
+[
+"When is your birthday?",
+"tmhara birthday when"
+],
+[
+"When is the holiday?",
+"holiday when"
+],
+[
+"When will you come?",
+"tm aao gy when"
+],
+[
+"Who is your teacher?",
+"tmhara teacher who"
+],
+[
+"Who is he?",
+"that who"
+],
+[
+"What is this?",
+"it what"
+],
+[
+"What is the time?",
+"time what"
+],
+[
+"What are you doing?",
+"tm kro what"
+],
+[
+"What do you want?",
+"tm desire what"
+],
+[
+"What is your age?",
+"tmhara age what"
+],
+[
+"Why are you sad?",
+"tm unhappy purpose what"
+],
+[
+"Why are you angry?",
+"tm anger purpose what"
+],
+[
+"I live in Lahore.",
+"me lahore in house"
+],
+[
+"I live in Islamabad.",
+"me islamabad in house"
+],
+[
+"I live in Multan.",
+"me multan in house"
+],
+[
+"I live in a village.",
+"me village in house"
+],
+[
+"I study in college.",
+"me college in book focus"
+],
+[
+"I work in a bank.",
+"me bank(institution) in work"
+],
+[
+"I work in an office.",
+"me office in work"
+],
+[
+"I work in a factory.",
+"me factory in work"
+],
+[
+"Today is Friday.",
+"today friday"
+],
+[
+"Today is Sunday.",
+"today sunday"
+],
+[
+"Today is my birthday.",
+"today mera birthday"
+],
+[
+"Tomorrow is a holiday.",
+"tomorrow holiday"
+],
+[
+"Tomorrow is my exam.",
+"tomorrow mera examination"
+],
+[
+"Tomorrow is Monday.",
+"tomorrow m o n d a y"
+],
+[
+"Today is the wedding.",
+"today wedding"
+],
+[
+"I will come tomorrow.",
+"tomorrow me aaun"
+],
+[
+"I will go to Lahore tomorrow.",
+"tomorrow me lahore jaun"
+],
+[
+"I will go to Islamabad on Friday.",
+"friday me islamabad jaun ga(will)"
+],
+[
+"I will come in the evening.",
+"evening me aaun ga(will)"
+],
+[
+"We will go.",
+"we jaein gy"
+],
+[
+"We will go to the garden.",
+"we garden jaein gy"
+],
+[
+"I am going to the mosque.",
+"me mosque jao"
+],
+[
+"I am going to school.",
+"me school jao"
+],
+[
+"I am going to the market.",
+"me market jao"
+],
+[
+"I am going to the office.",
+"me office jao"
+],
+[
+"We are going to the zoo.",
+"we zoo jao"
+],
+[
+"He is going to the university.",
+"that university jao"
+],
+[
+"The train is coming.",
+"train(vehicle) aao"
+],
+[
+"The bus is coming.",
+"bus aao"
+],
+[
+"The guest is coming.",
+"g u e s t aao"
+],
+[
+"The weather is good today.",
+"today weather good"
+],
+[
+"The weather is cold today.",
+"today weather cold"
+],
+[
+"The weather is hot.",
+"weather hot"
+],
+[
+"It is raining.",
+"rain"
+],
+[
+"The tea is hot.",
+"tea hot"
+],
+[
+"The milk is cold.",
+"milk cold"
+],
+[
+"The tea is good.",
+"tea good"
+],
+[
+"The food is good.",
+"roti good"
+],
+[
+"The exam is difficult.",
+"examination difficult"
+],
+[
+"The exam is easy.",
+"examination easy"
+],
+[
+"The question is easy.",
+"q u e s t i o n easy"
+],
+[
+"The market is far.",
+"market far"
+],
+[
+"The school is near.",
+"school near"
+],
+[
+"My house is far.",
+"mera house far"
+],
+[
+"The hospital is near.",
+"hospital near"
+],
+[
+"The dress is beautiful.",
+"frock beautiful"
+],
+[
+"The car is new.",
+"car new"
+],
+[
+"The book is interesting.",
+"book interesting"
+],
+[
+"The teacher is good.",
+"teacher good"
+],
+[
+"The teacher is angry.",
+"teacher anger"
+],
+[
+"The patient is weak.",
+"patient(sick) weak"
+],
+[
+"The flower is beautiful.",
+"flower beautiful"
+],
+[
+"The cat is black.",
+"cat black"
+],
+[
+"The cow is white.",
+"cow white"
+],
+[
+"The car is red.",
+"car red"
+],
+[
+"I have a car.",
+"mera car is"
+],
+[
+"I have two brothers.",
+"mera 2 brother is"
+],
+[
+"I have a dog.",
+"mera dog is"
+],
+[
+"I have a question.",
+"mera q u e s t i o n is"
+],
+[
+"I have a dream.",
+"mera dream is"
+],
+[
+"I have work.",
+"mera work is"
+],
+[
+"I do not know.",
+"me information not"
+],
+[
+"I do not want tea.",
+"me tea desire not"
+],
+[
+"I am not ill.",
+"me ill not"
+],
+[
+"I am not going.",
+"me jao not"
+],
+[
+"He is not a thief.",
+"that thief not"
+],
+[
+"This is not good.",
+"it good not"
+],
+[
+"This is wrong.",
+"it wrong"
+],
+[
+"This is true.",
+"it true"
+],
+[
+"Please help me.",
+"me help"
+],
+[
+"Please wait.",
+"wait"
+],
+[
+"Please give me the book.",
+"me book give"
+],
+[
+"Give me the book.",
+"me book give"
+],
+[
+"Give me the medicine.",
+"me medication give"
+],
+[
+"Give me the pen.",
+"me pen give"
+],
+[
+"Forgive me.",
+"me forgive"
+],
+[
+"Come here.",
+"here aao"
+],
+[
+"Go home.",
+"house jao"
+],
+[
+"Look here.",
+"here dekho"
+],
+[
+"Wait here.",
+"here wait"
+],
+[
+"Do your work.",
+"tmhara work kro"
+],
+[
+"Do not worry.",
+"worry not"
+],
+[
+"Do not make noise.",
+"noise make not"
+],
+[
+"Do not be angry.",
+"anger kro not"
+],
+[
+"Work hard.",
+"hard-work kro"
+],
+[
+"Hurry up.",
+"hurry"
+],
+[
+"Respect your mother.",
+"tmhara mother respect kro"
+],
+[
+"Respect your teacher.",
+"tmhara teacher respect kro"
+],
+[
+"Can you help me?",
+"tm me help"
+],
+[
+"Do you want tea?",
+"tm tea desire"
+],
+[
+"Do you want coffee?",
+"tm coffee desire"
+],
+[
+"Are you ill?",
+"tm ill"
+],
+[
+"Are you a student?",
+"tm student"
+],
+[
+"Is he your brother?",
+"that tmhara brother"
+],
+[
+"Is this your book?",
+"it tmhara book"
+],
+[
+"How much is the medicine?",
+"medication accounting what"
+],
+[
+"How much is the book?",
+"book accounting what"
+],
+[
+"I hate lies.",
+"me untruth hate"
+],
+[
+"I admire my father.",
+"me mera papa admire"
+],
+[
+"My father goes to the office.",
+"mera papa office jao"
+],
+[
+"My mother works in a hospital.",
+"mera mother hospital in work"
+],
+[
+"The doctor is in the hospital.",
+"doctor(physician) hospital in"
+],
+[
+"The teacher is in the classroom.",
+"teacher classroom in"
+],
+[
+"The principal is in the office.",
+"principal office in"
+],
+[
+"The girl is playing.",
+"girl play(sports)"
+],
+[
+"The boy is playing.",
+"boy play(sports)"
+],
+[
+"The children are playing.",
+"boy girl play(sports)"
+],
+[
+"The farmer is working.",
+"farmer work"
+],
+[
+"Pakistan is my country.",
+"p a k i s t a n mera country(homeland)"
+],
+[
+"Allah is one.",
+"allah 1"
+],
+[
+"Quran is the book of Allah.",
+"quran allah of(ki) book"
+],
+[
+"Lahore is a beautiful city.",
+"lahore beautiful city"
+],
+[
+"The sun is hot.",
+"sun hot"
+],
+[
+"The moon is beautiful.",
+"moon beautiful"
+],
+[
+"I am with my family.",
+"me mera family with"
+],
+[
+"I will meet you tomorrow.",
+"tomorrow me tm meeting(noun)"
+],
+[
+"See you tomorrow.",
+"tomorrow me tm meeting(noun)"
+],
+[
+"Call the ambulance.",
+"ambulance <phone>"
+],
+[
+"Call the police.",
+"police-officer <phone>"
+],
+[
+"The thief is in the house.",
+"thief house in"
+],
+[
+"There is danger.",
+"fearsome is"
+],
+[
+"I am afraid.",
+"me anxious"
+],
+[
+"I came yesterday.",
+"day before me aaia(came)"
+],
+[
+"He came today.",
+"today that aaia(came)"
+],
+[
+"She came today.",
+"today that aaei(came)"
+],
+[
+"He has gone.",
+"that gia"
+],
+[
+"I passed the exam.",
+"me examination pass(succeed) has(chuka)"
+],
+[
+"He failed the exam.",
+"that examination fail has(chuka)"
+],
+[
+"He is a very good teacher.",
+"that very good teacher"
+],
+[
+"I am very happy today.",
+"today me very happiness"
+],
+[
+"I am very tired.",
+"me very relax desire"
+],
+[
+"My brother goes to college.",
+"mera brother college jao"
+],
+[
+"My sister works in a bank.",
+"mera sister bank(institution) in work"
+],
+[
+"Tea is ready.",
+"tea r e a d y"
+],
+[
+"Respect your mother.",
+"tmhara mother respect kro"
+],
+[
+"Respect your teacher.",
+"tmhara teacher respect kro"
+],
+[
+"Do your work.",
+"tmhara work kro"
+],
+[
+"Do your homework.",
+"tmhara house work kro"
+],
+[
+"Do you work?",
+"tm work"
+],
+[
+"Do the children work?",
+"boy girl work"
+],
+[
+"I have work.",
+"mera work is"
+],
+[
+"I have a dream.",
+"mera dream is"
+],
+[
+"I have no money.",
+"mera wealth is not"
+],
+[
+"The school is near.",
+"school near"
+],
+[
+"The hospital is near.",
+"hospital near"
+],
+[
+"Is the bank near?",
+"bank(institution) near"
+],
+[
+"This is Ali's book.",
+"it a l i of(ki) book"
+],
+[
+"Quran is the book of Allah.",
+"quran allah of(ki) book"
+],
+[
+"The name of my school is good.",
+"mera school ka name good"
+],
+[
+"What is your father's name?",
+"tmhara papa ka name what"
+],
+[
+"My brother's car is red.",
+"mera brother of(ki) car red"
+],
+[
+"Work hard.",
+"hard-work kro"
+],
+[
+"Do not work.",
+"work kro not"
+],
+[
+"I feel sick.",
+"me ill"
+],
+[
+"Are you feeling good?",
+"tm good"
+],
+[
+"I admire my father.",
+"me mera papa admire"
+],
+[
+"I love my mother.",
+"me mera mother admire"
+],
+[
+"See you tomorrow.",
+"tomorrow me tm meeting(noun)"
+],
+[
+"See you again.",
+"me tm meeting(noun) again"
+],
+[
+"Tomorrow is Monday.",
+"tomorrow m o n d a y"
+],
+[
+"I will come on Monday.",
+"m o n d a y me aaun ga(will)"
+],
+[
+"Tea is ready.",
+"tea r e a d y"
+],
+[
+"I am afraid.",
+"me anxious"
+],
+[
+"The guest is coming.",
+"g u e s t aao"
+],
+[
+"I have a question.",
+"mera q u e s t i o n is"
+],
+[
+"There is danger.",
+"fearsome is"
+],
+[
+"I live in Lahore.",
+"me lahore in house"
+],
+[
+"I study in college.",
+"me college in book focus"
+],
+[
+"I do not know.",
+"me information not"
+],
+[
+"I am not going.",
+"me jao not"
+],
+[
+"Why are you angry?",
+"tm anger purpose what"
+],
+[
+"I passed the exam.",
+"me examination pass(succeed) has(chuka)"
+],
+[
+"He failed the exam.",
+"that examination fail has(chuka)"
+],
+[
+"I am with my family.",
+"me mera family with"
+],
+[
+"Pray for me.",
+"me liy(for) salat kro"
+],
+[
+"Focus on your work.",
+"tmhara work at focus kro"
+],
+[
+"I hate lies.",
+"me untruth hate"
+],
+[
+"Do not worry.",
+"worry not"
+],
+[
+"Look here.",
+"here dekho"
+],
+[
+"Do not be lazy.",
+"lazy kro not"
+],
+[
+"Look at the rainbow.",
+"rainbow at dekho"
+],
+[
+"Who is ill?",
+"ill who"
+],
+[
+"I live in Faisalabad.",
+"me faisalabad in house"
+],
+[
+"My birthday is in July.",
+"mera birthday july in"
+],
+[
+"Give me the newspaper.",
+"me newspaper give"
+],
+[
+"میرا نام احمد ہے",
+"mera name a h m e d"
+],
+[
+"میرا نام ماہ نور ہے",
+"mera name m a h n o o r"
+],
+[
+"اس کا نام عمر ہے",
+"that name u m a r"
+],
+[
+"مجھے پی ایس ایل آتی ہے",
+"me p s l information"
+],
+[
+"میرا کمپیوٹر نیا ہے",
+"mera c o m p u t e r new"
+],
+[
+"یہ سبز ہے",
+"it g r e e n"
+],
+[
+"مجھے پتا نہیں",
+"me information not"
+],
+[
+"میرا نام رشید ہے",
+"mera name r a s h e e d"
+],
+[
+"His name is Umar",
+"that name u m a r"
+],
+[
+"Umar is ill",
+"u m a r ill"
+],
+[
+"mera naam umar hai",
+"mera name u m a r"
+],
+[
+"tumhari umar kya hai",
+"tmhari age what"
+],
+[
+"My name is Iqbal",
+"mera name i q b a l"
+],
+[
+"اس کا بھائی بیمار ہے",
+"that brother ill"
+],
+[
+"یہ میری کتاب ہے",
+"it meri book"
+],
+[
+"How old is Ali?",
+"a l i of(ki) age what"
+],
+[
+"How old is your brother?",
+"tmhara brother of(ki) age what"
+],
+[
+"What is the name of this school?",
+"it school ka name what"
+],
+[
+"What is the colour of your car?",
+"tmhara car ka color what"
+],
+[
+"How much tea do you want?",
+"tm accounting what tea desire"
+],
+[
+"How many books do you have?",
+"tmhara accounting what book"
+],
+[
+"How many brothers do you have?",
+"tmhara accounting what brother"
+],
+[
+"How many books do you want?",
+"tm accounting what book desire"
+],
+[
+"How many students are there in the class?",
+"classroom in accounting what student are"
+],
+[
+"How much is this book?",
+"it book accounting what"
+],
+[
+"How much does this book cost?",
+"it book accounting what"
+],
+[
+"Give Ali the book.",
+"a l i to book give"
+],
+[
+"Give the book to Ali.",
+"a l i to book give"
+],
+[
+"Give me your pen.",
+"me tmhara pen give"
+],
+[
+"Give my brother a book.",
+"mera brother to book give"
+],
+[
+"Do you have a car?",
+"tmhara car is"
+],
+[
+"Do you have school today?",
+"today tmhara school is"
+],
+[
+"Do you have a pen?",
+"tmhara pen is"
+],
+[
+"Does he have a brother?",
+"that 1 brother is"
+],
+[
+"Who wants to help me?",
+"who me help desire"
+],
+[
+"Who will help me?",
+"who me help ga(will)"
+],
+[
+"Who loves you?",
+"who tm admire"
+],
+[
+"Help my brother.",
+"mera brother help kro"
+],
+[
+"Help me, please.",
+"me help"
+],
+[
+"Please help Ali.",
+"a l i help kro"
+],
+[
+"I am going to the market with my mother and sister.",
+"me market mera mother and sister with jao"
+],
+[
+"I went to Lahore with Ali and Ahmed.",
+"me lahore a l i and a h m e d with gia"
+],
+[
+"Finish your work.",
+"tmhara work complete kro"
+],
+[
+"I have two brothers and one sister.",
+"mera 2 brother and 1 sister is"
+],
+[
+"My brother's name is Ahmed.",
+"mera brother ka name a h m e d"
+],
+[
+"Ali's sister is a doctor.",
+"a l i of(ki) sister doctor(physician)"
+],
+[
+"Where does your father work?",
+"tmhara papa work place what"
+],
+[
+"What does your father do?",
+"tmhara papa kro what"
+],
+[
+"When will you come back?",
+"tm aao gy when"
+],
+[
+"I will come tomorrow at 5 o'clock.",
+"tomorrow me time 5 aaun"
+],
+[
+"Is your mother at home?",
+"tmhara mother house at"
+],
+[
+"I can't come today.",
+"today me aao not"
+],
+[
+"You should go to the doctor.",
+"tm doctor(physician) jao necessary"
+],
+[
+"She is not feeling well.",
+"that ill"
+],
+[
+"Why are you crying?",
+"tm c r y purpose what"
+],
+[
+"Don't be late.",
+"l a t e kro not"
+],
+[
+"Please sit down.",
+"relax"
+],
+[
+"I was ill yesterday.",
+"day before me ill tha"
+],
+[
+"I don't understand.",
+"me information not"
+],
+[
+"Can you speak slowly?",
+"tm calm conversation"
+],
+[
+"I am deaf.",
+"me <deaf>"
+],
+[
+"I am looking for the hospital.",
+"me hospital search"
+],
+[
+"Where can I buy medicine?",
+"me medication shop place what"
+],
+[
+"The bus is late.",
+"bus l a t e"
+],
+[
+"Is there a bank near here?",
+"here near bank(institution) is"
+],
+[
+"How do I get to the station?",
+"me railway-station jao kesy"
+],
+[
+"I am from Pakistan.",
+"me p a k i s t a n from"
+],
+[
+"Nice to meet you.",
+"me tm meeting(noun) happiness"
+],
+[
+"Have a nice day.",
+"good day"
+],
+[
+"Good morning, teacher.",
+"good morning teacher"
+],
+[
+"I love my family.",
+"me mera family admire"
+],
+[
+"How many brothers does Ali have?",
+"a l i accounting what brother"
+],
+[
+"There is a book on the table.",
+"desk at book is"
+],
+[
+"There are two boys in the garden.",
+"garden in 2 boy are"
+],
+[
+"Is there a doctor in the hospital?",
+"hospital in doctor(physician) is"
+],
+[
+"She has two sisters.",
+"that 2 sister is"
+],
+[
+"He has a car.",
+"that car is"
+],
+[
+"I don't have a car.",
+"mera car is not"
+],
+[
+"Ali has a new car.",
+"a l i new car is"
+],
+[
+"He doesn't have a brother.",
+"that 1 brother is not"
+],
+[
+"Do you have a brother?",
+"tmhara brother is"
+],
+[
+"Do you have any brothers?",
+"tmhara brother is"
+],
+[
+"My father has a shop.",
+"mera papa 1 shop is"
+],
+[
+"We have an exam tomorrow.",
+"tomorrow hmara examination is"
+],
+[
+"Help me.",
+"me help"
+],
+[
+"I want to buy a book.",
+"me book shop desire"
+],
+[
+"Who has my book?",
+"mera book is who"
+],
+[
+"Who is that man?",
+"that male who"
+],
+[
+"Who gave you this book?",
+"who tm it book give has(chuka)"
+],
+[
+"What do you want to eat?",
+"tm <eat> desire what"
+],
+[
+"What is his name?",
+"that name what"
+],
+[
+"Where is my mother?",
+"mera mother place what"
+],
+[
+"Where were you yesterday?",
+"day before tm thy place what"
+],
+[
+"Why is he angry?",
+"that anger purpose what"
+],
+[
+"Why did you not come yesterday?",
+"day before tm aaey not purpose what"
+],
+[
+"How was your exam?",
+"tmhara examination tha kesy"
+],
+[
+"I have to go home.",
+"me house jao necessary"
+],
+[
+"I need to go to the hospital.",
+"me hospital jao necessary"
+],
+[
+"I must study.",
+"me book focus necessary"
+],
+[
+"You must respect your parents.",
+"tm tmhara mother papa respect necessary"
+],
+[
+"We will go to Lahore next week.",
+"we lahore next week jaein gy"
+],
+[
+"He will not come.",
+"that aaey ga(will) not"
+],
+[
+"They are my friends.",
+"that mera friend"
+],
+[
+"It is very hot today.",
+"today very hot"
+],
+[
+"I like tea.",
+"me tea admire"
+],
+[
+"I don't like milk.",
+"me milk admire not"
+],
+[
+"My mother makes tea.",
+"mera mother tea make"
+],
+[
+"Ali plays cricket.",
+"a l i c r i c k e t play(sports)"
+],
+[
+"I am learning sign language.",
+"me p s l book focus"
+],
+[
+"Do you know sign language?",
+"tm p s l information"
+],
+[
+"I am sorry.",
+"me forgive"
+],
+[
+"Thank you very much.",
+"<thanks>"
+],
+[
+"I do my own work.",
+"me apna(zati) work"
+],
+[
+"Do your own work.",
+"apna(zati)-kam-kro"
+],
+[
+"Everyone is happy.",
+"all happiness"
+],
+[
+"Everyone, come here.",
+"all here aao"
+],
+[
+"Everybody likes tea.",
+"all tea admire"
+],
+[
+"What time is it?",
+"time what"
+],
+[
+"What time does the school start?",
+"school start when"
+],
+[
+"At what time will you come?",
+"tm aao gy when"
+],
+[
+"I am thirsty.",
+"me thirst"
+],
+[
+"I am hungry.",
+"me <eat> desire"
+],
+[
+"I am tired.",
+"me relax desire"
+],
+[
+"I have a headache.",
+"mera h e a d ache is"
+],
+[
+"My head hurts.",
+"mera h e a d ache"
+],
+[
+"My phone is not working.",
+"mera <phone> work not"
+],
+[
+"Please wait here.",
+"here wait"
+],
+[
+"I am waiting for my friend.",
+"me mera friend liy(for) wait"
+],
+[
+"Which book do you want?",
+"tm what book desire"
+],
+[
+"Whose book is this?",
+"it whom ka book"
+],
+[
+"That is not my pen.",
+"that mera pen not"
+],
+[
+"I will help you.",
+"me tm help ga(will)"
+],
+[
+"We are students.",
+"we student"
+],
+[
+"We are not angry.",
+"we anger not"
+],
+[
+"Are you deaf?",
+"tm <deaf>"
+],
+[
+"Is the hospital far?",
+"hospital far"
+],
+[
+"The shop is closed.",
+"shop shut"
+],
+[
+"The food is ready.",
+"roti r e a d y"
+],
+[
+"The food is very good.",
+"roti very good"
+],
+[
+"I want to learn sign language.",
+"me p s l book focus desire"
+],
+[
+"I love Pakistan.",
+"me p a k i s t a n admire"
+],
+[
+"Pakistan is a beautiful country.",
+"p a k i s t a n beautiful country(homeland)"
+],
+[
+"Quaid-e-Azam is the founder of Pakistan.",
+"quaid-e-azam p a k i s t a n ka founder"
+],
+[
+"We pray five times a day.",
+"we 5 time day salat"
+],
+[
+"Tomorrow is Sunday.",
+"tomorrow sunday"
+],
+[
+"My birthday is in March.",
+"mera birthday march(month) in"
+],
+[
+"I am 20 years old.",
+"me 2 0 year"
+],
+[
+"Ali and Sara are getting married next month.",
+"a l i and s a r a wedding next month"
+],
+[
+"Allah is great.",
+"allah good"
+],
+[
+"May Allah bless you.",
+"allah tm at mercy kry"
+],
+[
+"My stomach is hurting.",
+"mera s t o m a c h ache"
+],
+[
+"Does your head hurt?",
+"tmhara h e a d ache"
+],
+[
+"I have a pain in my leg.",
+"mera l e g ache is"
+],
+[
+"I have a toothache.",
+"mera t o o t h ache is"
+],
+[
+"Whose pen is that?",
+"that whom ka pen"
+],
+[
+"What colour do you like?",
+"tm what color admire"
+],
+[
+"Where can I buy a ticket?",
+"me t i c k e t shop place what"
+],
+[
+"I do not understand.",
+"me information not"
+],
+[
+"I don't know.",
+"me information not"
+],
+[
+"What does this mean?",
+"it what"
+],
+[
+"How do I go to the station?",
+"me railway-station jao kesy"
+],
+[
+"How far is the airport?",
+"airport far accounting what"
+],
+[
+"How much does it cost?",
+"it accounting what"
+],
+[
+"It is too expensive.",
+"it very e x p e n s i v e"
+],
+[
+"I want to buy a new mobile.",
+"me new <phone> shop desire"
+],
+[
+"I am looking for the bus stop.",
+"me bus-stop search"
+],
+[
+"Can I sit here?",
+"me here relax"
+],
+[
+"Stand up.",
+"s t a n d"
+],
+[
+"Let's go.",
+"us(we) jao"
+],
+[
+"Goodbye.",
+"<wave>"
+],
+[
+"I am happy to see you.",
+"me happiness me tm meeting(noun)"
+],
+[
+"He is not at home.",
+"that house at not"
+],
+[
+"She is my wife.",
+"that mera wife"
+],
+[
+"My husband works in a bank.",
+"mera husband bank(institution) in work"
+],
+[
+"My son is five years old.",
+"mera son 5 year"
+],
+[
+"My daughter goes to school.",
+"mera daughter school jao"
+],
+[
+"We have a test on Monday.",
+"m o n d a y hmara examination is"
+],
+[
+"The teacher is angry with me.",
+"teacher anger me with"
+],
+[
+"The doctor gave me medicine.",
+"doctor(physician) me medication give has(chuka)"
+],
+[
+"Take this medicine three times a day.",
+"it medication 3 time day <eat>"
+],
+[
+"Drink a lot of water.",
+"very beverage <drink>"
+],
+[
+"Do not smoke.",
+"s m o k e not"
+],
+[
+"Turn off the light.",
+"l i g h t shut"
+],
+[
+"The train leaves at six.",
+"train(vehicle) 6 at jao"
+],
+[
+"I lost my wallet.",
+"me mera w a l l e t l o s e"
+],
+[
+"My car is broken.",
+"mera car spoiled"
+],
+[
+"Give me your number.",
+"me tmhara accounting give"
+],
+[
+"What is your job?",
+"tmhara work what"
+],
+[
+"I am looking for a job.",
+"me work search"
+],
+[
+"I have an interview tomorrow.",
+"tomorrow mera i n t e r v i e w is"
+],
+[
+"صبح بخیر، علی!",
+"good morning a l i"
+],
+[
+"صبح بخیر استاد",
+"good morning teacher"
+],
+[
+"شب بخیر",
+"good night"
+],
+[
+"کیا وقت ہوا ہے؟",
+"time what"
+],
+[
+"وقت کیا ہوا ہے؟",
+"time what"
+],
+[
+"مجھے اردو آتی ہے۔",
+"me urdu information"
+],
+[
+"مجھے انگریزی نہیں آتی۔",
+"me english(language) information not"
+],
+[
+"کیا تمہیں اردو آتی ہے؟",
+"tmhein urdu information"
+],
+[
+"پانچ بجے میں اسکول جا رہا ہوں۔",
+"time 5 me school jao"
+],
+[
+"اگلے سال میں یونیورسٹی جاؤں گا۔",
+"next year me university jaun ga(will)"
+],
+[
+"جمعہ کو میں نہیں جا رہا۔",
+"friday me jao not"
+],
+[
+"میں جھوٹ سے نفرت کرتا ہوں۔",
+"me untruth hate"
+],
+[
+"میں امتحان میں پاس ہو گیا۔",
+"me examination pass(succeed) has(chuka)"
+],
+[
+"وہ امتحان میں فیل ہو گیا۔",
+"that examination fail has(chuka)"
+],
+[
+"میں امتحان میں پاس ہو جاؤں گا۔",
+"me examination pass(succeed) ga(will)"
+],
+[
+"اپنی امی کی عزت کرو۔",
+"apni mother respect kro"
+],
+[
+"اپنا کام کرو۔",
+"apna(zati) work kro"
+],
+[
+"محنت کرو۔",
+"hard-work kro"
+],
+[
+"میں نماز پڑھتا ہوں۔",
+"me salat"
+],
+[
+"نماز پڑھو۔",
+"salat kro"
+],
+[
+"میں کالج میں پڑھائی کرتا ہوں۔",
+"me college in book focus"
+],
+[
+"قرآن اللہ کی کتاب ہے۔",
+"quran allah of(ki) book"
+],
+[
+"والد کے پاس چائے ہے۔",
+"papa tea is"
+],
+[
+"علی کے پاس گاڑی ہے۔",
+"a l i car is"
+],
+[
+"میرے پاس دو کتابیں ہیں۔",
+"mera 2 book are"
+],
+[
+"کیا تمہارے پاس گاڑی ہے؟",
+"tmhara car is"
+],
+[
+"تمہارے کتنے بھائی ہیں؟",
+"tmhary accounting what brother"
+],
+[
+"تمہارے پاس کتنی کتابیں ہیں؟",
+"tmhara accounting what book are"
+],
+[
+"بچوں کو کتاب دو۔",
+"boy girl to book give"
+],
+[
+"علی کو کتاب دو۔",
+"a l i to book give"
+],
+[
+"مجھے کتاب دو۔",
+"me book give"
+],
+[
+"میرے بھائی کو کتاب دو۔",
+"mery brother to book give"
+],
+[
+"پانچ بھائیوں کو کتاب دو۔",
+"5 brother to book give"
+],
+[
+"علی کی مدد کرو۔",
+"a l i help kro"
+],
+[
+"میری مدد کرو۔",
+"meri help"
+],
+[
+"استاد کی مدد کرو۔",
+"teacher help kro"
+],
+[
+"کسے غصہ ہے؟",
+"anger whom"
+],
+[
+"کس نے میری کتاب دیکھی؟",
+"meri book dekhi who"
+],
+[
+"کس کے پاس گاڑی ہے؟",
+"car who"
+],
+[
+"کسے چائے چاہیے؟",
+"tea desire whom"
+],
+[
+"کون اسکول جا رہا ہے؟",
+"school jao who"
+],
+[
+"سست مت بنو۔",
+"lazy kro not"
+],
+[
+"پریشان مت ہو۔",
+"upset kro not"
+],
+[
+"میری طرف دیکھو۔",
+"me at dekho"
+],
+[
+"استاد کی طرف دیکھو۔",
+"teacher at dekho"
+],
+[
+"کتاب کی دکان بند ہے۔",
+"bookshop shut"
+],
+[
+"میں پھل کی خریداری کرنا چاہتا ہوں۔",
+"me fruit shop desire"
+],
+[
+"میں کتاب خریدنا چاہتا ہوں۔",
+"me book shop desire"
+],
+[
+"میں تمہارے ساتھ سیر کرنا چاہتا ہوں۔",
+"me tmhary with stroll desire"
+],
+[
+"میں والد اور امی کے ساتھ لاہور جا رہا ہوں۔",
+"me papa and mother with lahore jao"
+],
+[
+"میں علی اور احمد کے ساتھ لاہور گیا تھا۔",
+"me a l i and a h m e d with lahore gia tha"
+],
+[
+"تمہاری عمر کیا ہے؟",
+"tmhari age what"
+],
+[
+"علی کی عمر کیا ہے؟",
+"a l i age what"
+],
+[
+"تمہارے شہر کا نام کیا ہے؟",
+"tmhary city name what"
+],
+[
+"اس کتاب کی قیمت کیا ہے؟",
+"that book accounting what"
+],
+[
+"یہ کتاب کتنے کی ہے؟",
+"it book accounting what"
+],
+[
+"میں بیمار ہو گیا۔",
+"me ill"
+],
+[
+"کام مکمل ہو گیا۔",
+"work complete has(chuka)"
+],
+[
+"کام ختم کرو۔",
+"work complete kro"
+],
+[
+"دروازہ بند کرو۔",
+"gate(noun) shut"
+],
+[
+"کھڑکی کھولو۔",
+"w i n d o w <open>"
+],
+[
+"مجھے بھوک لگی ہے۔",
+"me <eat> desire"
+],
+[
+"مجھے پیاس لگی ہے۔",
+"me thirst"
+],
+[
+"مجھے سر میں درد ہے۔",
+"me h e a d ache"
+],
+[
+"میرے سر میں درد ہے۔",
+"mery h e a d ache"
+],
+[
+"میں کل نہیں آ سکتا۔",
+"tomorrow me aao not"
+],
+[
+"کیا آپ میری مدد کر سکتے ہیں؟",
+"aap meri help"
+],
+[
+"آپ کا شکریہ۔",
+"<thanks>"
+],
+[
+"آپ کیسے ہیں؟",
+"aap kesy"
+],
+[
+"میں ٹھیک ہوں۔",
+"me good"
+],
+[
+"میں لاہور میں رہتا ہوں۔",
+"me lahore in house"
+],
+[
+"اسکول میں کتنے طالب علم ہیں؟",
+"school in accounting what student"
+],
+[
+"میز پر کتاب ہے۔",
+"desk at book"
+],
+[
+"یہاں قریب ہسپتال ہے؟",
+"here near hospital"
+],
+[
+"مجھے ڈاکٹر کے پاس جانا ہے۔",
+"me doctor(physician) jao necessary"
+],
+[
+"مجھے گھر جانا ہے۔",
+"me house jao necessary"
+],
+[
+"ہمیں پڑھنا چاہیے۔",
+"us(we) book focus necessary"
+],
+[
+"تم کیا کر رہے ہو؟",
+"tm kro what"
+],
+[
+"تم کیا کھانا چاہتے ہو؟",
+"tm <eat> desire what"
+],
+[
+"وہ میری بہن ہے۔",
+"that meri sister"
+],
+[
+"آج بہت گرمی ہے۔",
+"today very heat(noun)"
+],
+[
+"بارش ہو رہی ہے۔",
+"rain"
+],
+[
+"مجھے چائے پسند ہے۔",
+"me tea admire"
+],
+[
+"مجھے معاف کرو۔",
+"me forgive"
+],
+[
+"subah bakhair ali",
+"good morning a l i"
+],
+[
+"mera naam ali hai",
+"mera name a l i"
+],
+[
+"aap ka naam kya hai?",
+"aap name what"
+],
+[
+"tum kahan rehte ho?",
+"tm house place what"
+],
+[
+"main lahore mein rehta hoon",
+"me lahore in house"
+],
+[
+"mujhe urdu aati hai",
+"me urdu information"
+],
+[
+"kya tumhare paas gari hai?",
+"tmhara car is"
+],
+[
+"mere paas do kitaben hain",
+"mera 2 book are"
+],
+[
+"mujhe chai chahiye",
+"me tea desire"
+],
+[
+"mujhe bhook lagi hai",
+"me <eat> desire"
+],
+[
+"main kal nahi aunga",
+"tomorrow me aaun ga(will) not"
+],
+[
+"paanch baje main school ja raha hoon",
+"time 5 me school jao"
+],
+[
+"ali ko kitab do",
+"a l i to book give"
+],
+[
+"ustad ki madad karo",
+"teacher help kro"
+],
+[
+"apna kaam karo",
+"apna(zati) work kro"
+],
+[
+"tum kya kar rahe ho?",
+"tm kro what"
+],
+[
+"kya aap meri madad kar sakte hain?",
+"aap meri help"
+],
+[
+"mujhe doctor ke paas jana hai",
+"me doctor(physician) jao necessary"
+],
+[
+"aaj bohat garmi hai",
+"today very heat(noun)"
+],
+[
+"tumhari umar kya hai?",
+"tmhari age what"
+],
+[
+"yeh kitab kitne ki hai?",
+"it book accounting what"
+],
+[
+"hospital kahan hai?",
+"hospital place what"
+],
+[
+"tum kyun naraz ho?",
+"tm angry(displeased) purpose what"
+],
+[
+"main imtihan mein pass ho gaya",
+"me examination pass(succeed) has(chuka)"
+],
+[
+"tumhare kitne bhai hain?",
+"tmhary accounting what brother"
+],
+[
+"allah hafiz",
+"<wave>"
+],
+[
+"main theek hoon",
+"me good"
+],
+[
+"shukriya",
+"<thanks>"
+],
+[
+"mujhe maaf karo",
+"me forgive"
+],
+[
+"main tum se pyar karta hoon",
+"me tm admire"
+],
+[
+"woh mera dost hai",
+"that mera friend"
+],
+[
+"mera bhai doctor hai",
+"mera brother doctor(physician)"
+],
+[
+"kal chutti hai",
+"tomorrow holiday"
+],
+[
+"kya kal chutti hai?",
+"tomorrow holiday"
+],
+[
+"darwaza band karo",
+"gate(noun) shut"
+],
+[
+"yahan aao",
+"here aao"
+],
+[
+"ghar jao",
+"house jao"
+],
+[
+"mujhe neend aa rahi hai",
+"me <sleep>"
+],
+[
+"main thak gaya hoon",
+"me relax desire"
+],
+[
+"کل میں لاہور گیا تھا۔",
+"day before me lahore gia tha"
+],
+[
+"کل میں لاہور جاؤں گا۔",
+"tomorrow me lahore jaun ga(will)"
+],
+[
+"کل وہ بیمار تھا۔",
+"day before that ill tha"
+],
+[
+"کل چھٹی تھی۔",
+"day before holiday thi"
+],
+[
+"میں نے کھانا کھا لیا۔",
+"me <eat> has(chuka)"
+],
+[
+"اس نے کام کر لیا۔",
+"that work has(chuka)"
+],
+[
+"مجھے کتاب دے دو۔",
+"me book give"
+],
+[
+"وہ چلا گیا۔",
+"that gia"
+],
+[
+"مجھے سمجھ نہیں آئی۔",
+"me information not"
+],
+[
+"مجھے سمجھ آ گئی۔",
+"me information"
+],
+[
+"یہاں بیٹھو۔",
+"here relax"
+],
+[
+"بیٹھ جاؤ۔",
+"relax"
+],
+[
+"کل ملتے ہیں۔",
+"tomorrow meeting(noun)"
+],
+[
+"میں تم سے ملنا چاہتا ہوں۔",
+"me tm from meeting(noun) desire"
+],
+[
+"اللہ کا شکر ہے۔",
+"allah <thanks>"
+],
+[
+"تم کس جماعت میں پڑھتے ہو؟",
+"tm what classroom in book focus"
+],
+[
+"تم کس سے بات کر رہے ہو؟",
+"tm whom from conversation"
+],
+[
+"میرا سر درد کر رہا ہے۔",
+"mera h e a d ache"
+],
+[
+"آہستہ بولو۔",
+"calm conversation"
+],
+[
+"ہمارا ملک پاکستان ہے۔",
+"hmara country(homeland) p a k i s t a n"
+],
+[
+"پاکستان ایک خوبصورت ملک ہے۔",
+"p a k i s t a n beautiful country(homeland)"
+],
+[
+"مجھے اپنے ملک سے محبت ہے۔",
+"me apny country(homeland) admire"
+],
+[
+"میں روز اسکول جاتا ہوں۔",
+"me all day school jao"
+],
+[
+"میں ہر روز نماز پڑھتا ہوں۔",
+"me all day salat"
+],
+[
+"وہ کبھی جھوٹ نہیں بولتا۔",
+"that untruth conversation not"
+],
+[
+"تم میرے ساتھ چلو۔",
+"tm mery with walk"
+],
+[
+"آؤ باہر چلتے ہیں۔",
+"aao o u t s i d e walk"
+],
+[
+"مجھے جلدی ہے۔",
+"me hurry"
+],
+[
+"بس کب آئے گی؟",
+"bus aaey gi when"
+],
+[
+"ٹرین کتنے بجے جائے گی؟",
+"train(vehicle) jaey gi when"
+],
+[
+"مجھے ٹکٹ چاہیے۔",
+"me t i c k e t desire"
+],
+[
+"یہ کس کی کتاب ہے؟",
+"it whom ka book"
+],
+[
+"یہ کس کا قلم ہے؟",
+"it whom ka pen"
+],
+[
+"تمہیں کون سی کتاب چاہیے؟",
+"tmhein what book desire"
+],
+[
+"ہسپتال کتنا دور ہے؟",
+"hospital far accounting what"
+],
+[
+"ہم دن میں پانچ مرتبہ نماز پڑھتے ہیں۔",
+"we 5 time day salat"
+],
+[
+"اسکول کب شروع ہوتا ہے؟",
+"school start when"
+],
+[
+"سب کو چائے پسند ہے۔",
+"all tea admire"
+],
+[
+"علی اور سارہ کی شادی کب ہے؟",
+"a l i and s a r a of(ki) wedding when"
+],
+[
+"میرے والد استاد ہیں اور امی ڈاکٹر ہیں۔",
+"mery papa teacher mother doctor(physician)"
+],
+[
+"mera bhai bimar hai",
+"mera brother ill"
+],
+[
+"kya tum mere dost ho?",
+"tm mery friend"
+],
+[
+"main pakistan se hoon",
+"me p a k i s t a n from"
+],
+[
+"tum kahan ja rahe ho?",
+"tm jao place what"
+],
+[
+"mujhe pani chahiye",
+"me beverage desire"
+],
+[
+"kal main lahore gaya tha",
+"day before me lahore gia tha"
+],
+[
+"woh ustad hai",
+"that teacher"
+],
+[
+"meri behen ki shadi agle mahine hai",
+"meri sister of(ki) wedding next month"
+],
+[
+"main kitab parh raha hoon",
+"me book dekho"
+],
+[
+"kya aap ko urdu aati hai?",
+"aap urdu information"
+],
+[
+"aap kaise hain?",
+"aap kesy"
+],
+[
+"mein bohat khush hun",
+"me very happiness"
+],
+[
+"wo naraz hai",
+"that angry(displeased)"
+],
+[
+"bus stop kahan hai?",
+"bus-stop place what"
+],
+[
+"tumhara ghar kahan hai?",
+"tmhara house place what"
+],
+[
+"mujhe ghar jana hai",
+"me house jao necessary"
+],
+[
+"main ne khana kha liya",
+"me <eat> has(chuka)"
+],
+[
+"tum ne kya khaya?",
+"tm <eat> what"
+],
+[
+"ye bohat acha hai",
+"it very good"
+],
+[
+"mausam acha hai",
+"weather good"
+],
+[
+"aaj jumma hai",
+"today friday"
+],
+[
+"mera imtihaan kal hai",
+"tomorrow mera examination"
+],
+[
+"main fail ho gaya",
+"me fail has(chuka)"
+],
+[
+"allah ka shukar hai",
+"allah <thanks>"
+],
+[
+"inshallah kal milte hain",
+"tomorrow allah desire meeting(noun)"
+],
+[
+"kya waqt hua hai?",
+"time what"
+],
+[
+"school kitne baje shuru hota hai?",
+"school start when"
+],
+[
+"mujhe tumhari madad chahiye",
+"me tmhari help desire"
+],
+[
+"baat suno",
+"conversation l i s t e n"
+],
+[
+"idhar baitho",
+"here relax"
+],
+[
+"jaldi karo",
+"hurry"
+],
+[
+"fikar mat karo",
+"worry kro not"
+],
+[
+"gussa mat karo",
+"anger kro not"
+],
+[
+"jhoot mat bolo",
+"untruth conversation not"
+],
+[
+"sach bolo",
+"true conversation"
+],
+[
+"mehnat karo",
+"hard-work kro"
+],
+[
+"namaz parho",
+"salat kro"
+],
+[
+"darwaza kholo",
+"gate(noun) <open>"
+],
+[
+"chai banao",
+"tea make"
+],
+[
+"mujhe samajh nahi aya",
+"me information not"
+],
+[
+"dobara karo",
+"again kro"
+],
+[
+"ahista bolo",
+"calm conversation"
+],
+[
+"mera sar dard kar raha hai",
+"mera h e a d ache"
+],
+[
+"mere pet mein dard hai",
+"mery s t o m a c h ache"
+],
+[
+"main behra hoon",
+"me <deaf>"
+],
+[
+"tum kis class mein parhte ho?",
+"tm what classroom in book focus"
+],
+[
+"mere walid doctor hain",
+"mery papa doctor(physician)"
+],
+[
+"meri ammi ghar par hain",
+"meri mother house at"
+],
+[
+"mera chota bhai school jata hai",
+"mera <small> brother school jao"
+],
+[
+"humara mulk pakistan hai",
+"hmara country(homeland) p a k i s t a n"
+],
+[
+"apka naam kya hai",
+"aap name what"
+],
+[
+"aapka naam kya hai?",
+"aap name what"
+],
+[
+"apka nam kya hy",
+"aap name what"
+],
+[
+"tumhara naam kia hai",
+"tmhara name what"
+],
+[
+"tera naam kya hai",
+"tmhara name what"
+],
+[
+"mera naam Ali hy",
+"mera name a l i"
+],
+[
+"ap kesy hain",
+"aap kesy"
+],
+[
+"aap kaisay ho",
+"aap kesy"
+],
+[
+"tum kaha ja rahy ho",
+"tm jao place what"
+],
+[
+"aap kahan ja rahay hain",
+"aap jao place what"
+],
+[
+"mein school ja raha hun",
+"me school jao"
+],
+[
+"main ghar jaa rahi hoon",
+"me house jao"
+],
+[
+"mujhy bhook lagi hai",
+"me <eat> desire"
+],
+[
+"mujhay pani chahiye",
+"me beverage desire"
+],
+[
+"mujhe chai chahye",
+"me tea desire"
+],
+[
+"mjhy madad chahiay",
+"me help desire"
+],
+[
+"mera bhai bemar hai",
+"mera brother ill"
+],
+[
+"meri behn teacher hai",
+"meri sister teacher"
+],
+[
+"meri ammi bimar hain",
+"meri mother ill"
+],
+[
+"hospital kahan hai",
+"hospital place what"
+],
+[
+"haspatal kidhar hai",
+"hospital place what"
+],
+[
+"washroom kahan hai",
+"washroom place what"
+],
+[
+"bus stop kahan hai",
+"bus-stop place what"
+],
+[
+"yeh kya hai",
+"it what"
+],
+[
+"ye kis ka hai",
+"it whom ka"
+],
+[
+"kitna waqt hua hai",
+"accounting what time"
+],
+[
+"time kya hua hai",
+"time what"
+],
+[
+"kal imtehan hai",
+"tomorrow examination"
+],
+[
+"aaj mausam acha hai",
+"today weather good"
+],
+[
+"fikar na karo",
+"worry kro not"
+],
+[
+"main naraz nahi hoon",
+"me angry(displeased) not"
+],
+[
+"mujhe nahi pata",
+"me information not"
+],
+[
+"mujhe samajh nahi aayi",
+"me information not"
+],
+[
+"aap ka shukriya",
+"<thanks>"
+],
+[
+"khuda hafiz",
+"<wave>"
+],
+[
+"assalam o alaikum",
+"<wave>"
+],
+[
+"kya aap meri madad karen gay",
+"aap meri help gy"
+],
+[
+"kya ap mery sath chalen gy",
+"aap mery with walk gy"
+],
+[
+"tumhari umar kitni hai",
+"tmhari age accounting what"
+],
+[
+"mai bees saal ka hu",
+"me 2 0 year"
+],
+[
+"mai pachees saal ka hu",
+"me 2 5 year"
+],
+[
+"barah bajy aao",
+"time 1 2 aao"
+],
+[
+"mery abbu doctor hen",
+"mery papa doctor(physician)"
+],
+[
+"wo mera dost ha",
+"that mera friend"
+],
+[
+"kya tum thakay hue ho",
+"tm relax desire"
+],
+[
+"tum kia kr rahy ho",
+"tm kro what"
+],
+[
+"main khana kha raha hoon",
+"me <eat>"
+],
+[
+"chai ya doodh",
+"tea milk"
+],
+[
+"pakistan zindabad",
+"p a k i s t a n good"
+],
+[
+"lahore khubsurat shehar hai",
+"lahore beautiful city"
+],
+[
+"lahore aik khoobsurat shehr he",
+"lahore beautiful city"
+],
+[
+"imtihan asaan tha",
+"examination easy tha"
+],
+[
+"kia tumhe dudh chahiye",
+"tmhein milk desire"
+],
+[
+"main talib e ilm hoon",
+"me student"
+],
+[
+"main student hoon",
+"me student"
+],
+[
+"main taleb ilm hun",
+"me student"
+],
+[
+"aap se mil kar khushi hui",
+"aap meeting(noun) happiness"
+],
+[
+"phir milte hain",
+"again meeting(noun)"
+],
+[
+"mehrbani kar ke darwaza kholo",
+"<please> gate(noun) <open>"
+],
+[
+"idhar ao",
+"here aao"
+],
+[
+"mujhe bukhar hai",
+"me ill"
+],
+[
+"meri tabiyat theek nahi hai",
+"me good not"
+],
+[
+"mujhey doctor k pas jana hy",
+"me doctor(physician) jao necessary"
+],
+[
+"doctor ko bulao",
+"doctor(physician) <phone>"
+],
+[
+"police ko bulao",
+"police-officer <phone>"
+],
+[
+"mera phone kho gaya hai",
+"mera <phone> l o s e"
+],
+[
+"mera bag chori ho gaya",
+"mera bag(noun) thief"
+],
+[
+"yeh kitnay ka hai",
+"it accounting what"
+],
+[
+"ye kitne ki hai",
+"it accounting what"
+],
+[
+"isko kholo",
+"that <open>"
+],
+[
+"khirki band karo",
+"w i n d o w shut"
+],
+[
+"batti band kar do",
+"l i g h t shut"
+],
+[
+"pankha chala do",
+"f a n start"
+],
+[
+"mujhe sardi lag rahi hai",
+"me cold"
+],
+[
+"mujhe garmi lag rahi hai",
+"me heat(noun)"
+],
+[
+"aaj bohat thand hai",
+"today very cold"
+],
+[
+"barish ho rahi hai",
+"rain"
+],
+[
+"kal barish hogi",
+"tomorrow rain"
+],
+[
+"main bilkul theek hoon",
+"me very good"
+],
+[
+"sab theek hai",
+"all good"
+],
+[
+"sab khairiat hai",
+"all good"
+],
+[
+"aap kahan rehte hain",
+"aap house place what"
+],
+[
+"main lahore se hoon",
+"me lahore from"
+],
+[
+"main karachi mein rehta hoon",
+"me k a r a c h i in house"
+],
+[
+"mera ghar yahan se door hai",
+"mera house here from far"
+],
+[
+"mera ghar qareeb hai",
+"mera house near"
+],
+[
+"aap kya kaam karte hain",
+"aap work what"
+],
+[
+"main teacher hoon",
+"me teacher"
+],
+[
+"main ek teacher hoon",
+"me teacher"
+],
+[
+"mera bhai engineer hai",
+"mera brother e n g i n e e r"
+],
+[
+"meri do behnein hain",
+"meri 2 sister are"
+],
+[
+"mera koi bhai nahi hai",
+"mera brother not"
+],
+[
+"kya aap shadi shuda hain",
+"aap wedding"
+],
+[
+"kya aap ko urdu aati hai",
+"aap urdu information"
+],
+[
+"mujhe english nahi aati",
+"me english(language) information not"
+],
+[
+"mujhe psl aati hai",
+"me p s l information"
+],
+[
+"dobara bolo",
+"again conversation"
+],
+[
+"phir se kaho",
+"again from conversation"
+],
+[
+"zara ruko",
+"break(pause)"
+],
+[
+"ek minute ruko",
+"1 minute(unit-of-time) break(pause)"
+],
+[
+"der ho gayi",
+"l a t e"
+],
+[
+"mujhe der ho gayi hai",
+"me l a t e"
+],
+[
+"main busy hoon",
+"me busy"
+],
+[
+"main masroof hun",
+"me busy"
+],
+[
+"mujhe kaam hai",
+"me work"
+],
+[
+"class kab shuru hogi",
+"classroom start when"
+],
+[
+"paper kab hai",
+"examination when"
+],
+[
+"result kab aayega",
+"result aaey ga(will) when"
+],
+[
+"main pass ho gaya",
+"me pass(succeed) has(chuka)"
+],
+[
+"mujhe tum pasand ho",
+"me tm admire"
+],
+[
+"main tum se mohabbat karta hoon",
+"me tm admire"
+],
+[
+"tum bohat achay ho",
+"tm very good"
+],
+[
+"wo jhoot bolta hai",
+"that untruth conversation"
+],
+[
+"yahan smoking mana hai",
+"here s m o k i n g not"
+],
+[
+"mobile band karo",
+"<phone> shut"
+],
+[
+"khamosh raho",
+"calm"
+],
+[
+"shor mat karo",
+"noise kro not"
+],
+[
+"khana tayyar hai",
+"roti r e a d y"
+],
+[
+"khana bohat mazay ka tha",
+"roti very good tha"
+],
+[
+"aur chai lao",
+"again tea b r i n g"
+],
+[
+"mujhe aur chai chahiye",
+"me again tea desire"
+],
+[
+"namak do",
+"salt give"
+],
+[
+"pani lao",
+"beverage b r i n g"
+],
+[
+"kitab lao",
+"book b r i n g"
+],
+[
+"mehman aa rahe hain",
+"g u e s t aao"
+],
+[
+"mujhe chor do",
+"me l e a v e"
+],
+[
+"meri baat suno",
+"meri conversation l i s t e n"
+],
+[
+"wo sun nahi sakta",
+"that l i s t e n not"
+],
+[
+"wo bol nahi sakta",
+"that conversation not"
+],
+[
+"main sun nahi sakta",
+"me l i s t e n not"
+],
+[
+"kya tum meri zuban samajhte ho",
+"tm meri conversation information"
+],
+[
+"tum kyun ro rahe ho",
+"tm c r y purpose what"
+],
+[
+"hanso mat",
+"l a u g h not"
+],
+[
+"mujhe dar lag raha hai",
+"me anxious"
+],
+[
+"daro mat",
+"anxious not"
+],
+[
+"ghabrao mat",
+"anxious not"
+],
+[
+"Allah hafiz",
+"<wave>"
+],
+[
+"eid mubarak",
+"celebration happiness"
+],
+[
+"salgirah mubarak",
+"birthday happiness"
+],
+[
+"nikah mubarak ho",
+"wedding happiness"
+],
+[
+"Pakistan zindabad",
+"p a k i s t a n good"
+],
+[
+"mera pyara watan",
+"mera beautiful country(homeland)"
+],
+[
+"pani do",
+"beverage give"
+],
+[
+"idhar dekho",
+"here dekho"
+],
+[
+"chalo",
+"walk"
+],
+[
+"suno",
+"l i s t e n"
+],
+[
+"ruko",
+"break(pause)"
+],
+[
+"kya hua",
+"what"
+],
+[
+"kaise ho",
+"kesy"
+],
+[
+"theek hai",
+"good"
+],
+[
+"acha",
+"good"
+],
+[
+"haan",
+"<yes>"
+],
+[
+"nahi",
+"not"
+],
+[
+"kal milte hain",
+"tomorrow meeting(noun)"
+],
+[
+"kahan ho",
+"place what"
+],
+[
+"kaun hai",
+"who"
+],
+[
+"kab aoge",
+"aao gy when"
+],
+[
+"khana khao",
+"<eat>"
+],
+[
+"chai piyo",
+"tea <drink>"
+],
+[
+"dawai lo",
+"medication snatch"
+],
+[
+"so jao",
+"<sleep>"
+],
+[
+"utho",
+"wake"
+],
+[
+"jaldi aao",
+"hurry aao"
+],
+[
+"bahar jao",
+"o u t s i d e jao"
+],
+[
+"andar aao",
+"in aao"
+],
+[
+"maaf karna",
+"forgive"
+],
+[
+"maaf karo",
+"forgive kro"
+],
+[
+"koi baat nahi",
+"trouble not"
+],
+[
+"bohat shukriya",
+"<thanks>"
+],
+[
+"kya kar rahe ho",
+"kro what"
+],
+[
+"kitne paise",
+"accounting what wealth"
+],
+[
+"kitna",
+"accounting what"
+],
+[
+"kidhar",
+"place what"
+],
+[
+"kyun",
+"purpose what"
+],
+[
+"kab",
+"when"
+],
+[
+"kaun",
+"who"
+],
+[
+"wo ghar gaye",
+"that house gey"
+],
+[
+"khirki khol do",
+"w i n d o w <open>"
+],
+[
+"pani pi lo",
+"beverage <drink>"
+],
+[
+"khana kha lo",
+"<eat>"
+],
+[
+"batao",
+"conversation"
+],
+[
+"mujhe batao",
+"me conversation"
+],
+[
+"call karo",
+"<phone> kro"
+],
+[
+"mujhe call karo",
+"me <phone> kro"
+],
+[
+"help karo",
+"help kro"
+],
+[
+"wait karo",
+"wait"
+],
+[
+"meri help karo",
+"meri help"
+],
+[
+"wifi hai",
+"w i f i"
+],
+[
+"bijli nahi hai",
+"e l e c t r i c i t y not"
+],
+[
+"gari kharab hai",
+"car spoiled"
+],
+[
+"kutta kaat gaya",
+"dog c u t"
+],
+[
+"billi doodh peeti hai",
+"cat milk <drink>"
+],
+[
+"bachay khel rahe hain",
+"boy girl play(sports)"
+],
+[
+"abbu daftar gaye hain",
+"papa office gey"
+],
+[
+"ammi kitchen mein hain",
+"mother k i t c h e n in"
+],
+[
+"dada ji bemar hain",
+"paternal-grandfather ill"
+],
+[
+"namaz ka waqt hai",
+"salat ka time"
+],
+[
+"main namaz parhta hoon",
+"me salat"
+],
+[
+"roza kab khulega",
+"fasting <open> ga(will) when"
+],
+[
+"Allah ka shukar hai",
+"allah <thanks>"
+],
+[
+"inshallah",
+"allah desire"
+],
+[
+"mujhe pyas lagi hai",
+"me thirst"
+],
+[
+"mujhe paani pila do",
+"me beverage give"
+],
+[
+"yeh meri behan hai",
+"it meri sister"
+],
+[
+"yeh mera dost Bilal hai",
+"it mera friend b i l a l"
+],
+[
+"meri umar 21 saal hai",
+"meri age 2 1 year"
+],
+[
+"main university mein parhta hoon",
+"me university in book focus"
+],
+[
+"yeh mera final year project hai",
+"it mera final year p r o j e c t"
+],
+[
+"Hazrat Abu Bakr is today.",
+"today hazrat-abu-bakr"
+],
+[
+"Hazrat Abu Bakr",
+"hazrat-abu-bakr"
+],
+[
+"assalam o alaikum mera naam Farooq hai",
+"<wave> mera name f a r o o q"
+],
+[
+"yeh hamara final year project hai",
+"it hmara final year p r o j e c t"
+],
+[
+"hamara project ishaaron ki zuban samajhta hai",
+"hmara p r o j e c t p s l information"
+],
+[
+"hum ne ye project banaya hai",
+"we it p r o j e c t make"
+],
+[
+"aap ka kya naam hai",
+"aap name what"
+],
+[
+"aap kab aaye",
+"aap aaey when"
+],
+[
+"kya aap theek hain",
+"aap good"
+],
+[
+"kya aap ko madad chahiye",
+"aap help desire"
+],
+[
+"kya main aap ki madad kar sakta hoon",
+"me aap help"
+],
+[
+"mujhe aap se baat karni hai",
+"me aap from conversation necessary"
+],
+[
+"dobara batayein",
+"again conversation"
+],
+[
+"please dobara batayein",
+"<please> again conversation"
+],
+[
+"aap bohat achi hain",
+"aap very good"
+],
+[
+"aaj konsa din hai",
+"today what day"
+],
+[
+"aaj kya din hai",
+"today day what"
+],
+[
+"aaj peer hai",
+"today m o n d a y"
+],
+[
+"kal jumma hai",
+"tomorrow friday"
+],
+[
+"meri class 9 baje hai",
+"meri classroom time 9"
+],
+[
+"main subah 7 baje uthta hoon",
+"morning me time 7 wake"
+],
+[
+"mujhe chai pasand hai",
+"me tea admire"
+],
+[
+"mujhe cricket pasand hai",
+"me c r i c k e t admire"
+],
+[
+"main bohat khush hoon",
+"me very happiness"
+],
+[
+"main udaas hoon",
+"me unhappy"
+],
+[
+"mujhe gussa aa raha hai",
+"me anger"
+],
+[
+"main tang hoon",
+"me angry(displeased)"
+],
+[
+"mere paas paise nahi hain",
+"mera wealth are not"
+],
+[
+"mere paas gari hai",
+"mera car is"
+],
+[
+"yeh bohat mehnga hai",
+"it very e x p e n s i v e"
+],
+[
+"yeh sasta hai",
+"it c h e a p"
+],
+[
+"yeh meri kitab hai",
+"it meri book"
+],
+[
+"yeh kis ki kitab hai",
+"it whom ka book"
+],
+[
+"meri kitab kahan hai",
+"meri book place what"
+],
+[
+"bus kab aayegi",
+"bus aaey gi when"
+],
+[
+"train kitne baje aati hai",
+"train(vehicle) aao when"
+],
+[
+"airport kitna door hai",
+"airport far accounting what"
+],
+[
+"daayen muro",
+"r i g h t t u r n"
+],
+[
+"baayen muro",
+"l e f t t u r n"
+],
+[
+"ambulance bulao",
+"ambulance <phone>"
+],
+[
+"aag lag gayi hai",
+"f i r e gei"
+],
+[
+"bachao",
+"help"
+],
+[
+"mera accident ho gaya hai",
+"mera a c c i d e n t"
+],
+[
+"mere daant mein dard hai",
+"mery t o o t h ache"
+],
+[
+"dawai din mein teen baar leni hai",
+"medication 3 time day snatch necessary"
+],
+[
+"doctor kab aayenge",
+"doctor(physician) aaein gy when"
+],
+[
+"bohat meharbani",
+"<thanks>"
+],
+[
+"phir milenge",
+"again meeting(noun) gy"
+],
+[
+"لاہور ایک خوبصورت شہر ہے",
+"lahore beautiful city"
+],
+[
+"وہ ایک اچھا لڑکا ہے",
+"that good boy"
+],
+[
+"مجھے ایک کتاب چاہیے",
+"me 1 book desire"
+],
+[
+"میرا ایک بھائی ہے",
+"mera 1 brother is"
+],
+[
+"میرے دو بھائی ہیں",
+"mery 2 brother are"
+],
+[
+"چائے یا دودھ",
+"tea milk"
+],
+[
+"آپ چائے پیئیں گے یا دودھ؟",
+"aap tea <drink> gy milk"
+],
+[
+"السلام علیکم",
+"<wave>"
+],
+[
+"وعلیکم السلام",
+"<wave>"
+],
+[
+"آپ سے مل کر خوشی ہوئی",
+"aap meeting(noun) happiness"
+],
+[
+"مجھے نہیں پتا",
+"me information not"
+],
+[
+"مجھے نہیں معلوم",
+"me information not"
+],
+[
+"فکر نہ کرو",
+"worry kro not"
+],
+[
+"تم کیوں رو رہے ہو",
+"tm c r y purpose what"
+],
+[
+"مہربانی کر کے دروازہ کھولو",
+"<please> gate(noun) <open>"
+],
+[
+"برائے مہربانی دروازہ کھولیں",
+"<please> gate(noun) <open>"
+],
+[
+"کیا تم تھکے ہوئے ہو",
+"tm relax desire"
+],
+[
+"میں طالب علم ہوں",
+"me student"
+],
+[
+"میں طالبِ علم ہوں",
+"me student"
+],
+[
+"پاکستان زندہ باد",
+"p a k i s t a n good"
+],
+[
+"آپ کی طبیعت کیسی ہے",
+"aap kesi"
+],
+[
+"میری طبیعت خراب ہے",
+"me ill"
+],
+[
+"مجھے بخار ہے",
+"me ill"
+],
+[
+"میرے سر میں درد ہے",
+"mery h e a d ache"
+],
+[
+"ٹھیک ہے",
+"good"
+],
+[
+"کوئی بات نہیں",
+"trouble not"
+],
+[
+"خوش آمدید",
+"happiness welcome(reception)"
+],
+[
+"سالگرہ مبارک",
+"birthday happiness"
+],
+[
+"عید مبارک",
+"celebration happiness"
+],
+[
+"آپ کا موبائل نمبر کیا ہے",
+"aap <phone> accounting what"
+],
+[
+"میں تم سے پیار کرتا ہوں",
+"me tm admire"
+],
+[
+"اس نے کہا",
+"that conversation"
+],
+[
+"کیا آپ میری بات سمجھ رہے ہیں",
+"aap meri conversation information"
+],
+[
+"مجھے گھر جانا ہے",
+"me house jao necessary"
+],
+[
+"مجھے اسکول جانا ہے",
+"me school jao necessary"
+],
+[
+"میں کل لاہور جاؤں گا",
+"tomorrow me lahore jaun ga(will)"
+],
+[
+"وہ کل آیا تھا",
+"day before that aaia(came) tha"
+],
+[
+"مجھے اشاروں کی زبان آتی ہے",
+"me p s l information"
+],
+[
+"یہ اشاروں کی زبان ہے",
+"it p s l"
+],
+[
+"mujhe isharon ki zuban aati hai",
+"me p s l information"
+],
+[
+"kya kha rahe ho",
+"<eat> what"
+],
+[
+"تم کیا کر رہے ہو",
+"tm kro what"
+],
+[
+"کیا تم کھا رہے ہو",
+"tm <eat>"
+],
+[
+"wo aa raha hai",
+"that aao"
+],
+[
+"sign language",
+"p s l"
+],
+[
+"I know sign language",
+"me p s l information"
+],
+[
+"پانی پلا دو",
+"beverage give"
+],
+[
+"کیا کر رہے ہو",
+"kro what"
+],
+[
+"کیا آپ آ رہے ہیں",
+"aap aao"
+],
+[
+"kya aap aa rahe hain",
+"aap aao"
+],
+[
+"kya hua hai",
+"what"
+],
+[
+"kya baat hai",
+"conversation what"
+],
+[
+"kya masla hai",
+"trouble what"
+],
+[
+"کیا یہ آپ کی کتاب ہے",
+"it aap book"
+],
+[
+"ji haan",
+"<yes>"
+],
+[
+"ji",
+"<yes>"
+],
+[
+"جی ہاں",
+"<yes>"
+],
+[
+"جی",
+"<yes>"
+],
+[
+"ابو جی گھر پر ہیں",
+"papa house at"
+],
+[
+"kya khaoge",
+"<eat> gy what"
+],
+[
+"tum kab aaoge",
+"tm aao gy when"
+],
+[
+"mujhe dawai leni hai",
+"me medication snatch necessary"
+],
+[
+"mujhe pani peena hai",
+"me beverage <drink>"
+],
+[
+"yeh meri apni gari hai",
+"it meri apni car"
+],
+[
+"Assalamualaikum",
+"<wave>"
+],
+[
+"assalam-o-alaikum, main Ali hoon",
+"<wave> me a l i"
+],
+[
+"walaikum assalam",
+"<wave>"
+],
+[
+"wa alaikum us salam",
+"<wave>"
+],
+[
+"salam",
+"<wave>"
+],
+[
+"aslam mera bhai hai",
+"a s l a m mera brother"
+],
+[
+"The show is good.",
+"spectacle good"
+],
+[
+"Show me the book.",
+"me book dekho"
+],
+[
+"I watched a show.",
+"me spectacle dikha"
+],
+[
+"Show me your hands.",
+"me tmhara h a n d s dekho"
+],
+[
+"The show was very good.",
+"spectacle very good tha"
+],
+[
+"اللہ ایک ہے۔",
+"allah 1"
+],
+[
+"بھائی ایک ہے",
+"brother 1"
+],
+[
+"ہم ایک ہیں",
+"we 1"
+],
+[
+"خدا ایک ہے",
+"allah 1"
+],
+[
+"پاکستان ایک ہے",
+"p a k i s t a n 1"
+],
+[
+"The cut is deep.",
+"c u t d e e p"
+],
+[
+"I fear dogs.",
+"me anxious dog"
+],
+[
+"Hope is good.",
+"h o p e good"
+],
+[
+"I hope you are well.",
+"me tm good h o p e"
+],
+[
+"I will wear a shirt.",
+"me shirt w e a r ga(will)"
+],
+[
+"The swing is good",
+"s w i n g good"
+],
+[
+"The ride was good",
+"r i d e good tha"
+],
+[
+"My cry was loud.",
+"mera c r y l o u d tha"
+],
+[
+"I want to sing.",
+"me s i n g desire"
+],
+[
+"She is singing a song.",
+"that s o n g s i n g"
+],
+[
+"Do not run.",
+"quick walk not"
+],
+[
+"I forgot my book.",
+"me mera book f o r g e t"
+],
+[
+"He is laughing.",
+"that l a u g h"
+],
+[
+"We hope for peace.",
+"we p e a c e liy(for) h o p e"
+],
+[
+"Do not touch.",
+"t o u c h kro not"
+],
+[
+"Wash your hands.",
+"tmhara h a n d s w a s h"
+],
+[
+"Put the book here.",
+"book here p u t"
+],
+[
+"He hit me.",
+"that me h i t"
+],
+[
+"My grandfather died.",
+"mera paternal-grandfather d i e"
+],
+[
+"The baby is sleeping.",
+"boy <sleep>"
+],
+[
+"The drive was long.",
+"d r i v e l o n g tha"
+],
+[
+"I can drive.",
+"me d r i v e"
+],
+[
+"Can you swim?",
+"tm s w i m"
+],
+[
+"He can swim.",
+"that s w i m"
+],
+[
+"Catch the ball.",
+"b a l l c a t c h"
+],
+[
+"Choose one.",
+"1 c h o o s e"
+],
+[
+"I wear glasses.",
+"me g l a s s e s w e a r"
+],
+[
+"Push the door.",
+"gate(noun) p u s h"
+],
+[
+"Pull the door.",
+"gate(noun) p u l l"
+],
+[
+"Cut the apple.",
+"c u t apple"
+]
+],
+"names_and_questions": [
+[
+"that name ALI",
+"His name is Ali.",
+"اس کا نام علی ہے۔"
+],
+[
+"that name what",
+"What is his name?",
+"اس کا نام کیا ہے؟"
+],
+[
+"that girl name SARA",
+"That girl's name is Sara.",
+"اس لڑکی کا نام سارہ ہے۔"
+],
+[
+"that girl name what",
+"What is that girl's name?",
+"اس لڑکی کا نام کیا ہے؟"
+],
+[
+"tmhara city name what",
+"What is the name of your city?",
+"تمہارے شہر کا نام کیا ہے؟"
+],
+[
+"tmhara school name what",
+"What is the name of your school?",
+"تمہارے اسکول کا نام کیا ہے؟"
+],
+[
+"that book name what",
+"What is the name of that book?",
+"اس کتاب کا نام کیا ہے؟"
+],
+[
+"that mera friend ALI",
+"He is my friend Ali.",
+"وہ میرا دوست علی ہے۔"
+],
+[
+"mera brother ALI ill",
+"My brother Ali is ill.",
+"میرا بھائی علی بیمار ہے۔"
+],
+[
+"me friend ALI ill",
+"My friend Ali is ill.",
+"میرا دوست علی بیمار ہے۔"
+],
+[
+"mera daughter SARA beautiful",
+"My daughter Sara is beautiful.",
+"میری بیٹی سارہ خوبصورت ہے۔"
+],
+[
+"that ALI brother",
+"He is Ali's brother.",
+"وہ علی کا بھائی ہے۔"
+],
+[
+"that SARA sister",
+"She is Sara's sister.",
+"وہ سارہ کی بہن ہے۔"
+],
+[
+"ALI brother ill",
+"Ali's brother is ill.",
+"علی کا بھائی بیمار ہے۔"
+],
+[
+"ALI brother doctor(physician)",
+"Ali's brother is a doctor.",
+"علی کا بھائی ڈاکٹر ہے۔"
+],
+[
+"ALI papa doctor(physician)",
+"Ali's father is a doctor.",
+"علی کے والد ڈاکٹر ہیں۔"
+],
+[
+"SARA mother ill",
+"Sara's mother is ill.",
+"سارہ کی امی بیمار ہیں۔"
+],
+[
+"ALI brother name what",
+"What is Ali's brother's name?",
+"علی کے بھائی کا نام کیا ہے؟"
+],
+[
+"ALI brother name AHMED",
+"Ali's brother's name is Ahmed.",
+"علی کے بھائی کا نام احمد ہے۔"
+],
+[
+"ALI brother place what",
+"Where is Ali's brother?",
+"علی کا بھائی کہاں ہے؟"
+],
+[
+"ALI friend school jao desire",
+"Ali's friend wants to go to school.",
+"علی کا دوست اسکول جانا چاہتا ہے۔"
+],
+[
+"ALI house far",
+"Ali's house is far.",
+"علی کا گھر دور ہے۔"
+],
+[
+"ALI house place what",
+"Where is Ali's house?",
+"علی کا گھر کہاں ہے؟"
+],
+[
+"ALI age what",
+"How old is Ali?",
+"علی کی عمر کیا ہے؟"
+],
+[
+"ALI work what",
+"What is Ali's work?",
+"علی کا کام کیا ہے؟"
+],
+[
+"ALI today not",
+"Ali is not here today.",
+"آج علی نہیں ہے۔"
+],
+[
+"teacher today not",
+"The teacher is not here today.",
+"آج استاد نہیں ہیں۔"
+],
+[
+"ALI not",
+"Ali is not here.",
+"علی نہیں ہے۔"
+],
+[
+"tm what work",
+"What work do you do?",
+"تم کام کیا کرتے ہو؟"
+],
+[
+"me ALI friend",
+"I am Ali's friend.",
+"میں علی کا دوست ہوں۔"
+],
+[
+"me name ALI me student",
+"My name is Ali. I am a student.",
+"میرا نام علی ہے۔ میں طالب علم ہوں۔"
+],
+[
+"who ALI",
+"Who is Ali?",
+"علی کون ہے؟"
+],
+[
+"good morning ALI",
+"Good morning, Ali!",
+"صبح بخیر، علی!"
+],
+[
+"good morning | ALI",
+"Good morning, Ali!",
+"صبح بخیر، علی!"
+],
+[
+"good morning | teacher",
+"Good morning, teacher!",
+"صبح بخیر، استاد!"
+],
+[
+"mera brother ALI | ill",
+"My brother Ali is ill.",
+"میرا بھائی علی بیمار ہے۔"
+],
+[
+"ALIKARACHI from",
+"Ali is from Karachi.",
+"علی کراچی سے ہے۔"
+],
+[
+"SARALAHORE jao",
+"Sara is going to Lahore.",
+"سارہ لاہور جا رہی ہے۔"
+],
+[
+"me KARACHI from",
+"I am from Karachi.",
+"میں کراچی سے ہوں۔"
+],
+[
+"me LAHORE jao",
+"I am going to Lahore.",
+"میں لاہور جا رہا ہوں۔"
+],
+[
+"mera brother KARACHI jao",
+"My brother is going to Karachi.",
+"میرا بھائی کراچی جا رہا ہے۔"
+],
+[
+"SARA school jao",
+"Sara is going to school.",
+"سارہ اسکول جا رہی ہے۔"
+],
+[
+"me mother liy(for) tea desire",
+"I want tea for my mother.",
+"مجھے امی کے لیے چائے چاہیے۔"
+],
+[
+"me ALI with tea desire",
+"I want tea with Ali.",
+"مجھے علی کے ساتھ چائے چاہیے۔"
+],
+[
+"mera brother necessary dubai in",
+"I need my brother in Dubai.",
+"مجھے دبئی میں اپنے بھائی کی ضرورت ہے۔"
+],
+[
+"tm ill what",
+"Are you ill?",
+"کیا تم بیمار ہو؟"
+],
+[
+"mera mother ill what",
+"Is my mother ill?",
+"کیا میری امی بیمار ہیں؟"
+],
+[
+"ALI doctor(physician) what",
+"Is Ali a doctor?",
+"کیا علی ڈاکٹر ہے؟"
+],
+[
+"that tmhara friend what",
+"Is he your friend?",
+"کیا وہ تمہارا دوست ہے؟"
+],
+[
+"what ALI tmhara brother",
+"Is Ali your brother?",
+"کیا علی تمہارا بھائی ہے؟"
+],
+[
+"ALI school in what",
+"Is Ali in school?",
+"کیا علی اسکول میں ہے؟"
+],
+[
+"tea hot what",
+"Is tea hot?",
+"کیا چائے گرم ہے؟"
+],
+[
+"tm tea desire place what",
+"Where do you want tea?",
+"تمہیں چائے کہاں چاہیے؟"
+],
+[
+"tm tea desire when",
+"When do you want tea?",
+"تمہیں چائے کب چاہیے؟"
+],
+[
+"that ALI with tea desire place what",
+"Where does he want tea with Ali?",
+"اسے علی کے ساتھ چائے کہاں چاہیے؟"
+],
+[
+"tm accounting what tea desire",
+"How much tea do you want?",
+"تمہیں کتنی چائے چاہیے؟"
+],
+[
+"tm book necessary purpose what",
+"Why do you need a book?",
+"تمہیں کتاب کی ضرورت کیوں ہے؟"
+],
+[
+"tm what necessary",
+"What do you need?",
+"تمہیں کس چیز کی ضرورت ہے؟"
+],
+[
+"tm today what desire",
+"What do you want today?",
+"آج تمہیں کیا چاہیے؟"
+],
+[
+"tm book dekho desire place what",
+"Where do you want to see a book?",
+"تم کتاب کہاں دیکھنا چاہتے ہو؟"
+],
+[
+"tm school jao what",
+"Are you going to school?",
+"کیا تم اسکول جا رہے ہو؟"
+],
+[
+"tm school jao desire what",
+"Do you want to go to school?",
+"کیا تم اسکول جانا چاہتے ہو؟"
+],
+[
+"tm tomorrow school jao what",
+"Will you go to school tomorrow?",
+"کیا کل تم اسکول جاؤ گے؟"
+],
+[
+"me LAHORE jao desire today",
+"I want to go to Lahore today.",
+"آج میں لاہور جانا چاہتا ہوں۔"
+],
+[
+"tm what dekho",
+"What do you see?",
+"تم کیا دیکھتے ہو؟"
+],
+[
+"tm what book desire",
+"Which book do you want?",
+"تمہیں کون سی کتاب چاہیے؟"
+],
+[
+"it whom ka book",
+"Whose book is this?",
+"یہ کس کی کتاب ہے؟"
+],
+[
+"that whom ka car",
+"Whose car is that?",
+"وہ کس کی گاڑی ہے؟"
+],
+[
+"all tea admire",
+"Everyone likes tea.",
+"سب کو چائے پسند ہے۔"
+],
+[
+"all tea desire",
+"Everyone wants tea.",
+"سب کو چائے چاہیے۔"
+],
+[
+"me HEAD ache",
+"My head hurts.",
+"میرے سر میں درد ہے۔"
+],
+[
+"tmhara HEAD ache what",
+"Does your head hurt?",
+"کیا تمہارے سر میں درد ہے؟"
+],
+[
+"today mera HEAD in ache is",
+"My head hurts today.",
+"آج میرے سر میں درد ہے۔"
+],
+[
+"that HEAD ache not",
+"His head does not hurt.",
+"اس کے سر میں درد نہیں ہے۔"
+],
+[
+"ALI and SARA wedding next month",
+"Ali and Sara's wedding is next month.",
+"اگلے مہینے علی اور سارہ کی شادی ہے۔"
+],
+[
+"ALI and SARA house place what",
+"Where is Ali and Sara's house?",
+"علی اور سارہ کا گھر کہاں ہے؟"
+],
+[
+"ALI and SARA car new",
+"Ali and Sara's car is new.",
+"علی اور سارہ کی گاڑی نئی ہے۔"
+],
+[
+"we 5 time day salat",
+"We pray five times a day.",
+"دن میں پانچ مرتبہ ہم نماز پڑھتے ہیں۔"
+],
+[
+"me 2 time week school jao",
+"I go to school twice a week.",
+"ہفتہ میں دو مرتبہ میں اسکول جاتا ہوں۔"
+],
+[
+"school start when",
+"When does school start?",
+"اسکول کب شروع ہوتا ہے؟"
+],
+[
+"shop shut when",
+"When does the shop close?",
+"دکان کب بند ہوتی ہے؟"
+],
+[
+"mera school time 8 start",
+"My school starts at eight o'clock.",
+"میرا اسکول آٹھ بجے شروع ہوتا ہے۔"
+],
+[
+"ALI what book desire",
+"Which book does Ali want?",
+"علی کو کون سی کتاب چاہیے؟"
+],
+[
+"tm what tea admire",
+"Which tea do you like?",
+"تمہیں کون سی چائے پسند ہے؟"
+],
+[
+"airport far accounting what",
+"How far is the airport?",
+"ہوائی اڈہ کتنا دور ہے؟"
+],
+[
+"it tea hot accounting what",
+"How hot is this tea?",
+"یہ چائے کتنی گرم ہے؟"
+],
+[
+"tmhara house far accounting what",
+"How far is your house?",
+"تمہارا گھر کتنا دور ہے؟"
+],
+[
+"ALI house far accounting what",
+"How far is Ali's house?",
+"علی کا گھر کتنا دور ہے؟"
+],
+[
+"examination difficult accounting what",
+"How difficult is the exam?",
+"امتحان کتنا مشکل ہے؟"
+],
+[
+"me work search",
+"I am searching for work.",
+"میں کام تلاش کر رہا ہوں۔"
+],
+[
+"me doctor(physician) jao",
+"I am going to the doctor.",
+"میں ڈاکٹر کے پاس جا رہا ہوں۔"
+],
+[
+"me doctor(physician) jao necessary",
+"I need to go to the doctor.",
+"مجھے ڈاکٹر کے پاس جانا ہے۔"
+],
+[
+"me ALI jao",
+"I am going to Ali.",
+"میں علی کے پاس جا رہا ہوں۔"
+],
+[
+"mera brother doctor(physician) jao",
+"My brother is going to the doctor.",
+"میرا بھائی ڈاکٹر کے پاس جا رہا ہے۔"
+],
+[
+"me ALI and AHMED with lahore gia tha",
+"I had gone to Lahore with Ali and Ahmed.",
+"میں علی اور احمد کے ساتھ لاہور گیا تھا۔"
+],
+[
+"aap meri help",
+"Help me.",
+"میری مدد کریں۔"
+],
+[
+"me tmhari help",
+"I help you.",
+"میں تمہاری مدد کرتا ہوں۔"
+]
+]
+}
