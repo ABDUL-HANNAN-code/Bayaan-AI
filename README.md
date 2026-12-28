@@ -178,7 +178,6 @@ Air University Islamabad, 2026
 - Abdul Sami
 - Siraj Ali
 
-The programming was done with the help of an AI coding assistant (Claude Code).
 
 ## Sources and licences
 
