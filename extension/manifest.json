@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "Bayaan AI for meetings",
+  "version": "3.2.0",
+  "description": "For the person who signs: Pakistani Sign Language becomes captions in your video. Everybody in the meeting can read them.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "background": { "service_worker": "background.js" },
+  "web_accessible_resources": [
+    {
+      "resources": ["fonts/ReadexPro.ttf", "fonts/NotoNastaliqUrdu.ttf"],
+      "matches": [
+        "https://meet.google.com/*",
+        "https://*.zoom.us/*",
+        "https://*.zoom.com/*",
+        "http://127.0.0.1/*",
+        "http://localhost/*"
+      ]
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "Bayaan AI" },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://meet.google.com/*",
+        "https://*.zoom.us/*",
+        "https://*.zoom.com/*",
+        "http://127.0.0.1/practice-call.html*",
+        "http://localhost/practice-call.html*"
+      ],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://meet.google.com/*",
+        "https://*.zoom.us/*",
+        "https://*.zoom.com/*",
+        "http://127.0.0.1/practice-call.html*",
+        "http://localhost/practice-call.html*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    { "matches": ["http://127.0.0.1/*", "http://localhost/*"], "js": ["marker.js"], "run_at": "document_start" }
+  ]
+}

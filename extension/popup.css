@@ -1,0 +1,133 @@
+@font-face {
+  font-family: Readex;
+  src: url(fonts/ReadexPro.ttf);
+  font-weight: 160 700;
+}
+body {
+  width: 318px;
+  margin: 0;
+  padding: 16px;
+  font:
+    400 14.5px/1.45 Readex,
+    'Segoe UI',
+    sans-serif;
+  color: #111a4a;
+  background: #f2f5fc;
+  display: grid;
+  gap: 12px;
+  box-sizing: border-box;
+}
+header {
+  position: relative;
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  margin: -16px -16px 2px;
+  padding: 11px 16px 17px;
+  background: #17237a;
+  color: #fff;
+}
+header::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6px;
+  background: radial-gradient(circle, #fff 1.2px, transparent 1.6px) 0 0/10px 6px #b21f33;
+}
+h1 {
+  font-size: 18px;
+  margin: 0;
+  font-weight: 600;
+}
+p {
+  margin: 0;
+}
+.small {
+  font-size: 13px;
+  color: #4f5b88;
+}
+#state {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-weight: 500;
+}
+#state::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  clip-path: polygon(
+    50% 0,
+    64.6% 14.6%,
+    85.4% 14.6%,
+    85.4% 35.4%,
+    100% 50%,
+    85.4% 64.6%,
+    85.4% 85.4%,
+    64.6% 85.4%,
+    50% 100%,
+    35.4% 85.4%,
+    14.6% 85.4%,
+    14.6% 64.6%,
+    0 50%,
+    14.6% 35.4%,
+    14.6% 14.6%,
+    35.4% 14.6%
+  );
+  background: #f5b429;
+  flex: none;
+}
+#state.on::before {
+  background: #1c9a6f;
+}
+#state.off::before {
+  background: #b21f33;
+}
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 14px;
+}
+legend {
+  font-weight: 600;
+  padding: 0 0 4px;
+}
+label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  cursor: pointer;
+}
+input {
+  accent-color: #2439a3;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+}
+.row {
+  display: flex;
+  gap: 8px;
+}
+button {
+  font:
+    500 14.5px Readex,
+    sans-serif;
+  border: 1.5px solid #2439a3;
+  background: #fff;
+  color: #2439a3;
+  border-radius: 7px;
+  padding: 9px 13px;
+  cursor: pointer;
+  flex: 1;
+}
+button:hover {
+  background: #e3eaf9;
+}
+:focus-visible {
+  outline: 3px solid #f5b429;
+  outline-offset: 1px;
+}
