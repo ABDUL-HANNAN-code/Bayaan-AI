@@ -1,0 +1,4 @@
+# Extras. Bayaan AI also starts without them.
+piper-tts>=1.9,<2      # Urdu voice that works without internet
+anthropic>=2,<3        # AI help for signs the recogniser does not know (optional, needs your own Claude account)
+httpx>=0.27,<1         # used by the automatic tests
