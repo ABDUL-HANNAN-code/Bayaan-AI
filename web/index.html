@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bayaan AI</title>
+    <meta name="description" content="Pakistani Sign Language to English and Urdu sentences, and back." />
+    <meta name="theme-color" content="#17237a" />
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/ReadexPro.ttf" as="font" type="font/ttf" crossorigin />
+    <script>
+      // the chosen theme, before anything is drawn
+      try {
+        const s = JSON.parse(localStorage.getItem('bayaan.settings') || '{}');
+        document.documentElement.dataset.theme = s.theme === 'night' ? 'night' : 'day';
+        if (s.motion === 'calm') document.documentElement.dataset.motion = 'calm';
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <script src="/loading.js"></script>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="brand" href="#/" aria-label="Bayaan AI, home"
+        ><svg viewBox="296 122 527 1089" aria-hidden="true"><use href="/assets/logo.svg#mark" /></svg
+        ><span>Bayaan AI</span></a
+      >
+      <nav aria-label="Main">
+        <i class="marker" aria-hidden="true"></i><a href="#/translate">Signs to text</a
+        ><a href="#/sign">Text to signs</a><a href="#/dictionary">Dictionary</a><a href="#/practice">Practise</a
+        ><a href="#/teach">Teach</a><a href="#/meetings">Meetings</a><a href="#/results">Results</a>
+      </nav>
+      <div class="status" role="status" aria-live="polite"><i></i><span>Starting</span></div>
+      <button
+        class="round"
+        id="find-all"
+        type="button"
+        aria-label="Search everything (Ctrl K)"
+        title="Search (Ctrl K)"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.500" cy="10.500" r="6" />
+          <path d="m15.200 15.200 4.800 4.800" />
+        </svg>
+      </button>
+      <button
+        class="round"
+        id="theme"
+        type="button"
+        aria-label="Night colours"
+        aria-pressed="false"
+        title="Day or night"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="moon" d="M19.500 14.200A8 8 0 0 1 9.800 4.500a8 8 0 1 0 9.700 9.700z" />
+          <path
+            class="sun"
+            d="m12 3 2.600 2.700h3.700v3.700L21 12l-2.700 2.600v3.700h-3.700L12 21l-2.600-2.700H5.700v-3.700L3 12l2.700-2.600V5.700h3.700z"
+          />
+        </svg>
+      </button>
+      <a class="round gear" href="#/settings" aria-label="Settings" title="Settings"
+        ><svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h9M17 7h3M4 17h3M11 17h9" />
+          <circle cx="15" cy="7" r="2.2" />
+          <circle cx="9" cy="17" r="2.2" /></svg
+      ></a>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <div id="toasts" role="status" aria-live="polite"></div>
+    <noscript><p class="noscript">Bayaan AI needs JavaScript to use the camera and the signing avatar.</p></noscript>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

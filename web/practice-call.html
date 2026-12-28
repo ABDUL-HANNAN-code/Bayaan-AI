@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Practice call | Bayaan AI</title>
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="page call" id="main">
+      <h1>Practice call</h1>
+      <p class="lead">
+        This page uses the camera the way Google Meet and Zoom do. The right picture has travelled through a real
+        video call connection, so it is what the other people see.
+      </p>
+      <p class="big-state" id="ext" role="status">Looking for the Bayaan AI extension</p>
+      <div class="tools">
+        <button class="primary" id="go" type="button">Turn camera on</button
+        ><button id="off" type="button" hidden>Leave the call</button>
+      </div>
+      <div class="two">
+        <figure>
+          <div class="stage wide"><video id="me" muted playsinline autoplay></video></div>
+          <figcaption>You (mirrored, as in a meeting)</figcaption>
+        </figure>
+        <figure>
+          <div class="stage wide"><video id="you" muted playsinline autoplay></video></div>
+          <figcaption>What the others see</figcaption>
+        </figure>
+        <figure>
+          <div class="stage wide">
+            <video id="guest" src="/samples/sentence-what-is-your-name.mp4" muted playsinline></video>
+          </div>
+          <figcaption>Another participant who signs (a recording)</figcaption>
+        </figure>
+        <div>
+          <h2>Try the switch</h2>
+          <p>
+            The extension translates your own signs. To translate the other participant, choose <b>Another person</b> in
+            the panel and click their video. The captions still go into your video, so everybody can read them. Choose
+            <b>My signs</b> to go back.
+          </p>
+        </div>
+      </div>
+      <p id="msg" class="bad" role="alert"></p>
+    </main>
+    <script src="/practice-call.js"></script>
+  </body>
+</html>

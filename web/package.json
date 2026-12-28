@@ -1,0 +1,9 @@
+{
+  "name": "bayaan-web",
+  "version": "3.2.0",
+  "private": true,
+  "description": "Only needed to change the web page: app.js is built from src/. Run: npm install, then npm run build",
+  "scripts": { "build": "esbuild src/main.js --bundle --minify --format=iife --target=chrome111 --outfile=app.js" },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
