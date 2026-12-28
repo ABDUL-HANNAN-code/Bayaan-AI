@@ -1,8 +1,25 @@
-.venv/
+# Python
 __pycache__/
 *.pyc
-.pytest_cache/
-cache/
+.venv/
+
+# Web build
+node_modules/
+
+# What a user teaches: personal, and stored on the own computer
+data/my_signs.json
+data/my_signs.pt
+data/my_names.json
+
+# Downloads and large results of the training scripts
+training/data/
+training/runs/
+
+# Keys, logs, temporary files
+.env
+*.log
 *.tmp
-*.part
-reports/live_sessions/
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

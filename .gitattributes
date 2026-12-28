@@ -1,0 +1,6 @@
+# Every file is stored exactly as it is (the .bat files need Windows line ends)
+* -text
+
+# Built or measured, not written by hand
+web/app.js linguist-generated
+training/results/** linguist-generated
