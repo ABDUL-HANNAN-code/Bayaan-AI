@@ -1,0 +1,11 @@
+{
+  "networks": [
+    "signs_1.pt",
+    "signs_2.pt"
+  ],
+  "temperature": 1.0,
+  "decoder": {},
+  "skip": [
+    "hour"
+  ]
+}

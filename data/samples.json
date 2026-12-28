@@ -1,0 +1,298 @@
+[
+ {
+  "file": "word-mother.mp4",
+  "kind": "word",
+  "english": "Mother",
+  "urdu": "امی",
+  "signs": [
+   "mother"
+  ],
+  "reads": "Mother"
+ },
+ {
+  "file": "word-school.mp4",
+  "kind": "word",
+  "english": "School",
+  "urdu": "اسکول",
+  "signs": [
+   "school"
+  ],
+  "reads": "School"
+ },
+ {
+  "file": "word-tea.mp4",
+  "kind": "word",
+  "english": "Tea",
+  "urdu": "چائے",
+  "signs": [
+   "tea"
+  ],
+  "reads": "Tea"
+ },
+ {
+  "file": "word-hospital.mp4",
+  "kind": "word",
+  "english": "Hospital",
+  "urdu": "ہسپتال",
+  "signs": [
+   "hospital"
+  ],
+  "reads": "Hospital"
+ },
+ {
+  "file": "word-book.mp4",
+  "kind": "word",
+  "english": "Book",
+  "urdu": "کتاب",
+  "signs": [
+   "book"
+  ],
+  "reads": "Book"
+ },
+ {
+  "file": "word-peacock.mp4",
+  "kind": "word",
+  "english": "Peacock",
+  "urdu": "مور",
+  "signs": [
+   "peacock"
+  ],
+  "reads": "Peacock"
+ },
+ {
+  "file": "word-giraffe.mp4",
+  "kind": "word",
+  "english": "Giraffe",
+  "urdu": "زرافہ",
+  "signs": [
+   "giraffe"
+  ],
+  "reads": "Giraffe"
+ },
+ {
+  "file": "word-elephant.mp4",
+  "kind": "word",
+  "english": "Elephant",
+  "urdu": "ہاتھی",
+  "signs": [
+   "elephant"
+  ],
+  "reads": "Elephant"
+ },
+ {
+  "file": "word-lahore.mp4",
+  "kind": "word",
+  "english": "Lahore",
+  "urdu": "لاہور",
+  "signs": [
+   "lahore"
+  ],
+  "reads": "Lahore"
+ },
+ {
+  "file": "word-faisal-mosque.mp4",
+  "kind": "word",
+  "english": "Faisal Mosque",
+  "urdu": "فیصل مسجد",
+  "signs": [
+   "faisal-mosque"
+  ],
+  "reads": "Faisal Mosque"
+ },
+ {
+  "file": "word-police-officer.mp4",
+  "kind": "word",
+  "english": "Policeman",
+  "urdu": "پولیس والا",
+  "signs": [
+   "police-officer"
+  ],
+  "reads": "Policeman"
+ },
+ {
+  "file": "word-camera.mp4",
+  "kind": "word",
+  "english": "Camera",
+  "urdu": "کیمرا",
+  "signs": [
+   "camera"
+  ],
+  "reads": "Camera"
+ },
+ {
+  "file": "sentence-what-is-your-name.mp4",
+  "kind": "sentence",
+  "english": "What is your name?",
+  "urdu": "تمہارا نام کیا ہے؟",
+  "signs": [
+   "tmhara",
+   "name",
+   "what"
+  ],
+  "reads": "What is your name?"
+ },
+ {
+  "file": "sentence-how-are-you.mp4",
+  "kind": "sentence",
+  "english": "How are you?",
+  "urdu": "تم کیسے ہو؟",
+  "signs": [
+   "tm",
+   "kesy"
+  ],
+  "reads": "How are you?"
+ },
+ {
+  "file": "sentence-i-am-a-student.mp4",
+  "kind": "sentence",
+  "english": "I am a student.",
+  "urdu": "میں طالب علم ہوں۔",
+  "signs": [
+   "me",
+   "student"
+  ],
+  "reads": "I am a student."
+ },
+ {
+  "file": "sentence-i-am-going-to-school.mp4",
+  "kind": "sentence",
+  "english": "I am going to school.",
+  "urdu": "میں اسکول جا رہا ہوں۔",
+  "signs": [
+   "me",
+   "school",
+   "jao"
+  ],
+  "reads": "I am going to school."
+ },
+ {
+  "file": "sentence-i-want-tea.mp4",
+  "kind": "sentence",
+  "english": "I want tea.",
+  "urdu": "مجھے چائے چاہیے۔",
+  "signs": [
+   "me",
+   "tea",
+   "desire"
+  ],
+  "reads": "I want tea."
+ },
+ {
+  "file": "sentence-do-you-want-milk.mp4",
+  "kind": "sentence",
+  "english": "Do you want milk?",
+  "urdu": "کیا تمہیں دودھ چاہیے؟",
+  "signs": [
+   "tm",
+   "milk",
+   "desire"
+  ],
+  "reads": "Do you want milk?"
+ },
+ {
+  "file": "sentence-where-is-the-hospital.mp4",
+  "kind": "sentence",
+  "english": "Where is the hospital?",
+  "urdu": "ہسپتال کہاں ہے؟",
+  "signs": [
+   "hospital",
+   "place",
+   "what"
+  ],
+  "reads": "Where is the hospital?"
+ },
+ {
+  "file": "sentence-where-are-you-going.mp4",
+  "kind": "sentence",
+  "english": "Where are you going?",
+  "urdu": "تم کہاں جا رہے ہو؟",
+  "signs": [
+   "tm",
+   "jao",
+   "place",
+   "what"
+  ],
+  "reads": "Where are you going?"
+ },
+ {
+  "file": "sentence-my-brother-is-ill.mp4",
+  "kind": "sentence",
+  "english": "My brother is ill.",
+  "urdu": "میرا بھائی بیمار ہے۔",
+  "signs": [
+   "mera",
+   "brother",
+   "ill"
+  ],
+  "reads": "My brother is ill."
+ },
+ {
+  "file": "sentence-my-mother-is-a-teacher.mp4",
+  "kind": "sentence",
+  "english": "My mother is a teacher.",
+  "urdu": "میری امی استاد ہیں۔",
+  "signs": [
+   "mera",
+   "mother",
+   "teacher"
+  ],
+  "reads": "My mother is a teacher."
+ },
+ {
+  "file": "sentence-lahore-is-a-beautiful-city.mp4",
+  "kind": "sentence",
+  "english": "Lahore is a beautiful city.",
+  "urdu": "لاہور خوبصورت شہر ہے۔",
+  "signs": [
+   "lahore",
+   "beautiful",
+   "city"
+  ],
+  "reads": "Lahore is a beautiful city."
+ },
+ {
+  "file": "sentence-the-exam-is-easy.mp4",
+  "kind": "sentence",
+  "english": "The exam is easy.",
+  "urdu": "امتحان آسان ہے۔",
+  "signs": [
+   "examination",
+   "easy"
+  ],
+  "reads": "The exam is easy."
+ },
+ {
+  "file": "sentence-tomorrow-is-a-holiday.mp4",
+  "kind": "sentence",
+  "english": "Tomorrow is a holiday.",
+  "urdu": "کل چھٹی ہے۔",
+  "signs": [
+   "tomorrow",
+   "holiday"
+  ],
+  "reads": "Tomorrow is a holiday."
+ },
+ {
+  "file": "sentence-do-not-worry.mp4",
+  "kind": "sentence",
+  "english": "Don't worry.",
+  "urdu": "فکر مت کرو۔",
+  "signs": [
+   "worry",
+   "not"
+  ],
+  "reads": "Don't worry."
+ },
+ {
+  "file": "sentence-i-am-not-angry.mp4",
+  "kind": "sentence",
+  "english": "I am not angry.",
+  "urdu": "مجھے غصہ نہیں ہے۔",
+  "signs": [
+   "me",
+   "anger",
+   "not"
+  ],
+  "reads": "I am not angry."
+ }
+]
